@@ -1,0 +1,164 @@
+{
+  "inputs": {
+    "POST /api/v1/loans": {
+      "book_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "array": [],
+        "coercible_integral_number": "$numeric_float",
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2,
+        "omitted": "$omit"
+      },
+      "member_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "array": [],
+        "coercible_integral_number": "$numeric_float",
+        "omitted": "$omit",
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "GET /api/v1/loans/{loan_id}": {
+      "loan_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "POST /api/v1/loans/{loan_id}/return": {
+      "loan_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "POST /api/v1/reservations": {
+      "book_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "array": [],
+        "coercible_integral_number": "$numeric_float",
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2,
+        "omitted": "$omit"
+      },
+      "member_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "array": [],
+        "coercible_integral_number": "$numeric_float",
+        "omitted": "$omit",
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "GET /api/v1/fines/{fine_id}": {
+      "fine_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "POST /api/v1/fines/{fine_id}/pay": {
+      "fine_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    },
+    "POST /api/v1/fines/{fine_id}/waive": {
+      "fine_id": {
+        "existing_integer": "$existing",
+        "missing_positive_integer": "$missing",
+        "negative_integer": -1,
+        "coercible_integer_string": "$numeric_string",
+        "non_numeric": "not-an-id",
+        "non_integral": 1.5,
+        "object": {},
+        "null": null,
+        "minimum_-1": 0,
+        "minimum_+0": 1,
+        "minimum_+1": 2
+      }
+    }
+  },
+  "boundaries": {
+    "active_count": {
+      "exclusiveMaximum_-1": 4,
+      "exclusiveMaximum_+0": 5,
+      "exclusiveMaximum_+1": 6
+    },
+    "membership_days_remaining": {
+      "minimum_-1": -1,
+      "minimum_+0": 0,
+      "minimum_+1": 1
+    },
+    "return_days_late": {
+      "minimum_-1": 0,
+      "minimum_+0": 1,
+      "minimum_+1": 2
+    }
+  }
+}

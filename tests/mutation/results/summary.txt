@@ -1,0 +1,17 @@
+Mutants created:  514
+Skipped:          192
+Still waiting:    0
+Killed:           303
+Survived:         19
+Could not run:    0
+Mutation score:   94.10%  (killed / (killed + survived))
+
+By file
+  fine_service.py              killed  27   survived   3   score  90.00%
+  loan_service.py              killed 201   survived  11   score  94.81%
+  reservation_service.py       killed  75   survived   5   score  93.75%
+
+Custom operators
+  library/remove-raise         killed  26   survived   0   score 100.00%
+  library/skip-commit          killed   9   survived   0   score 100.00%
+  library/skip-status-change   killed  10   survived   0   score 100.00%

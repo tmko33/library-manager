@@ -1,0 +1,157 @@
+
+Running 16 tests using 1 worker
+
+(node:613829) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-M · Member borrows an available copy (3.2s)
+  ✘   2 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing (6.6s)
+(node:614221) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   3 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A2 · Borrow one of two copies (3.7s)
+  ✓   4 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E1 · Existing overdue loan blocks borrowing (2.7s)
+  ✓   5 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E2 · Five active loans block another borrow (2.6s)
+  ✓   6 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-M · Owner returns their active loan (4.2s)
+  ✓   7 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A1 · Late return creates one fine (2.4s)
+  ✓   8 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A2 · Librarian returns a member loan (2.4s)
+  ✓   9 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E1 · Stale page sees already returned rejection (2.4s)
+  ✓  10 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E2 · Network interruption during return leaves loan active (1.9s)
+  ✓  11 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-member sees only their own records on Mis préstamos (2.0s)
+  ✓  12 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-member sees only their own records on Mis reservas (2.1s)
+  ✓  13 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-member sees only their own records on Mi cuenta (2.1s)
+  ✘  14 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis préstamos (4.2s)
+(node:615739) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  15 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis reservas (5.0s)
+(node:616018) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  16 tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mi cuenta (3.3s)
+
+
+  1) tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/books\/2$/
+    Received string:  "http://127.0.0.1:15141/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="es">…</html>
+           - unexpected value "http://127.0.0.1:15141/"
+
+
+      64 |       await login(page, data.email);
+      65 |       try {
+    > 66 |         await expect(page).toHaveURL(new RegExp(`/books/${data.book}$`));
+         |                            ^
+      67 |       } catch (redirectError) {
+      68 |         await capture(page, info, 'borrow-login-redirect');
+      69 |         expect(await matchingLoans(page, data)).toEqual([]);
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:66:28
+
+    attachment #1: borrow-login-redirect (image/png) ───────────────────────────────────────────────
+    docs/sultan/evidence/acceptance/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-redirect-41b51d9b247e84ea7ec959696585c768d3aa6b94.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/acceptance/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/error-context.md
+
+  2) tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis préstamos 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('listitem').filter({ hasText: 'SQE personal-member' })
+    Expected: 0
+    Received: 1
+    Timeout:  1500ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 1500ms
+      - waiting for getByRole('listitem').filter({ hasText: 'SQE personal-member' })
+        16 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      156 |       await expect(rows.filter({ hasText: record(own) })).toBeVisible();
+      157 |       await capture(page, info, `fr13-${actor}-${slug}`);
+    > 158 |       await expect(rows.filter({ hasText: record(other) })).toHaveCount(0, { timeout: 1500 });
+          |                                                             ^
+      159 |     });
+      160 |   }
+      161 | }
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:158:61
+
+    attachment #1: fr13-personal-staff-loans (image/png) ───────────────────────────────────────────
+    docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-5e001-wn-records-on-Mis-préstamos/attachments/fr13-personal-staff-loans-4a02883237d3cf50ba75652279762fd3ad4aebd6.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-5e001-wn-records-on-Mis-préstamos/error-context.md
+
+  3) tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis reservas 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('listitem').filter({ hasText: 'SQE personal-member' })
+    Expected: 0
+    Received: 1
+    Timeout:  1500ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 1500ms
+      - waiting for getByRole('listitem').filter({ hasText: 'SQE personal-member' })
+        16 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      156 |       await expect(rows.filter({ hasText: record(own) })).toBeVisible();
+      157 |       await capture(page, info, `fr13-${actor}-${slug}`);
+    > 158 |       await expect(rows.filter({ hasText: record(other) })).toHaveCount(0, { timeout: 1500 });
+          |                                                             ^
+      159 |     });
+      160 |   }
+      161 | }
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:158:61
+
+    attachment #1: fr13-personal-staff-reservations (image/png) ────────────────────────────────────
+    docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-6c14f-own-records-on-Mis-reservas/attachments/fr13-personal-staff-reservations-e38a891aa27163e0c847f3ede75cf30374a997ed.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-6c14f-own-records-on-Mis-reservas/error-context.md
+
+  4) tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mi cuenta 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('listitem').filter({ hasText: 'Préstamo #16 ·' })
+    Expected: 0
+    Received: 1
+    Timeout:  1500ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 1500ms
+      - waiting for getByRole('listitem').filter({ hasText: 'Préstamo #16 ·' })
+        16 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      156 |       await expect(rows.filter({ hasText: record(own) })).toBeVisible();
+      157 |       await capture(page, info, `fr13-${actor}-${slug}`);
+    > 158 |       await expect(rows.filter({ hasText: record(other) })).toHaveCount(0, { timeout: 1500 });
+          |                                                             ^
+      159 |     });
+      160 |   }
+      161 | }
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:158:61
+
+    attachment #1: fr13-personal-staff-account (image/png) ─────────────────────────────────────────
+    docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-561d9-ir-own-records-on-Mi-cuenta/attachments/fr13-personal-staff-account-ed1c4e94420156bb66375ab6b1c82ee6593bd8a1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/acceptance/browser/test-results/circulation-FR13-·-persona-561d9-ir-own-records-on-Mi-cuenta/error-context.md
+
+  4 failed
+    tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 
+    tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis préstamos 
+    tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mis reservas 
+    tests/team/sultan/browser/circulation.spec.cjs:150:5 › FR13 · personal-staff sees only their own records on Mi cuenta 
+  12 passed (1.0m)

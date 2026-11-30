@@ -1,0 +1,618 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/bugs/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "tests/team/submission_area3/security/playwright.config.cjs"
+    ],
+    "configFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/playwright.config.cjs",
+    "rootDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/playwright-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "workflows.spec.cjs",
+      "file": "workflows.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[UC05 main / SEC-04] member cancels their pending reservation from My reservations",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3701,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:47.673Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC05-main-cancelled",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC05-main-SEC-0-da041-vation-from-My-reservations/attachments/UC05-main-cancelled-87123752cd6c1026cdb7f6655a7415f7d0fd5ad2.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-07a7912539dd30ef4775",
+          "file": "workflows.spec.cjs",
+          "line": 127,
+          "column": 1
+        },
+        {
+          "title": "[UC05 A1] cancelling the head allows the next member to collect after return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 45042,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs",
+                        "column": 47,
+                        "line": 29
+                      },
+                      "message": "Error: locator.fill: Test timeout of 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Correo electrónico')\u001b[22m\n\n\n  27 | async function login(page, account) {\n  28 |   await page.goto('/login');\n> 29 |   await page.getByLabel('Correo electrónico').fill(account.email);\n     |                                               ^\n  30 |   await page.getByLabel('Contraseña').fill(account.password);\n  31 |   await page.getByRole('button', { name: 'Entrar', exact: true }).click();\n  32 |   await expect(page).not.toHaveURL(/login$/);\n    at login (/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:29:47)\n    at borrowUI (/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:76:3)\n    at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:144:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:51.766Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC05-A1-cancell-d11cb-ber-to-collect-after-return/error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-fbd6bd40ac7bea381e4a",
+          "file": "workflows.spec.cjs",
+          "line": 136,
+          "column": 1
+        },
+        {
+          "title": "[UC05 A2] cancelling the second entry preserves the first member’s priority",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3585,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:38.101Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC05-A2-second-entry-cancelled",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC05-A2-cancell-0b7f9-the-first-member’s-priority/attachments/UC05-A2-second-entry-cancelled-edc222548c91359804a1e8f103fc034443d2fc8d.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-6c10547362e1daaf7168",
+          "file": "workflows.spec.cjs",
+          "line": 150,
+          "column": 1
+        },
+        {
+          "title": "[UC05 E1 / SEC-05] cancelling another member’s pending reservation is denied",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2866,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:42.139Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC05-E1-own-queue-visible",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC05-E1-SEC-05--2f082-nding-reservation-is-denied/attachments/UC05-E1-own-queue-visible-1ab5eaa5ca821497d6540f4dbb0ea477de82a023.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-4da0735731e057b32e66",
+          "file": "workflows.spec.cjs",
+          "line": 160,
+          "column": 1
+        },
+        {
+          "title": "[UC05 E2] repeated cancellation preserves the cancelled record",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3498,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:45.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC05-E2-no-second-cancel",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC05-E2-repeate-7bb41-serves-the-cancelled-record/attachments/UC05-E2-no-second-cancel-89e2b47ef42a31781474650ce576b3f7caede1f9.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-c723c1804e0c16333f76",
+          "file": "workflows.spec.cjs",
+          "line": 174,
+          "column": 1
+        },
+        {
+          "title": "[UC06 main] first member collects a title before the hold expires",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:48.596Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC06-main-head-collects",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC06-main-first-1bb57-tle-before-the-hold-expires/attachments/UC06-main-head-collects-a936c5001e4b12aea708d1136f4ae50850ee0cd3.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-1e7f121e98e840602c40",
+          "file": "workflows.spec.cjs",
+          "line": 186,
+          "column": 1
+        },
+        {
+          "title": "[UC06 A1 / SEC-06] librarian expires yesterday’s hold, then next member collects",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4280,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:52.568Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC06-A1-expiry-and-next-member",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC06-A1-SEC-06--e8fa1-d-then-next-member-collects/attachments/UC06-A1-expiry-and-next-member-52a8fd3250cee16015e4250746081f51cc254820.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-a20ab7617814c96eb7a9",
+          "file": "workflows.spec.cjs",
+          "line": 198,
+          "column": 1
+        },
+        {
+          "title": "[UC06 A2] a hold expiring today still belongs to the first member",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3809,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:23:56.907Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC06-A2-hold-still-valid-today",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC06-A2-a-hold--6cfab-belongs-to-the-first-member/attachments/UC06-A2-hold-still-valid-today-2d888a7edf9d281446983a1ddcd9a03f01242087.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-d48cb6ab4ce977f46e2c",
+          "file": "workflows.spec.cjs",
+          "line": 216,
+          "column": 1
+        },
+        {
+          "title": "[UC06 E1] a non-queued member cannot collect a title on hold",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4210,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:00.766Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC06-E1-held-title-refusal",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC06-E1-a-non-q-eaae3-not-collect-a-title-on-hold/attachments/UC06-E1-held-title-refusal-37d8a9e08aa6cd770a497baa8f5708124bf020df.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-43a6b1500c539db9afd5",
+          "file": "workflows.spec.cjs",
+          "line": 229,
+          "column": 1
+        },
+        {
+          "title": "[UC06 E2 / SEC-07] a member cannot run staff hold expiry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4678,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:05.023Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "UC06-E2-member-cannot-expire",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--UC06-E2-SEC-07--605ee-annot-run-staff-hold-expiry/attachments/UC06-E2-member-cannot-expire-40321d3dc89a77e99422e5eeca5a0abbbe56cab1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-bc39d8e65f2f9d5266b0",
+          "file": "workflows.spec.cjs",
+          "line": 240,
+          "column": 1
+        },
+        {
+          "title": "[SEC-01] member borrows an available title for self through the browser",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2566,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:09.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "SEC-01-own-borrow-allowed",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/security/test-results/workflows--SEC-01-member-b-68d73-or-self-through-the-browser/attachments/SEC-01-own-borrow-allowed-31cf7a7d15268589ca20de382104635bd92e9f05.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-e783e083349b209d8764",
+          "file": "workflows.spec.cjs",
+          "line": 255,
+          "column": 1
+        },
+        {
+          "title": "[SEC-02] member cannot borrow a title for another member",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2568,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:12.382Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-e36e6b97315e0cc8b0e8",
+          "file": "workflows.spec.cjs",
+          "line": 265,
+          "column": 1
+        },
+        {
+          "title": "[SEC-03] unrelated member is denied return; librarian can return the same loan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3705,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:14.997Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "306d463450f31e1fc873-58c7e20e4bec13597193",
+          "file": "workflows.spec.cjs",
+          "line": 285,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T17:22:46.286Z",
+    "duration": 92825.912,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

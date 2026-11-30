@@ -9,6 +9,8 @@ from app.models.book_copy import BookCopy
 from app.models.loan import Loan, LoanStatus
 from app.repositories.base import BaseRepository
 
+OPEN_STATUSES = (LoanStatus.ACTIVE, LoanStatus.OVERDUE)
+
 
 class LoanRepository(BaseRepository[Loan]):
     model = Loan
@@ -30,7 +32,7 @@ class LoanRepository(BaseRepository[Loan]):
             .select_from(Loan)
             .where(
                 Loan.member_id == member_id,
-                Loan.status.in_([LoanStatus.ACTIVE, LoanStatus.OVERDUE]),
+                Loan.status.in_(OPEN_STATUSES),
             )
         )
         return int(await self.session.scalar(statement) or 0)
@@ -41,11 +43,24 @@ class LoanRepository(BaseRepository[Loan]):
             .select_from(Loan)
             .where(
                 Loan.member_id == member_id,
-                Loan.status == LoanStatus.ACTIVE,
+                Loan.status.in_(OPEN_STATUSES),
                 Loan.due_date < today,
             )
         )
         return bool(await self.session.scalar(statement))
+
+    async def has_open_for_title(self, member_id: int, book_id: int) -> bool:
+        statement = (
+            select(Loan.id)
+            .join(BookCopy)
+            .where(
+                Loan.member_id == member_id,
+                BookCopy.book_id == book_id,
+                Loan.status.in_(OPEN_STATUSES),
+            )
+            .limit(1)
+        )
+        return await self.session.scalar(statement) is not None
 
     async def list_paginated(
         self,
@@ -70,7 +85,7 @@ class LoanRepository(BaseRepository[Loan]):
             conditions.append(Loan.status == status)
         if overdue is True and today is not None:
             conditions.append(Loan.due_date < today)
-            conditions.append(Loan.status.in_([LoanStatus.ACTIVE, LoanStatus.OVERDUE]))
+            conditions.append(Loan.status.in_(OPEN_STATUSES))
         if conditions:
             statement = statement.where(*conditions)
             count_statement = count_statement.where(*conditions)
@@ -85,7 +100,7 @@ class LoanRepository(BaseRepository[Loan]):
             select(Loan)
             .where(
                 Loan.copy_id == copy_id,
-                Loan.status.in_([LoanStatus.ACTIVE, LoanStatus.OVERDUE]),
+                Loan.status.in_(OPEN_STATUSES),
             )
             .order_by(Loan.id.desc())
             .limit(1)

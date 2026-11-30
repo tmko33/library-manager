@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "library-mutation-operators"
+version = "0.1.0"
+description = "Custom Cosmic Ray mutation operators for the library business rules"
+requires-python = ">=3.12"
+dependencies = ["cosmic-ray==8.9.0"]
+
+# This entry point is how Cosmic Ray finds the custom operators.
+[project.entry-points."cosmic_ray.operator_providers"]
+library = "library_ops.provider:Provider"
+
+[tool.setuptools]
+packages = ["library_ops"]

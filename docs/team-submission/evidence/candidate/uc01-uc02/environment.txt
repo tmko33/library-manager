@@ -1,0 +1,4 @@
+Local synthetic UC01 and UC02 runs with Chromium and a separately seeded PostgreSQL.
+Use case app source matches the backend and frontend tree identifiers in ../source-provenance.txt.
+The standalone database and executable options in the test harness were used for this rerun.
+See the adjacent Playwright log for actual outcomes.

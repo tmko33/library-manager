@@ -1,0 +1,523 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/bugs/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "tests/team/sultan/browser/playwright.config.cjs"
+    ],
+    "configFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/playwright.config.cjs",
+    "rootDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "circulation.spec.cjs",
+      "file": "circulation.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC03-M · Member borrows an available copy",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2265,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:21.600Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-main",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-M-·-Member-borrows-an-available-copy/attachments/borrow-main-e5e20b9d0848c491ffbefad8ba0f88031cb36893.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-23b5e38e47b47a3b35f3",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-A1 · Guest signs in from book detail and resumes borrowing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6354,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/books\\/2$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:15140/\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"es\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:15140/\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/books\\/2$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:15140/\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"es\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:15140/\"\u001b[22m\n\n    at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:66:28",
+                    "location": {
+                      "file": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs",
+                      "column": 28,
+                      "line": 66
+                    },
+                    "snippet": "  64 |       await login(page, data.email);\n  65 |       try {\n> 66 |         await expect(page).toHaveURL(new RegExp(`/books/${data.book}$`));\n     |                            ^\n  67 |       } catch (redirectError) {\n  68 |         await capture(page, info, 'borrow-login-redirect');\n  69 |         expect(await matchingLoans(page, data)).toEqual([]);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs",
+                        "column": 28,
+                        "line": 66
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/books\\/2$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:15140/\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"es\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:15140/\"\u001b[22m\n\n\n  64 |       await login(page, data.email);\n  65 |       try {\n> 66 |         await expect(page).toHaveURL(new RegExp(`/books/${data.book}$`));\n     |                            ^\n  67 |       } catch (redirectError) {\n  68 |         await capture(page, info, 'borrow-login-redirect');\n  69 |         expect(await matchingLoans(page, data)).toEqual([]);\n    at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:66:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:24.213Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-login-redirect",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-redirect-ddd78d3129949f95c42530f64ce2bec81ec840dd.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs",
+                    "column": 28,
+                    "line": 66
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-964dea23ebd973211bd5",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-A2 · Borrow one of two copies",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1878,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:31.625Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-multi",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-A2-·-Borrow-one-of-two-copies/attachments/borrow-multi-c620a2ff43f2ddf06fdd984a180838a47154ae99.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-e2a3003234304257cffe",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-E1 · Existing overdue loan blocks borrowing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1276,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:33.797Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-overdue",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-E1-·-Existing-overdue-loan-blocks-borrowing/attachments/borrow-overdue-362722bbd6d441cd2dcf3922cb49f9e948d0d26c.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-20992800d9b91de6f74d",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-E2 · Five active loans block another borrow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1181,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:35.110Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-limit",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC03-E2-·-Five-active-loans-block-another-borrow/attachments/borrow-limit-90efe274310311e4c118098b865d19982ff9b14a.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-24e38b20a0bfa9c46dc6",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC04-M · Owner returns their active loan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1400,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:36.310Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-main",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC04-M-·-Owner-returns-their-active-loan/attachments/return-main-4d9f260e08154070baa5c6c8ca7a5ddae22d4542.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-07779f343582ffc3e6db",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-A1 · Late return creates one fine",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1270,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:37.725Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-late",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC04-A1-·-Late-return-creates-one-fine/attachments/return-late-7195491859e848a99d232bea65dde8d1c3a73874.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-e1850a5b5ec7b84e170a",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-A2 · Librarian returns a member loan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1386,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:39.016Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-staff",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC04-A2-·-Librarian-returns-a-member-loan/attachments/return-staff-00fdc132e4f5f849ee6aa2c83e007c7306fe0042.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-9a0ca8897b1c2dda8378",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-E1 · Stale page sees already returned rejection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1397,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:40.420Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-stale",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC04-E1-·-Stal-a57a6--already-returned-rejection/attachments/return-stale-15bd8096d434e10db01918d67c9131577a151663.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-fff5e3db1f058c470d97",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-E2 · Network interruption during return leaves loan active",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T11:34:41.837Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-missing",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/review/browser/test-results/circulation-UC04-E2-·-Netw-976fb-g-return-leaves-loan-active/attachments/return-missing-3124e1d2fc079b4f256c901bb0b1779d1dd74074.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-b04fd123253fc9db17db",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T11:34:20.713Z",
+    "duration": 22456.494,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

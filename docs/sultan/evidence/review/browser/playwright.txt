@@ -1,0 +1,51 @@
+
+Running 10 tests using 1 worker
+
+(node:525681) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-M · Member borrows an available copy (2.3s)
+  ✘   2 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing (6.4s)
+(node:526172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   3 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A2 · Borrow one of two copies (1.9s)
+  ✓   4 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E1 · Existing overdue loan blocks borrowing (1.3s)
+  ✓   5 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E2 · Five active loans block another borrow (1.2s)
+  ✓   6 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-M · Owner returns their active loan (1.4s)
+  ✓   7 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A1 · Late return creates one fine (1.3s)
+  ✓   8 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A2 · Librarian returns a member loan (1.4s)
+  ✓   9 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E1 · Stale page sees already returned rejection (1.4s)
+  ✓  10 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E2 · Network interruption during return leaves loan active (1.2s)
+
+
+  1) tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/books\/2$/
+    Received string:  "http://127.0.0.1:15140/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="es">…</html>
+           - unexpected value "http://127.0.0.1:15140/"
+
+
+      64 |       await login(page, data.email);
+      65 |       try {
+    > 66 |         await expect(page).toHaveURL(new RegExp(`/books/${data.book}$`));
+         |                            ^
+      67 |       } catch (redirectError) {
+      68 |         await capture(page, info, 'borrow-login-redirect');
+      69 |         expect(await matchingLoans(page, data)).toEqual([]);
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:66:28
+
+    attachment #1: borrow-login-redirect (image/png) ───────────────────────────────────────────────
+    docs/sultan/evidence/review/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-redirect-ddd78d3129949f95c42530f64ce2bec81ec840dd.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/review/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/error-context.md
+
+  1 failed
+    tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 
+  9 passed (22.5s)

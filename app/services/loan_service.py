@@ -78,7 +78,8 @@ class LoanService(BaseService):
         self, *, member_id: int, book_id: int, loaned_by_id: int | None = None
     ) -> Loan:
         today = date.today()
-        member = await self.members.get(member_id)
+        # Serialize borrows for this member, including retries for another physical copy.
+        member = await self.members.get(member_id, for_update=True)
         if member is None:
             raise MemberNotFoundError(f"Member {member_id} does not exist.")
         self._ensure_membership_active(member, today)
@@ -110,6 +111,13 @@ class LoanService(BaseService):
         copy = await self.copies.get_available_copy(book_id)
         if copy is None:
             raise NoCopiesAvailableError(f"There are no available copies of '{book.title}'.")
+
+        if await self.loans.has_open_for_title(member_id, book_id):
+            raise BusinessRuleError(
+                "This member already has an open loan for this title.",
+                code="duplicate_open_loan",
+                status_code=409,
+            )
 
         loan = Loan(
             copy_id=copy.id,

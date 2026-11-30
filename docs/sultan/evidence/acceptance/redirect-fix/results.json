@@ -1,0 +1,136 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/bugs/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "tests/team/sultan/browser/playwright.config.cjs",
+      "--grep",
+      "UC03-A1"
+    ],
+    "configFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/playwright.config.cjs",
+    "rootDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/acceptance/redirect-fix/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/acceptance/redirect-fix/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/acceptance/redirect-fix/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "circulation.spec.cjs",
+      "file": "circulation.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC03-A1 · Guest signs in from book detail and resumes borrowing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5137,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T13:16:57.179Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-login",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/sultan/evidence/acceptance/redirect-fix/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-58b5b5a848673457eb3e2551711a584d7d43a1fa.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-964dea23ebd973211bd5",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T13:16:55.876Z",
+    "duration": 7755.507,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

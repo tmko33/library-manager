@@ -1,0 +1,91 @@
+[
+  {
+    "screen": "catalogue",
+    "url": "http://127.0.0.1:15146/",
+    "scores": {
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "affectedNodes": 18
+      },
+      {
+        "rule": "heading-order",
+        "impact": "moderate",
+        "affectedNodes": 1
+      }
+    ]
+  },
+  {
+    "screen": "login",
+    "url": "http://127.0.0.1:15146/login",
+    "scores": {
+      "accessibility": 94,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "affectedNodes": 1
+      }
+    ]
+  },
+  {
+    "screen": "book-detail",
+    "url": "http://127.0.0.1:15146/books/1",
+    "scores": {
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "affectedNodes": 1
+      }
+    ]
+  },
+  {
+    "screen": "member-loans",
+    "url": "http://127.0.0.1:15146/loans",
+    "scores": {
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": [
+      {
+        "rule": "color-contrast",
+        "impact": "serious",
+        "affectedNodes": 1
+      }
+    ]
+  },
+  {
+    "screen": "member-reservations",
+    "url": "http://127.0.0.1:15146/reservations",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": []
+  },
+  {
+    "screen": "member-account",
+    "url": "http://127.0.0.1:15146/account",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": []
+  }
+]

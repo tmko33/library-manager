@@ -1,0 +1,9 @@
+Baseline application commit: 199ea197e7f04498314516948e7182fbaae0861e
+After: same checkout plus book-detail-contrast.patch (isolated)
+v22.22.1
+Google Chrome 157.0.8103.38 
+library-manager-submission-accessibility@ /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/accessibility
+├── @axe-core/playwright@4.11.1
+├── @playwright/test@1.56.1
+└── lighthouse@13.0.1
+

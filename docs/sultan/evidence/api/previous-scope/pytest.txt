@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /repo
+configfile: pyproject.toml
+plugins: cov-7.1.0, asyncio-1.5.0, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collected 49 items
+
+tests/team/sultan/test_circulation_api.py .............................. [ 61%]
+.............x..x..                                                      [100%]
+
+--------- generated xml file: /repo/docs/sultan/evidence/api/junit.xml ---------
+=========================== short test summary info ============================
+XFAIL tests/team/sultan/test_circulation_api.py::test_borrow_business_rules[refreshed_overdue] - LM-SQ-01: persisted overdue loan did not block another borrow
+XFAIL tests/team/sultan/test_circulation_api.py::test_multi_copy_repeat_has_no_duplicate_loan - LM-SQ-02: same-member same-title retry created a second loan
+======================== 47 passed, 2 xfailed in 28.44s ========================

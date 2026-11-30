@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="2" tests="49" time="27.766" timestamp="2026-11-29T10:01:32.125852+00:00" hostname="bugs-Aspire-A315-24P"><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[existing_integer-$existing]" time="0.720" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[missing_positive_integer-$missing]" time="0.496" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[zero_integer-0]" time="0.455" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[negative_integer--1]" time="0.453" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[coercible_integer_string-$numeric_string]" time="0.567" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[non_numeric-not-an-id]" time="0.422" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[non_integral-1.5]" time="0.438" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[object-value7]" time="0.413" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[null-None]" time="0.434" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_book_input[omitted-$omit]" time="0.417" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[existing_integer-$existing]" time="0.745" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[missing_positive_integer-$missing]" time="0.561" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[zero_integer-0]" time="0.722" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[negative_integer--1]" time="0.557" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[coercible_integer_string-$numeric_string]" time="0.667" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[non_numeric-not-an-id]" time="0.656" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[non_integral-1.5]" time="0.588" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[object-value7]" time="0.608" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[null-None]" time="0.667" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_member_input[omitted-$omit]" time="0.657" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[existing_integer-$existing]" time="0.532" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[missing_positive_integer-$missing]" time="0.526" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[zero_integer-0]" time="0.509" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[negative_integer--1]" time="0.542" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[coercible_integer_string-$numeric_string]" time="0.582" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[non_numeric-not-an-id]" time="0.476" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[non_integral-1.5]" time="0.470" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[object-value7]" time="0.522" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_generated_return_path[null-None]" time="0.441" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_active_loan_boundary[exclusiveMaximum_-1-4]" time="0.538" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_active_loan_boundary[exclusiveMaximum_+0-5]" time="0.513" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_active_loan_boundary[exclusiveMaximum_+1-6]" time="0.512" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_membership_boundary[minimum_-1--1]" time="0.454"><failure message="AssertionError: {&quot;id&quot;:1,&quot;copy_id&quot;:1,&quot;member_id&quot;:1,&quot;loaned_by_id&quot;:1,&quot;book&quot;:{&quot;id&quot;:1,&quot;isbn&quot;:&quot;SQE-target&quot;,&quot;title&quot;:&quot;SQE target&quot;},&quot;member&quot;:{&quot;id&quot;:1,&quot;full_name&quot;:&quot;Member&quot;,&quot;email&quot;:&quot;member@test.dev&quot;},&quot;loan_date&quot;:&quot;2026-11-29&quot;,&quot;due_date&quot;:&quot;2026-12-13&quot;,&quot;returned_at&quot;:null,&quot;status&quot;:&quot;active&quot;,&quot;renewals&quot;:0,&quot;created_at&quot;:&quot;2026-11-29T10:01:50.106819Z&quot;}&#10;assert 201 == 403&#10; +  where 201 = &lt;Response [201 Created]&gt;.status_code">client = &lt;httpx.AsyncClient object at 0x7b02aba13e90&gt;
+db_session = &lt;sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab6da8a0&gt;
+member = &lt;app.models.member.Member object at 0x7b02ab6dbb60&gt;
+auth_headers = &lt;function auth_headers.&lt;locals&gt;._headers at 0x7b02ab73bb00&gt;
+case = 'minimum_-1', days = -1
+
+    @pytest.mark.parametrize(("case", "days"), CASES["boundaries"]["membership_days_remaining"].items())
+    async def test_membership_boundary(client, db_session, member, auth_headers, case, days):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        member.membership_expires_at = date.today() + timedelta(days=days)
+        await db_session.commit()
+        response = await client.post(URL, json={"book_id": book.id}, headers=auth_headers(member))
+        if days &gt;= 0:
+            assert response.status_code == 201, response.text
+            assert (await snapshot(db_session, copy_id))[0] == "on_loan"
+        else:
+&gt;           problem(response, 403, "inactive_member")
+
+tests/team/sultan/test_circulation_api.py:196: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+response = &lt;Response [201 Created]&gt;, status = 403, code = 'inactive_member'
+
+    def problem(response, status, code=None):
+&gt;       assert response.status_code == status, response.text
+E       AssertionError: {"id":1,"copy_id":1,"member_id":1,"loaned_by_id":1,"book":{"id":1,"isbn":"SQE-target","title":"SQE target"},"member":{"id":1,"full_name":"Member","email":"member@test.dev"},"loan_date":"2026-11-29","due_date":"2026-12-13","returned_at":null,"status":"active","renewals":0,"created_at":"2026-11-29T10:01:50.106819Z"}
+E       assert 201 == 403
+E        +  where 201 = &lt;Response [201 Created]&gt;.status_code
+
+tests/team/sultan/test_circulation_api.py:63: AssertionError</failure></testcase><testcase classname="tests.team.sultan.test_circulation_api" name="test_membership_boundary[minimum_+0-0]" time="0.520" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_membership_boundary[minimum_+1-1]" time="0.512" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_return_fine_boundary[minimum_-1-0]" time="0.668" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_return_fine_boundary[minimum_+0-1]" time="0.553" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_return_fine_boundary[minimum_+1-2]" time="0.535" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[overdue]" time="0.608" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[fine]" time="0.588" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[foreign_queue]" time="0.611" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[no_copy]" time="0.556"><failure message="AttributeError: 'str' object has no attribute 'value'">client = &lt;httpx.AsyncClient object at 0x7b02ab305580&gt;
+db_session = &lt;sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab2c2b10&gt;
+member = &lt;app.models.member.Member object at 0x7b02ab335430&gt;
+other_member = &lt;app.models.member.Member object at 0x7b02ab334620&gt;
+auth_headers = &lt;function auth_headers.&lt;locals&gt;._headers at 0x7b02ab3393a0&gt;
+block = 'no_copy'
+
+    @pytest.mark.parametrize(
+        "block", ["overdue", "fine", "foreign_queue", "no_copy", "owner_queue", "refreshed_overdue"]
+    )
+    async def test_borrow_business_rules(client, db_session, member, other_member, auth_headers, block):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        if block in {"overdue", "fine", "refreshed_overdue"}:
+            _, other_copy = await book_and_copy(db_session, "prior")
+            loan = await make_loan(db_session, other_copy, member, 1)
+            if block == "fine":
+                loan.status = LoanStatus.RETURNED
+                loan.returned_at = date.today()
+                other_copy.status = "available"
+                db_session.add(
+                    Fine(
+                        loan_id=loan.id,
+                        amount=Decimal("0.50"),
+                        reason="Synthetic",
+                        status=FineStatus.PENDING,
+                    )
+                )
+            if block == "refreshed_overdue":
+                loan.status = LoanStatus.OVERDUE
+        queue = None
+        if block in {"foreign_queue", "owner_queue"}:
+            queue = Reservation(
+                book_id=book.id, member_id=(member.id if block == "owner_queue" else other_member.id)
+            )
+            db_session.add(queue)
+        if block == "no_copy":
+            copy.status = "maintenance"
+        await db_session.commit()
+&gt;       before = await snapshot_by_id(db_session, copy_id)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/team/sultan/test_circulation_api.py:252: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = &lt;sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab2c2b10&gt;
+copy_id = 1
+
+    async def snapshot_by_id(db, copy_id):
+        copy = await db.get(BookCopy, copy_id)
+        loans = (await db.scalars(select(Loan).where(Loan.copy_id == copy_id))).all()
+        fines = (await db.scalars(select(Fine).join(Loan).where(Loan.copy_id == copy_id))).all()
+        return (
+&gt;           copy.status.value,
+            ^^^^^^^^^^^^^^^^^
+            sorted((loan.id, loan.status.value, str(loan.returned_at)) for loan in loans),
+            sorted((fine.loan_id, str(fine.amount)) for fine in fines),
+        )
+E       AttributeError: 'str' object has no attribute 'value'
+
+tests/team/sultan/test_circulation_api.py:46: AttributeError</failure></testcase><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[owner_queue]" time="0.666"><failure message="AssertionError: assert 'available' == 'on_loan'&#10;  &#10;  - on_loan&#10;  + available">client = &lt;httpx.AsyncClient object at 0x7b02ab5790a0&gt;
+db_session = &lt;sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab39d6a0&gt;
+member = &lt;app.models.member.Member object at 0x7b02ab39e090&gt;
+other_member = &lt;app.models.member.Member object at 0x7b02ab39d520&gt;
+auth_headers = &lt;function auth_headers.&lt;locals&gt;._headers at 0x7b02ab393d80&gt;
+block = 'owner_queue'
+
+    @pytest.mark.parametrize(
+        "block", ["overdue", "fine", "foreign_queue", "no_copy", "owner_queue", "refreshed_overdue"]
+    )
+    async def test_borrow_business_rules(client, db_session, member, other_member, auth_headers, block):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        if block in {"overdue", "fine", "refreshed_overdue"}:
+            _, other_copy = await book_and_copy(db_session, "prior")
+            loan = await make_loan(db_session, other_copy, member, 1)
+            if block == "fine":
+                loan.status = LoanStatus.RETURNED
+                loan.returned_at = date.today()
+                other_copy.status = "available"
+                db_session.add(
+                    Fine(
+                        loan_id=loan.id,
+                        amount=Decimal("0.50"),
+                        reason="Synthetic",
+                        status=FineStatus.PENDING,
+                    )
+                )
+            if block == "refreshed_overdue":
+                loan.status = LoanStatus.OVERDUE
+        queue = None
+        if block in {"foreign_queue", "owner_queue"}:
+            queue = Reservation(
+                book_id=book.id, member_id=(member.id if block == "owner_queue" else other_member.id)
+            )
+            db_session.add(queue)
+        if block == "no_copy":
+            copy.status = "maintenance"
+        await db_session.commit()
+        before = await snapshot_by_id(db_session, copy_id)
+        response = await client.post(URL, json={"book_id": book.id}, headers=auth_headers(member))
+        if block == "refreshed_overdue":
+            if response.status_code == 201:
+                assert (await snapshot(db_session, copy_id))[0] == "on_loan"
+                pytest.xfail("LM-SQ-01: persisted overdue loan did not block another borrow")
+            problem(response, 422, "has_overdue_loans")
+            assert await snapshot(db_session, copy_id) == before
+        elif block == "owner_queue":
+            assert response.status_code == 201, response.text
+&gt;           assert (await snapshot_by_id(db_session, copy_id))[0] == "on_loan"
+E           AssertionError: assert 'available' == 'on_loan'
+E             
+E             - on_loan
+E             + available
+
+tests/team/sultan/test_circulation_api.py:262: AssertionError</failure></testcase><testcase classname="tests.team.sultan.test_circulation_api" name="test_borrow_business_rules[refreshed_overdue]" time="0.777"><skipped type="pytest.xfail" message="LM-SQ-01: persisted overdue loan did not block another borrow" /></testcase><testcase classname="tests.team.sultan.test_circulation_api" name="test_single_copy_retry_and_staff_return" time="1.010" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_recovery_after_flushed_database_write" time="0.640" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_multi_copy_repeat_has_no_duplicate_loan" time="0.611"><skipped type="pytest.xfail" message="LM-SQ-02: same-member same-title retry created a second loan" /></testcase><testcase classname="tests.team.sultan.test_circulation_api" name="test_auth_and_self_borrow_decisions" time="0.662" /><testcase classname="tests.team.sultan.test_circulation_api" name="test_spec_change_regenerates_two_independent_boundary_sets" time="0.003" /></testsuite></testsuites>

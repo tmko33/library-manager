@@ -1,0 +1,10 @@
+110	Informational	Authentication Request Identified
+1	Informational	Information Disclosure - Sensitive Information in URL
+11	Informational	Information Disclosure - Suspicious Comments
+8	Informational	Modern Web Application
+1	Informational	Session Management Response Identified
+1	Low	Timestamp Disclosure - Unix
+117	Low	X-Content-Type-Options Header Missing
+8	Medium	Content Security Policy (CSP) Header Not Set
+10	Medium	Cross-Domain Misconfiguration
+8	Medium	Missing Anti-clickjacking Header

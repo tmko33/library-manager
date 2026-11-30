@@ -1,0 +1,3 @@
+# Preserve exact runner output, including its original line endings.
+evidence/** -text -whitespace
+*.pdf binary

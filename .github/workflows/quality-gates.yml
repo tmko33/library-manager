@@ -1,0 +1,291 @@
+# Team quality gates. Any failed step fails its job: nothing here uses
+# continue-on-error or "|| true". Thresholds are explained in docs/quality-gates.md.
+#
+# The three jobs do not depend on each other on purpose. GitHub counts a skipped
+# job as passed, so a "needs:" chain could let a failed pull request be merged.
+name: Quality gates
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-gates-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  coverage:
+    name: Business rule coverage (100%)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: library_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d library_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Team tests with 100% statement and branch coverage of the services
+        run: >
+          pytest tests/team
+          --cov=app/services --cov-branch
+          --cov-report=term-missing --cov-report=xml:coverage.xml
+          --cov-fail-under=100
+
+      - name: Keep the coverage report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-report
+          path: coverage.xml
+          if-no-files-found: warn
+
+  mutation:
+    name: Mutation score (at least 94%)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CONFIG: tests/mutation/cosmic-ray-ci.toml
+      SESSION: tests/mutation/session.sqlite
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies and the custom operators
+        run: pip install -e ".[dev]" -e tests/mutation
+
+      - name: Remove old committed results
+        run: rm -rf tests/mutation/results
+
+      # If the tests failed on unchanged code, every mutant would look killed.
+      - name: Baseline run on unchanged code
+        run: cosmic-ray baseline "$CONFIG"
+
+      - name: Create the mutants
+        run: cosmic-ray init "$CONFIG" "$SESSION"
+
+      - name: Skip mutants that say nothing about the tests
+        run: python tests/mutation/skip_invalid.py "$SESSION"
+
+      - name: Run the mutants
+        run: cosmic-ray exec "$CONFIG" "$SESSION"
+
+      - name: Mutation quality gate
+        run: python tests/mutation/summary.py "$SESSION" 94
+
+      - name: Show the summary on the run page
+        if: always() && hashFiles('tests/mutation/results/summary.txt') != ''
+        run: |
+          {
+            echo '### Mutation testing'
+            echo '```'
+            cat tests/mutation/results/summary.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the mutation results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: mutation-results
+          path: tests/mutation/results/
+          if-no-files-found: warn
+
+  e2e:
+    name: Use cases (Playwright)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: |
+            frontend/package-lock.json
+            tests/team/e2e/package-lock.json
+
+      - name: Start the database and the API
+        run: docker compose up -d --build --wait
+
+      - name: Load the demo data
+        run: docker compose exec -T api python -m scripts.seed
+
+      - name: Install the web interface
+        run: npm ci
+        working-directory: frontend
+
+      - name: Install Playwright and its browser
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+        working-directory: tests/team/e2e
+
+      # Playwright starts the web interface itself.
+      - name: Use case tests
+        run: npx playwright test
+        working-directory: tests/team/e2e
+
+      - name: Show the API log when something failed
+        if: failure()
+        run: docker compose logs api
+
+      - name: Keep the Playwright report and screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: |
+            tests/team/e2e/playwright-report/
+            tests/team/e2e/test-results/
+          if-no-files-found: warn
+
+  sonarqube:
+    name: SonarQube quality gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: library_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d library_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      # A temporary server that exists only while this job runs.
+      SONAR_HOST_URL: http://localhost:9000
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Measure coverage for SonarQube
+        run: >
+          pytest tests/team
+          --cov=app/services --cov-branch --cov-report=xml:coverage.xml
+
+      - name: Start a temporary SonarQube server
+        run: |
+          docker run -d --name sonarqube -p 9000:9000 \
+            -e SONAR_ES_BOOTSTRAP_CHECKS_DISABLE=true \
+            sonarqube:26.11.0.134175-community
+          for attempt in $(seq 1 60); do
+            if curl -fsS "$SONAR_HOST_URL/api/system/status" | grep -q '"status":"UP"'; then
+              echo "SonarQube is up"
+              exit 0
+            fi
+            sleep 5
+          done
+          docker logs sonarqube
+          echo "SonarQube did not start in time"
+          exit 1
+
+      # admin/admin is the published default of a new server. This one is thrown
+      # away at the end of the job and cannot be reached from outside the runner.
+      - name: Create the project, the quality gate and an access token
+        shell: bash
+        run: |
+          api() { curl -fsS -u admin:admin -X POST "$SONAR_HOST_URL/api/$1" "${@:2}"; }
+          condition() {
+            api qualitygates/create_condition -d gateName=library-gate \
+              -d metric="$1" -d op="$2" -d error="$3" -o /dev/null
+          }
+
+          api projects/create -d project=library-manager \
+            --data-urlencode "name=Library Manager" -o /dev/null
+          api qualitygates/create -d name=library-gate -o /dev/null
+
+          # Each line fails the gate when: metric, operator, limit
+          condition coverage LT 100
+          condition software_quality_blocker_issues GT 1
+          condition software_quality_security_rating GT 3
+          condition software_quality_maintainability_rating GT 1
+          condition duplicated_lines_density GT 3
+
+          api qualitygates/select -d gateName=library-gate \
+            -d projectKey=library-manager -o /dev/null
+          token=$(api user_tokens/generate -d name=ci | jq -er .token)
+          echo "::add-mask::$token"
+          echo "SONAR_TOKEN=$token" >> "$GITHUB_ENV"
+
+      # sonar.qualitygate.wait makes this step fail when the gate fails.
+      - name: Scan and check the quality gate
+        uses: SonarSource/sonarqube-scan-action@v8.5.1
+        with:
+          args: >
+            -Dsonar.python.coverage.reportPaths=coverage.xml
+            -Dsonar.coverage.exclusions=app/*.py,app/api/**,app/core/**,app/db/**,app/models/**,app/repositories/**,app/schemas/**,frontend/**
+            -Dsonar.qualitygate.wait=true
+            -Dsonar.qualitygate.timeout=300
+
+      - name: Record the gate result and measures
+        if: always() && env.SONAR_TOKEN != ''
+        shell: bash
+        run: |
+          mkdir -p sonar-report
+          get() { curl -fsS -u admin:admin "$SONAR_HOST_URL/api/$1"; }
+          get "qualitygates/project_status?projectKey=library-manager" \
+            | jq . | tee sonar-report/quality-gate.json
+          get "measures/component?component=library-manager&metricKeys=ncloc,complexity,cognitive_complexity,coverage,duplicated_lines_density,sqale_index,software_quality_blocker_issues,software_quality_reliability_rating,software_quality_security_rating,software_quality_maintainability_rating" \
+            | jq . | tee sonar-report/measures.json
+          {
+            echo "### SonarQube quality gate: $(jq -r .projectStatus.status sonar-report/quality-gate.json)"
+            echo
+            echo "| Metric | Fails when | Actual | Status |"
+            echo "| --- | --- | --- | --- |"
+            jq -r '.projectStatus.conditions[]
+              | "| \(.metricKey) | \(.comparator) \(.errorThreshold) | \(.actualValue // "no value") | \(.status) |"' \
+              sonar-report/quality-gate.json
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the SonarQube report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: sonarqube-report
+          path: sonar-report/
+          if-no-files-found: warn

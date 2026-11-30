@@ -6,11 +6,45 @@ from typing import Any
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from pydantic import BaseModel
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.core.exceptions import AppError
 
 PROBLEM_CONTENT_TYPE = "application/problem+json"
+
+
+class ProblemFieldError(BaseModel):
+    field: str
+    message: str
+    type: str
+
+
+class ProblemDetails(BaseModel):
+    type: str
+    title: str
+    status: int
+    detail: str
+    instance: str
+    code: str
+    errors: list[ProblemFieldError] | None = None
+
+
+def problem_responses(descriptions: dict[int, str]) -> dict[int | str, dict[str, Any]]:
+    schema = ProblemDetails.model_json_schema()
+    # Inline the validation-field shape so the references are valid at the OpenAPI root.
+    schema.pop("$defs")
+    schema["properties"]["errors"] = {
+        "type": "array",
+        "items": ProblemFieldError.model_json_schema(),
+    }
+    return {
+        status: {
+            "description": description,
+            "content": {PROBLEM_CONTENT_TYPE: {"schema": schema}},
+        }
+        for status, description in descriptions.items()
+    }
 
 
 def _problem_response(

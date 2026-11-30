@@ -4,6 +4,7 @@ from fastapi import APIRouter, status
 
 from app.api.deps import CurrentMember, PageDep, SessionDep, StaffMember, is_staff
 from app.core.exceptions import ForbiddenError
+from app.core.handlers import problem_responses
 from app.core.pagination import Page
 from app.models.reservation import ReservationStatus
 from app.schemas.reservation import ReservationCreate, ReservationRead
@@ -40,11 +41,20 @@ async def list_reservations(
     response_model=ReservationRead,
     status_code=status.HTTP_201_CREATED,
     summary="Reserve a book",
+    responses=problem_responses(
+        {
+            401: "Authentication required",
+            403: "Reservation forbidden or membership inactive",
+            404: "Book or member not found",
+            409: "Copy available or reservation already exists",
+            422: "Invalid input or reservation limit reached",
+        }
+    ),
 )
 async def create_reservation(
     data: ReservationCreate, session: SessionDep, current: CurrentMember
 ) -> ReservationRead:
-    target_member = data.member_id or current.id
+    target_member = current.id if data.member_id is None else data.member_id
     if data.member_id is not None and data.member_id != current.id and not is_staff(current):
         raise ForbiddenError("You cannot reserve books on behalf of another member.")
 

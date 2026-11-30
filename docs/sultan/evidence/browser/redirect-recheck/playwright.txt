@@ -1,0 +1,39 @@
+
+Running 1 test using 1 worker
+
+(node:454031) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing (6.9s)
+
+
+  1) tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/books\/2$/
+    Received string:  "http://127.0.0.1:15139/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="es">…</html>
+           - unexpected value "http://127.0.0.1:15139/"
+
+
+      64 |       await login(page, data.email);
+      65 |       try {
+    > 66 |         await expect(page).toHaveURL(new RegExp(`/books/${data.book}$`));
+         |                            ^
+      67 |       } catch (redirectError) {
+      68 |         await capture(page, info, 'borrow-login-redirect');
+      69 |         expect(await matchingLoans(page, data)).toEqual([]);
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/circulation.spec.cjs:66:28
+
+    attachment #1: borrow-login-redirect (image/png) ───────────────────────────────────────────────
+    docs/sultan/evidence/browser/redirect-recheck/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-redirect-ccac54865d5bfa1a7ec80880d948cbe9ab92bb7a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/sultan/evidence/browser/redirect-recheck/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/error-context.md
+
+  1 failed
+    tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing 

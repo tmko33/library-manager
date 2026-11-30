@@ -1,0 +1,20 @@
+file,source OOXML part,SHA-256 of unmodified bytes,original caption
+area1-fig-04-sonarqube-baseline.png,word/media/image60.png,7f0ccaec569e31819f7f440f205afb81a9178feada3663abb879b0a02c21c719,"Figure 4: Baseline dashboard, overall code, 29 November 2026"
+area1-fig-05-sonarqube-blocker.png,word/media/image61.png,28c08828f645002a3c83cba417e397387e689d719f5e3a61313a11b1ccf6ed83,Figure 5: Reliability snapshot showing one Blocker issue
+area1-fig-08-borrow-cfg-single.png,word/media/image58.png,655c413f1f548cd1547b8f42b1bb13acf4f2ec04d7a582c46343ce87d22b0d2d,Figure 8: CFG with each if as one decision
+area1-fig-09-borrow-cfg-split.png,word/media/image59.png,837d9fa2f633a82eb44eedbd1b405802950d881a69e3a6c67fd5d6eea6c980d5,Figure 9: CFG with compound conditions split
+area1-fig-24-mcc-team-tests.png,word/media/image18.png,17f20178d776410202ea7b5817dc0b13b1ecd9f799a4b4efa11f836a77b0bbf5,"Figure 24: 36 team tests passed after row 4 was added (29 November, about 12:04)."
+area1-fig-28-service-coverage.png,word/media/image22.png,f13e7349d22b994c5cd9b865b620a6ea5352e755134c209eb6d11f939b19f2d2,Figure 28: 100% statement and branch coverage of all service files
+area1-fig-35-mutation-first.png,word/media/image28.png,018f8492bc88ad7b7649f0158cefe086b1eaf69cb1020a65a5cd5f6150205757,Figure 35: Mutation score by file and by custom operator
+area1-fig-38-mutation-second.png,word/media/image31.png,aecac24e4fce934af36cbbfbcf8f55a8a2d0d7bd80924c9f8a87e755880e3e11,"Figure 38: Second run, mutation score of 94.10 percent"
+area1-fig-42-ci-billing-lock.png,word/media/image35.png,3da1697c4e637ca51083601efebd6a720cd61dc10df36a991539ff550c1bd81f,Figure 42: All checks failed because the jobs were not started
+area1-fig-43-redirect-baseline-tests.png,word/media/image36.png,a551a0da5e61834bf2fd90c89e2b841546d5e69355a11d90614d31583be185ec,"Figure 43: UC01 results, six passed and A1 failed"
+area1-fig-52-redirect-fix-tests.png,word/media/image45.png,9a4ea67f3fd8fe9a4db968f3b9b4cb935e49f71f20ac451beee0e896c63fcdcd,Figure 52: All 14 use case tests passing with the fix
+area1-fig-54-fishbone-redirect.png,word/media/image65.png,0ffaba6b5e997df4d2c5401499976523152e49586fc0f22443e67aa6397e4a8a,Figure 54: Fishbone diagram for DEF-005 (corrected about 16:10: the first version wrongly said the README does not mention returning to the page; the frontend README lists redirect-back)
+area1-fig-55-fishbone-personal-pages.png,word/media/image66.png,f40d4e13da0fb059404533d69d7447b52ad6418a5b4cf3e24b1736575820e610,Figure 55: Fishbone diagram for DEF-003
+area1-fig-56-defect-pareto.png,word/media/image70.png,2f12b46c080b9e22ea475cff1168915fe4eea0fba24a81707a39cd028e9f8854,Figure 56: Pareto chart of the five defects
+area1-fig-59-circulation-code-map.png,word/media/image57.png,cde5bc3a9a6dc711549cbca5547bb7b44f5c460d8406081c32293ef4df4d7b48,Figure 59: Circulation code map
+area1-fig-62-fr12-team-tests.png,word/media/image49.png,f9106dfc7caca4d556c11ca269edc5a2c38ef87feb8778d734b4443d4446a678,"Figure 62: All 170 team tests passing, including the 4 FR12 cases"
+area1-fig-68-team-browser-results.png,word/media/image55.png,ce0820fd982d963a70abbf12fff47a5aa86a950354e0363832792dac25c482fb,"Figure 68: All use case tests on team-setup: 14 passed, UC01-A1 failed"
+area1-fig-69-fr13-github-evidence.jpg,word/media/image69.jpg,04ad625d7668aaf6ca4f9594fa8b38f92a3c900a10f1373bd718e074cfb961a1,Figure 69: Issue #3 with the automated evidence comment
+area1-fig-70-sonarscanner-version.png,word/media/image56.png,f1c55c97d5704d00460b5041dfcbee5a0141c5b7e4cb01c72a379239a1bbee71,Figure 70: SonarScanner CLI version

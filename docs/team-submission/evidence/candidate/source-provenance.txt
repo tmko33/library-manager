@@ -1,0 +1,12 @@
+Application test commit b380e47a3c4cf0598e3afb1a265b06b1d49f2177
+Backend source tree 0a19a8f7968fcbd6110ae1fc999d62dac947fc01
+Frontend source tree 9f21af07423fe5411f7666660270cb514086d2f1
+Python 3.12.16
+psql (PostgreSQL) 18.6 (Debian 18.6-1.pgdg13+2)
+pytest 9.2.0
+v22.22.1
+Google Chrome 157.0.8103.38 
+
+Published application commit after omitting expired synthetic tokens in historical k6 summaries: 117d93560fc41cce676ae5def02c1ac15c0ece74
+Published redirect and accessibility baseline equivalent: 1dd84c94ae059d86581700becd6a788604cce79c
+Production source trees match the tested application commit.

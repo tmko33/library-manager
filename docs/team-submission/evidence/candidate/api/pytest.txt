@@ -1,0 +1,51 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /repo
+configfile: pyproject.toml
+plugins: cov-7.1.0, asyncio-1.5.0, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collected 387 items
+
+tests/integration/test_auth.py ......                                    [  1%]
+tests/integration/test_business_rules.py ..........                      [  4%]
+tests/integration/test_catalogue.py .....                                [  5%]
+tests/integration/test_circulation.py ...........                        [  8%]
+tests/integration/test_loans.py .....                                    [  9%]
+tests/integration/test_observability.py ....                             [ 10%]
+tests/integration/test_reference_and_members.py ........                 [ 12%]
+tests/integration/test_seed.py ..                                        [ 13%]
+tests/team/sultan/test_circulation_api.py .............................. [ 20%]
+.............................................                            [ 32%]
+tests/team/sultan/test_draft_requirements.py ........................... [ 39%]
+........................................................                 [ 54%]
+tests/team/test_borrow_paths.py ..........                               [ 56%]
+tests/team/test_catalogue_members.py ................................... [ 65%]
+...................................................                      [ 78%]
+tests/team/test_fines_reservations.py ................................   [ 87%]
+tests/team/test_loan_return_renew.py ..........................          [ 93%]
+tests/team/test_mutation_gaps.py ............                            [ 96%]
+tests/team/test_return_access.py ....                                    [ 97%]
+tests/unit/test_config.py ....                                           [ 98%]
+tests/unit/test_security.py ....                                         [100%]
+
+- generated xml file: /repo/docs/team-submission/evidence/candidate/api/junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                  Stmts   Miss Branch BrPart  Cover
+-----------------------------------------------------------------------
+app/services/__init__.py                 11      0      0      0   100%
+app/services/auth_service.py             27      0      4      0   100%
+app/services/base.py                      6      0      0      0   100%
+app/services/book_service.py             69      0     22      0   100%
+app/services/branch_service.py           47      0     14      0   100%
+app/services/copy_service.py             50      0     16      0   100%
+app/services/country_service.py          37      0      8      0   100%
+app/services/fine_service.py             32      0      6      0   100%
+app/services/loan_service.py            123      0     46      0   100%
+app/services/member_service.py           42      0      8      0   100%
+app/services/reference_service.py        73      0     16      0   100%
+app/services/reservation_service.py      62      0     20      0   100%
+-----------------------------------------------------------------------
+TOTAL                                   579      0    160      0   100%
+======================= 387 passed in 156.10s (0:02:36) ========================

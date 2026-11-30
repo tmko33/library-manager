@@ -1,0 +1,20 @@
+
+> test
+> playwright test
+
+
+Running 2 tests using 1 worker
+
+(node:60507) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:60507) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 usability.spec.cjs:44:1 › U-A keyboard checkout and correction after the active loan limit rejection (4.7s)
+  ✓  2 usability.spec.cjs:123:1 › U-B complete a return and verify the confirmation and saved status (2.4s)
+
+  2 passed (10.6s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report ../../../../docs/team-submission/evidence/accessibility/playwright-report[39m
+[36m[39m

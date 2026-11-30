@@ -1,0 +1,15 @@
+2026-11-29T14:56:59+05:00
+df9d9c8968cf75e0993b64ce5c09a143d12380a3
+?? docs/sultan/
+?? tests/team/sultan/
+Linux 7.0.0-42-generic x86_64 GNU/Linux
+CPU(s):                                  8
+Model name:                              AMD Ryzen 3 7320U with Radeon Graphics
+               total        used        free      shared  buff/cache   available
+Mem:            6651        5672         237          12        1030         978
+Python 3.12.16
+18.6 (Debian 18.6-1.pgdg13+2)
+k6 v1.4.2+dirty (commit/5b725e8a6a-dirty, go1.25.3, linux/amd64)
+33361c129193ca901ad81c1a0ef2c03a7a089136442804bd6d30e7257d314f6d  tests/team/sultan/read-loan.k6.js
+f56a0e5bd0e374907342143d2a8829480be58b76a459df688bd4df3af8e5bb8b  docs/sultan/performance-protocol.md
+Synthetic performance loan ID: 12

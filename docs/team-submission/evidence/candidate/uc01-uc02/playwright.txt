@@ -1,0 +1,26 @@
+[WebServer] (node:139013) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:139040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 15 tests using 1 worker
+
+(node:139078) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 uc01-borrow-a-book.spec.ts:71:7 › main flow › UC01-M member finds a book, borrows it and still sees it after reloading (2.6s)
+  ✓   2 uc01-borrow-a-book.spec.ts:90:7 › alternative flows › UC01-A1 visitor logs in from the book page and returns to it to borrow (2.0s)
+  ✓   3 uc01-borrow-a-book.spec.ts:104:7 › alternative flows › UC01-A2 with no copy available the member reserves the title instead (2.9s)
+  ✓   4 uc01-borrow-a-book.spec.ts:127:7 › alternative flows › UC01-A3 first member in the queue borrows the returned copy (2.6s)
+  ✓   5 uc01-borrow-a-book.spec.ts:149:7 › exception flows › UC01-E1 a member with 5 active loans is refused another (2.2s)
+  ✓   6 uc01-borrow-a-book.spec.ts:164:7 › exception flows › UC01-E2 a copy held for another member in the queue is refused (2.5s)
+  ✓   7 uc01-borrow-a-book.spec.ts:184:7 › exception flows › UC01-E3 a member whose membership has expired is refused (2.6s)
+  ✓   8 uc02-process-a-return.spec.ts:93:7 › main flow › UC02-M librarian returns an overdue loan, takes payment and sees it saved (2.7s)
+  ✓   9 uc02-process-a-return.spec.ts:124:7 › alternative flows › UC02-A1 a return on time creates no fine (2.3s)
+  ✓  10 uc02-process-a-return.spec.ts:136:7 › alternative flows › UC02-A2 the returned copy is held for the member waiting for it (2.1s)
+  ✓  11 uc02-process-a-return.spec.ts:153:7 › alternative flows › UC02-A3 an administrator waives the fine (2.4s)
+  ✓  12 uc02-process-a-return.spec.ts:169:7 › exception flows › UC02-E1 a loan already returned elsewhere is not returned or fined twice (2.4s)
+  ✓  13 uc02-process-a-return.spec.ts:185:7 › exception flows › UC02-E2 a fine already paid elsewhere cannot be paid again (2.3s)
+  ✓  14 uc02-process-a-return.spec.ts:201:7 › exception flows › UC02-E3 a member cannot open the staff panel or settle the fine (2.3s)
+  ✓  15 uc02-process-a-return.spec.ts:214:7 › exception flows › UC02-E4 a librarian cannot waive the fine, even with a direct request (2.3s)
+
+  15 passed (39.9s)

@@ -1,0 +1,9 @@
+# AI use record
+
+| Tool | Purpose and outputs | Checks and student review |
+| --- | --- | --- |
+| Claude, as disclosed in the team project log | Historical test drafting, code map and diagrams | The log identifies the original project runs and commits. The present package checked selected original image bytes against the archive. Abdula’s present review remains pending. |
+| OpenAI Codex | Guided scope adaptation from CVAT to Library Manager. Drafted and ran API, browser, recovery and performance tests. Reviewed evidence, made implementation and CI changes, opened four verified issues with Sultan’s permission, and assembled the report and Git archive. | Compared test reports and test-level denominators, reran tests after fixture corrections, cross-checked persistent records with PostgreSQL, and visually checked the report. Sultan’s personal verification and viva preparation must be recorded by Sultan. |
+| OpenAI Codex | Added local usability, accessibility and defensive security checks, preserved screenshots and raw reports, and prepared the isolated contrast fix. | Measured the same book detail screen before and after. Checked passive scan scope and output, audited dependencies, and retained the original browser evidence. Maham’s personal verification remains pending. |
+
+Prompts for the original Sultan workstream are preserved in docs/sultan/prompt.txt. Further prompt subjects were the original CVAT-derived assignment plan, retaining Library Manager borrow and return for UC03 and UC04, running real tests and capturing original evidence, checking the submission PDF and ZIP against the rubric, and publishing verified GitHub issues. The conversation retains the original wording. Codex-generated commits are attributed to Codex. Existing team commits retain their recorded original authors. The report records team ownership as assignments. Team review and approval require the members’ own records.

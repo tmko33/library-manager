@@ -1,0 +1,23 @@
+
+> audit
+> node audit.mjs
+
+{"screen":"catalogue","url":"http://127.0.0.1:15146/","scores":{"accessibility":93,"best-practices":100,"seo":91},"violations":[{"rule":"color-contrast","impact":"serious","affectedNodes":18},{"rule":"heading-order","impact":"moderate","affectedNodes":1}]}
+{"screen":"login","url":"http://127.0.0.1:15146/login","scores":{"accessibility":94,"best-practices":100,"seo":91},"violations":[{"rule":"color-contrast","impact":"serious","affectedNodes":1}]}
+{"screen":"book-detail","url":"http://127.0.0.1:15146/books/1","scores":{"accessibility":93,"best-practices":100,"seo":91},"violations":[{"rule":"color-contrast","impact":"serious","affectedNodes":1}]}
+{"screen":"member-loans","url":"http://127.0.0.1:15146/loans","scores":{"accessibility":95,"best-practices":100,"seo":91},"violations":[{"rule":"color-contrast","impact":"serious","affectedNodes":1}]}
+{"screen":"member-reservations","url":"http://127.0.0.1:15146/reservations","scores":{"accessibility":100,"best-practices":100,"seo":91},"violations":[]}
+{"screen":"member-account","url":"http://127.0.0.1:15146/account","scores":{"accessibility":100,"best-practices":100,"seo":91},"violations":[]}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('heading', { name: 'Préstamos', exact: true, level: 1 }) to be visible[22m
+
+    at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/accessibility/audit.mjs:73:84 {
+  name: 'TimeoutError'
+}
+
+Node.js v22.22.1

@@ -1,0 +1,174 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /repo
+configfile: pyproject.toml
+plugins: cov-7.1.0, asyncio-1.5.0, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collected 49 items
+
+tests/team/sultan/test_circulation_api.py .............................. [ 61%]
+..F........FFx..x..                                                      [100%]
+
+=================================== FAILURES ===================================
+___________________ test_membership_boundary[minimum_-1--1] ____________________
+
+client = <httpx.AsyncClient object at 0x7b02aba13e90>
+db_session = <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab6da8a0>
+member = <app.models.member.Member object at 0x7b02ab6dbb60>
+auth_headers = <function auth_headers.<locals>._headers at 0x7b02ab73bb00>
+case = 'minimum_-1', days = -1
+
+    @pytest.mark.parametrize(("case", "days"), CASES["boundaries"]["membership_days_remaining"].items())
+    async def test_membership_boundary(client, db_session, member, auth_headers, case, days):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        member.membership_expires_at = date.today() + timedelta(days=days)
+        await db_session.commit()
+        response = await client.post(URL, json={"book_id": book.id}, headers=auth_headers(member))
+        if days >= 0:
+            assert response.status_code == 201, response.text
+            assert (await snapshot(db_session, copy_id))[0] == "on_loan"
+        else:
+>           problem(response, 403, "inactive_member")
+
+tests/team/sultan/test_circulation_api.py:196: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+response = <Response [201 Created]>, status = 403, code = 'inactive_member'
+
+    def problem(response, status, code=None):
+>       assert response.status_code == status, response.text
+E       AssertionError: {"id":1,"copy_id":1,"member_id":1,"loaned_by_id":1,"book":{"id":1,"isbn":"SQE-target","title":"SQE target"},"member":{"id":1,"full_name":"Member","email":"member@test.dev"},"loan_date":"2026-11-29","due_date":"2026-12-13","returned_at":null,"status":"active","renewals":0,"created_at":"2026-11-29T10:01:50.106819Z"}
+E       assert 201 == 403
+E        +  where 201 = <Response [201 Created]>.status_code
+
+tests/team/sultan/test_circulation_api.py:63: AssertionError
+_____________________ test_borrow_business_rules[no_copy] ______________________
+
+client = <httpx.AsyncClient object at 0x7b02ab305580>
+db_session = <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab2c2b10>
+member = <app.models.member.Member object at 0x7b02ab335430>
+other_member = <app.models.member.Member object at 0x7b02ab334620>
+auth_headers = <function auth_headers.<locals>._headers at 0x7b02ab3393a0>
+block = 'no_copy'
+
+    @pytest.mark.parametrize(
+        "block", ["overdue", "fine", "foreign_queue", "no_copy", "owner_queue", "refreshed_overdue"]
+    )
+    async def test_borrow_business_rules(client, db_session, member, other_member, auth_headers, block):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        if block in {"overdue", "fine", "refreshed_overdue"}:
+            _, other_copy = await book_and_copy(db_session, "prior")
+            loan = await make_loan(db_session, other_copy, member, 1)
+            if block == "fine":
+                loan.status = LoanStatus.RETURNED
+                loan.returned_at = date.today()
+                other_copy.status = "available"
+                db_session.add(
+                    Fine(
+                        loan_id=loan.id,
+                        amount=Decimal("0.50"),
+                        reason="Synthetic",
+                        status=FineStatus.PENDING,
+                    )
+                )
+            if block == "refreshed_overdue":
+                loan.status = LoanStatus.OVERDUE
+        queue = None
+        if block in {"foreign_queue", "owner_queue"}:
+            queue = Reservation(
+                book_id=book.id, member_id=(member.id if block == "owner_queue" else other_member.id)
+            )
+            db_session.add(queue)
+        if block == "no_copy":
+            copy.status = "maintenance"
+        await db_session.commit()
+>       before = await snapshot_by_id(db_session, copy_id)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/team/sultan/test_circulation_api.py:252: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab2c2b10>
+copy_id = 1
+
+    async def snapshot_by_id(db, copy_id):
+        copy = await db.get(BookCopy, copy_id)
+        loans = (await db.scalars(select(Loan).where(Loan.copy_id == copy_id))).all()
+        fines = (await db.scalars(select(Fine).join(Loan).where(Loan.copy_id == copy_id))).all()
+        return (
+>           copy.status.value,
+            ^^^^^^^^^^^^^^^^^
+            sorted((loan.id, loan.status.value, str(loan.returned_at)) for loan in loans),
+            sorted((fine.loan_id, str(fine.amount)) for fine in fines),
+        )
+E       AttributeError: 'str' object has no attribute 'value'
+
+tests/team/sultan/test_circulation_api.py:46: AttributeError
+___________________ test_borrow_business_rules[owner_queue] ____________________
+
+client = <httpx.AsyncClient object at 0x7b02ab5790a0>
+db_session = <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7b02ab39d6a0>
+member = <app.models.member.Member object at 0x7b02ab39e090>
+other_member = <app.models.member.Member object at 0x7b02ab39d520>
+auth_headers = <function auth_headers.<locals>._headers at 0x7b02ab393d80>
+block = 'owner_queue'
+
+    @pytest.mark.parametrize(
+        "block", ["overdue", "fine", "foreign_queue", "no_copy", "owner_queue", "refreshed_overdue"]
+    )
+    async def test_borrow_business_rules(client, db_session, member, other_member, auth_headers, block):
+        book, copy = await book_and_copy(db_session)
+        copy_id = copy.id
+        if block in {"overdue", "fine", "refreshed_overdue"}:
+            _, other_copy = await book_and_copy(db_session, "prior")
+            loan = await make_loan(db_session, other_copy, member, 1)
+            if block == "fine":
+                loan.status = LoanStatus.RETURNED
+                loan.returned_at = date.today()
+                other_copy.status = "available"
+                db_session.add(
+                    Fine(
+                        loan_id=loan.id,
+                        amount=Decimal("0.50"),
+                        reason="Synthetic",
+                        status=FineStatus.PENDING,
+                    )
+                )
+            if block == "refreshed_overdue":
+                loan.status = LoanStatus.OVERDUE
+        queue = None
+        if block in {"foreign_queue", "owner_queue"}:
+            queue = Reservation(
+                book_id=book.id, member_id=(member.id if block == "owner_queue" else other_member.id)
+            )
+            db_session.add(queue)
+        if block == "no_copy":
+            copy.status = "maintenance"
+        await db_session.commit()
+        before = await snapshot_by_id(db_session, copy_id)
+        response = await client.post(URL, json={"book_id": book.id}, headers=auth_headers(member))
+        if block == "refreshed_overdue":
+            if response.status_code == 201:
+                assert (await snapshot(db_session, copy_id))[0] == "on_loan"
+                pytest.xfail("LM-SQ-01: persisted overdue loan did not block another borrow")
+            problem(response, 422, "has_overdue_loans")
+            assert await snapshot(db_session, copy_id) == before
+        elif block == "owner_queue":
+            assert response.status_code == 201, response.text
+>           assert (await snapshot_by_id(db_session, copy_id))[0] == "on_loan"
+E           AssertionError: assert 'available' == 'on_loan'
+E             
+E             - on_loan
+E             + available
+
+tests/team/sultan/test_circulation_api.py:262: AssertionError
+--------- generated xml file: /repo/docs/sultan/evidence/api/junit.xml ---------
+=========================== short test summary info ============================
+XFAIL tests/team/sultan/test_circulation_api.py::test_borrow_business_rules[refreshed_overdue] - LM-SQ-01: persisted overdue loan did not block another borrow
+XFAIL tests/team/sultan/test_circulation_api.py::test_multi_copy_repeat_has_no_duplicate_loan - LM-SQ-02: same-member same-title retry created a second loan
+FAILED tests/team/sultan/test_circulation_api.py::test_membership_boundary[minimum_-1--1]
+FAILED tests/team/sultan/test_circulation_api.py::test_borrow_business_rules[no_copy]
+FAILED tests/team/sultan/test_circulation_api.py::test_borrow_business_rules[owner_queue]
+=================== 3 failed, 44 passed, 2 xfailed in 27.75s ===================

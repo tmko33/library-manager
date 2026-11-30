@@ -1,0 +1,23 @@
+
+Running 16 tests using 1 worker
+
+(node:28615) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-M · Member borrows an available copy (3.0s)
+  ✓   2 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A1 · Guest signs in from book detail and resumes borrowing (2.1s)
+  ✓   3 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-A2 · Borrow one of two copies (2.2s)
+  ✓   4 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E1 · Existing overdue loan blocks borrowing (1.5s)
+  ✓   5 tests/team/sultan/browser/circulation.spec.cjs:57:3 › UC03-E2 · Five active loans block another borrow (2.3s)
+  ✓   6 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-M · Owner returns their active loan (1.4s)
+  ✓   7 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A1 · Late return creates one fine (2.1s)
+  ✓   8 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-A2 · Librarian returns a member loan (2.0s)
+  ✓   9 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E1 · Stale page sees already returned rejection (2.5s)
+  ✓  10 tests/team/sultan/browser/circulation.spec.cjs:106:3 › UC04-E2 · Network interruption during return leaves loan active (2.0s)
+  ✓  11 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-member sees only their own records on Mis préstamos (1.5s)
+  ✓  12 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-member sees only their own records on Mis reservas (2.1s)
+  ✓  13 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-member sees only their own records on Mi cuenta (1.3s)
+  ✓  14 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-staff sees only their own records on Mis préstamos (2.3s)
+  ✓  15 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-staff sees only their own records on Mis reservas (1.3s)
+  ✓  16 tests/team/sultan/browser/circulation.spec.cjs:159:5 › FR13 · personal-staff sees only their own records on Mi cuenta (1.1s)
+
+  16 passed (33.8s)

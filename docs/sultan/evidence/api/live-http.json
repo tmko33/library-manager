@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-11-29T16:22:44.007085+05:00",
+  "base_url": "http://127.0.0.1:18039",
+  "database_ready": true,
+  "fixture": {
+    "member_id": 13,
+    "book_id": 18,
+    "loan_id": 15
+  },
+  "available_copies": [
+    1,
+    0,
+    1
+  ],
+  "loan_states": [
+    "active",
+    "returned"
+  ],
+  "repeat_return": "loan_already_returned",
+  "persisted_fines": 0,
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "request_id": "98f2d26e70b4472ba55d28bbefbd8f52"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/18",
+      "status": 200,
+      "request_id": "04ad8ac5fea34aaaa7dd1b2cd6abd85e"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans",
+      "status": 201,
+      "request_id": "689c7f63fbff43b383ffb84769e534be"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/15",
+      "status": 200,
+      "request_id": "6fb1dd45022b47068875391c8c83626b"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/18",
+      "status": 200,
+      "request_id": "4de3313f40c3457bab81920e4b707807"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans/15/return",
+      "status": 200,
+      "request_id": "26cd65ee370d4b5a92b02a40015e2f24"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/15",
+      "status": 200,
+      "request_id": "dd546de47e094882867600ce0af2c692"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/18",
+      "status": 200,
+      "request_id": "07bce18bf30847febadca91cc4302814"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans/15/return",
+      "status": 422,
+      "request_id": "4a15d1412c1745eb938bdfcc05d6825a"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/15",
+      "status": 200,
+      "request_id": "f4e0a5a46b0d4dc2a6910096eefad423"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/fines",
+      "status": 200,
+      "request_id": "154c037f299846968d89bbd5eebf88bd"
+    }
+  ],
+  "result": "pass"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "screen": "book-detail",
+    "url": "http://127.0.0.1:15147/books/1",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "violations": []
+  }
+]

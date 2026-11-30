@@ -1,0 +1,175 @@
+{
+  "config": {
+    "configFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/accessibility/playwright.config.cjs",
+    "rootDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/accessibility",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/usability.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/accessibility",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "usability.spec.cjs",
+      "file": "usability.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "U-A keyboard checkout and correction after the active loan limit rejection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:43.155Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "keyboard-form-submit-focus",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/test-results/usability-U-A-keyboard-che-e2211-active-loan-limit-rejection/attachments/keyboard-form-submit-focus-e4aba805e698c5ffb590081b7588909bfe430901.png"
+                    },
+                    {
+                      "name": "borrow-limit-rejection",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/test-results/usability-U-A-keyboard-che-e2211-active-loan-limit-rejection/attachments/borrow-limit-rejection-9883df98b41a0b7bba8ca1e3fcfb08092c4438b1.png"
+                    },
+                    {
+                      "name": "borrow-after-correction",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/test-results/usability-U-A-keyboard-che-e2211-active-loan-limit-rejection/attachments/borrow-after-correction-f68e4a6641702e2f6b54d91ecad9b393b952d354.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "cc06ef2915ae78177cf4-3f2569f0dc715bde2904",
+          "file": "usability.spec.cjs",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "U-B complete a return and verify the confirmation and saved status",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2376,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:24:48.421Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-confirmation",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/accessibility/test-results/usability-U-B-complete-a-r-20230-nfirmation-and-saved-status/attachments/return-confirmation-9c275a0a9126364f02989187259f4d74372c21b5.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "cc06ef2915ae78177cf4-ee5e7ca415ce896b575f",
+          "file": "usability.spec.cjs",
+          "line": 123,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T17:24:40.469Z",
+    "duration": 10578.364,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

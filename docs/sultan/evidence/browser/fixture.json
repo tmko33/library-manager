@@ -1,0 +1,101 @@
+{
+  "borrow-main": {
+    "email": "borrow-main@sample.org",
+    "member": 2,
+    "book": 1,
+    "title": "SQE borrow-main",
+    "copy": 1,
+    "copies": 1,
+    "loan": null
+  },
+  "borrow-login": {
+    "email": "borrow-login@sample.org",
+    "member": 3,
+    "book": 2,
+    "title": "SQE borrow-login",
+    "copy": 2,
+    "copies": 1,
+    "loan": null
+  },
+  "borrow-multi": {
+    "email": "borrow-multi@sample.org",
+    "member": 4,
+    "book": 3,
+    "title": "SQE borrow-multi",
+    "copy": 3,
+    "copies": 2,
+    "loan": null
+  },
+  "borrow-overdue": {
+    "email": "borrow-overdue@sample.org",
+    "member": 5,
+    "book": 4,
+    "title": "SQE borrow-overdue",
+    "copy": 5,
+    "copies": 1,
+    "loan": null
+  },
+  "borrow-limit": {
+    "email": "borrow-limit@sample.org",
+    "member": 6,
+    "book": 6,
+    "title": "SQE borrow-limit",
+    "copy": 7,
+    "copies": 1,
+    "loan": null
+  },
+  "return-main": {
+    "email": "return-main@sample.org",
+    "member": 7,
+    "book": 12,
+    "title": "SQE return-main",
+    "copy": 13,
+    "copies": 1,
+    "loan": 7
+  },
+  "return-late": {
+    "email": "return-late@sample.org",
+    "member": 8,
+    "book": 13,
+    "title": "SQE return-late",
+    "copy": 14,
+    "copies": 1,
+    "loan": 8
+  },
+  "return-staff": {
+    "email": "return-staff@sample.org",
+    "member": 9,
+    "book": 14,
+    "title": "SQE return-staff",
+    "copy": 15,
+    "copies": 1,
+    "loan": 9
+  },
+  "return-stale": {
+    "email": "return-stale@sample.org",
+    "member": 10,
+    "book": 15,
+    "title": "SQE return-stale",
+    "copy": 16,
+    "copies": 1,
+    "loan": 10
+  },
+  "return-missing": {
+    "email": "return-missing@sample.org",
+    "member": 11,
+    "book": 16,
+    "title": "SQE return-missing",
+    "copy": 17,
+    "copies": 1,
+    "loan": 11
+  },
+  "perf": {
+    "email": "perf@sample.org",
+    "member": 12,
+    "book": 17,
+    "title": "SQE perf",
+    "copy": 18,
+    "copies": 1,
+    "loan": 12
+  }
+}

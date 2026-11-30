@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-11-30T13:34:32.969523+05:00",
+  "base_url": "http://127.0.0.1:18049",
+  "database_ready": true,
+  "fixture": {
+    "member_id": 15,
+    "book_id": 22,
+    "loan_id": 20
+  },
+  "available_copies": [
+    1,
+    0,
+    1
+  ],
+  "loan_states": [
+    "active",
+    "returned"
+  ],
+  "repeat_return": "loan_already_returned",
+  "persisted_fines": 0,
+  "postgresql_readback": {
+    "copy_id": 23,
+    "copy_status": "available",
+    "loan_count_for_copy": 1,
+    "loan_status": "returned",
+    "fine_count": 0
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "request_id": "adf96f279a0c40d3a159540206b376dc"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/22",
+      "status": 200,
+      "request_id": "bf7c361656e74e9db2ed3893662c643a"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans",
+      "status": 201,
+      "request_id": "8f1e724feb8c4b6ebefa680d6a7a042d"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/20",
+      "status": 200,
+      "request_id": "b0698bc7d4344ed9b3c17cc09714db3d"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/22",
+      "status": 200,
+      "request_id": "2558e07d337244e78c4ceb1add0e0e9a"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans/20/return",
+      "status": 200,
+      "request_id": "0066fd6d31b44590b7157ff1ba7e449b"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/20",
+      "status": 200,
+      "request_id": "97dff4c6aaa34c6b9c066e04b1d327ea"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/books/22",
+      "status": 200,
+      "request_id": "4af5a2063b3b4be39ddd91b0487c21e8"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans/20/return",
+      "status": 422,
+      "request_id": "fc867ca795094573b9993d851abd9cd8"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/20",
+      "status": 200,
+      "request_id": "f08125d15b134baabc93a56d01fa2c7e"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/fines",
+      "status": 200,
+      "request_id": "69efcf0092904b46abd4b045473953ef"
+    }
+  ],
+  "result": "pass"
+}

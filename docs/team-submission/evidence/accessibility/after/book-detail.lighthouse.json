@@ -1,0 +1,4329 @@
+{
+  "lighthouseVersion": "13.0.1",
+  "requestedUrl": "http://127.0.0.1:15147/books/1",
+  "mainDocumentUrl": "http://127.0.0.1:15147/books/1",
+  "finalDisplayedUrl": "http://127.0.0.1:15147/books/1",
+  "finalUrl": "http://127.0.0.1:15147/books/1",
+  "fetchTime": "2026-11-30T08:35:13.034Z",
+  "gatherMode": "navigation",
+  "runWarnings": [],
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+  "environment": {
+    "networkUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+    "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "benchmarkIndex": 918,
+    "credits": {
+      "axe-core": "4.11.4"
+    }
+  },
+  "audits": {
+    "is-on-https": {
+      "id": "is-on-https",
+      "title": "Uses HTTPS",
+      "description": "All sites should be protected with HTTPS, even ones that don't handle sensitive data. This includes avoiding [mixed content](https://developers.google.com/web/fundamentals/security/prevent-mixed-content/what-is-mixed-content), where some resources are loaded over HTTP despite the initial request being served over HTTPS. HTTPS prevents intruders from tampering with or passively listening in on the communications between your app and your users, and is a prerequisite for HTTP/2 and many new web platform APIs. [Learn more about HTTPS](https://developer.chrome.com/docs/lighthouse/pwa/is-on-https/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "url",
+            "valueType": "url",
+            "label": "Insecure URL"
+          },
+          {
+            "key": "resolution",
+            "valueType": "text",
+            "label": "Request Resolution"
+          }
+        ],
+        "items": []
+      }
+    },
+    "redirects-http": {
+      "id": "redirects-http",
+      "title": "Redirects HTTP traffic to HTTPS",
+      "description": "Make sure that you redirect all HTTP traffic to HTTPS in order to enable secure web features for all your users. [Learn more](https://developer.chrome.com/docs/lighthouse/pwa/redirects-http/).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "errors-in-console": {
+      "id": "errors-in-console",
+      "title": "No browser errors logged to the console",
+      "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "sourceLocation",
+            "valueType": "source-location",
+            "label": "Source"
+          },
+          {
+            "key": "description",
+            "valueType": "code",
+            "label": "Description"
+          }
+        ],
+        "items": []
+      }
+    },
+    "image-aspect-ratio": {
+      "id": "image-aspect-ratio",
+      "title": "Displays images with correct aspect ratio",
+      "description": "Image display dimensions should match natural aspect ratio. [Learn more about image aspect ratio](https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": ""
+          },
+          {
+            "key": "url",
+            "valueType": "url",
+            "label": "URL"
+          },
+          {
+            "key": "displayedAspectRatio",
+            "valueType": "text",
+            "label": "Aspect Ratio (Displayed)"
+          },
+          {
+            "key": "actualAspectRatio",
+            "valueType": "text",
+            "label": "Aspect Ratio (Actual)"
+          }
+        ],
+        "items": []
+      }
+    },
+    "image-size-responsive": {
+      "id": "image-size-responsive",
+      "title": "Serves images with appropriate resolution",
+      "description": "Image natural dimensions should be proportional to the display size and the pixel ratio to maximize image clarity. [Learn how to provide responsive images](https://web.dev/articles/serve-responsive-images).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": ""
+          },
+          {
+            "key": "url",
+            "valueType": "url",
+            "label": "URL"
+          },
+          {
+            "key": "displayedSize",
+            "valueType": "text",
+            "label": "Displayed size"
+          },
+          {
+            "key": "actualSize",
+            "valueType": "text",
+            "label": "Actual size"
+          },
+          {
+            "key": "expectedSize",
+            "valueType": "text",
+            "label": "Expected size"
+          }
+        ],
+        "items": []
+      }
+    },
+    "deprecations": {
+      "id": "deprecations",
+      "title": "Avoids deprecated APIs",
+      "description": "Deprecated APIs will eventually be removed from the browser. [Learn more about deprecated APIs](https://developer.chrome.com/docs/lighthouse/best-practices/deprecations/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "value",
+            "valueType": "text",
+            "label": "Deprecation / Warning"
+          },
+          {
+            "key": "source",
+            "valueType": "source-location",
+            "label": "Source"
+          }
+        ],
+        "items": []
+      }
+    },
+    "third-party-cookies": {
+      "id": "third-party-cookies",
+      "title": "Avoids third-party cookies",
+      "description": "Third-party cookies may be blocked in some contexts. [Learn more about preparing for third-party cookie restrictions](https://privacysandbox.google.com/cookies/prepare/overview).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "name",
+            "valueType": "text",
+            "label": "Name"
+          },
+          {
+            "key": "url",
+            "valueType": "url",
+            "label": "URL"
+          }
+        ],
+        "items": []
+      }
+    },
+    "valid-source-maps": {
+      "id": "valid-source-maps",
+      "title": "Page has valid source maps",
+      "description": "Source maps translate minified code to the original source code. This helps developers debug in production. In addition, Lighthouse is able to provide further insights. Consider deploying source maps to take advantage of these benefits. [Learn more about source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "scriptUrl",
+            "valueType": "url",
+            "subItemsHeading": {
+              "key": "error"
+            },
+            "label": "URL"
+          },
+          {
+            "key": "sourceMapUrl",
+            "valueType": "url",
+            "label": "Map URL"
+          }
+        ],
+        "items": [
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffPublishersPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffMembersPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffLoansPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffFinesPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffCopiesPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffBranchesPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffBooksPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/staff/StaffAuthorsPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/RegisterPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/NotFoundPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/MyReservationsPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/MyLoansPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/LoginPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/CataloguePage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/BookDetailPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/pages/AccountPage.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/main.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/lib/format.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/lib/errors.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/lib/cn.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/StatusBadge.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/StaffRoute.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/StaffPageHeader.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/StaffLayout.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/ProtectedRoute.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/Pagination.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/Layout.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/Feedback.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/Controls.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/BookCard.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/components/Alert.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/auth/useAuth.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/auth/context.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/auth/AuthProvider.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/App.tsx",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/api/endpoints.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/src/api/client.ts",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react.js?v=d3156c9e",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react-router-dom.js?v=c42a6039",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react-DzzdRRWU.js?v=fc1c6fdf",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react-dom-D4NmSxir.js?v=fc1c6fdf",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react-dom_client.js?v=c3f9b891",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=d3156c9e",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/jsx-runtime-CvFKU3VQ.js?v=fc1c6fdf",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/node_modules/.vite/deps/@tanstack_react-query.js?v=411116a9",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/@vite/client",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/@react-refresh",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          },
+          {
+            "scriptUrl": "http://127.0.0.1:15147/@fs/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/frontend/node_modules/vite/dist/client/env.mjs",
+            "subItems": {
+              "type": "subitems",
+              "items": []
+            }
+          }
+        ]
+      }
+    },
+    "csp-xss": {
+      "id": "csp-xss",
+      "title": "Ensure CSP is effective against XSS attacks",
+      "description": "A strong Content Security Policy (CSP) significantly reduces the risk of cross-site scripting (XSS) attacks. [Learn how to use a CSP to prevent XSS](https://developer.chrome.com/docs/lighthouse/best-practices/csp-xss/)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "description",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "description"
+            },
+            "label": "Description"
+          },
+          {
+            "key": "directive",
+            "valueType": "code",
+            "subItemsHeading": {
+              "key": "directive"
+            },
+            "label": "Directive"
+          },
+          {
+            "key": "severity",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "severity"
+            },
+            "label": "Severity"
+          }
+        ],
+        "items": [
+          {
+            "severity": "High",
+            "description": "No CSP found in enforcement mode"
+          }
+        ]
+      }
+    },
+    "has-hsts": {
+      "id": "has-hsts",
+      "title": "Use a strong HSTS policy",
+      "description": "Deployment of the HSTS header significantly reduces the risk of downgrading HTTP connections and eavesdropping attacks. A rollout in stages, starting with a low max-age is recommended. [Learn more about using a strong HSTS policy.](https://developer.chrome.com/docs/lighthouse/best-practices/has-hsts)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "description",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "description"
+            },
+            "label": "Description"
+          },
+          {
+            "key": "directive",
+            "valueType": "code",
+            "subItemsHeading": {
+              "key": "directive"
+            },
+            "label": "Directive"
+          },
+          {
+            "key": "severity",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "severity"
+            },
+            "label": "Severity"
+          }
+        ],
+        "items": [
+          {
+            "severity": "High",
+            "description": "No HSTS header found"
+          }
+        ]
+      }
+    },
+    "origin-isolation": {
+      "id": "origin-isolation",
+      "title": "Ensure proper origin isolation with COOP",
+      "description": "The Cross-Origin-Opener-Policy (COOP) can be used to isolate the top-level window from other documents such as pop-ups. [Learn more about deploying the COOP header.](https://web.dev/articles/why-coop-coep#coop)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "description",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "description"
+            },
+            "label": "Description"
+          },
+          {
+            "key": "directive",
+            "valueType": "code",
+            "subItemsHeading": {
+              "key": "directive"
+            },
+            "label": "Directive"
+          },
+          {
+            "key": "severity",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "severity"
+            },
+            "label": "Severity"
+          }
+        ],
+        "items": [
+          {
+            "description": "No COOP header found",
+            "severity": "High"
+          }
+        ]
+      }
+    },
+    "clickjacking-mitigation": {
+      "id": "clickjacking-mitigation",
+      "title": "Mitigate clickjacking with XFO or CSP",
+      "description": "The `X-Frame-Options` (XFO) header or the `frame-ancestors` directive in the `Content-Security-Policy` (CSP) header control where a page can be embedded. These can mitigate clickjacking attacks by blocking some or all sites from embedding the page. [Learn more about mitigating clickjacking](https://developer.chrome.com/docs/lighthouse/best-practices/clickjacking-mitigation).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "description",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "description"
+            },
+            "label": "Description"
+          },
+          {
+            "key": "severity",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "severity"
+            },
+            "label": "Severity"
+          }
+        ],
+        "items": [
+          {
+            "severity": "High",
+            "description": "No frame control policy found"
+          }
+        ]
+      }
+    },
+    "trusted-types-xss": {
+      "id": "trusted-types-xss",
+      "title": "Mitigate DOM-based XSS with Trusted Types",
+      "description": "The `require-trusted-types-for` directive in the `Content-Security-Policy` (CSP) header instructs user agents to control the data passed to DOM XSS sink functions. [Learn more about mitigating DOM-based XSS with Trusted Types](https://developer.chrome.com/docs/lighthouse/best-practices/trusted-types-xss).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "description",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "description"
+            },
+            "label": "Description"
+          },
+          {
+            "key": "severity",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "severity"
+            },
+            "label": "Severity"
+          }
+        ],
+        "items": [
+          {
+            "severity": "High",
+            "description": "No `Content-Security-Policy` header with Trusted Types directive found"
+          }
+        ]
+      }
+    },
+    "accesskeys": {
+      "id": "accesskeys",
+      "title": "`[accesskey]` values are unique",
+      "description": "Access keys let users quickly focus a part of the page. For proper navigation, each access key must be unique. [Learn more about access keys](https://dequeuniversity.com/rules/axe/4.11/accesskeys).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-allowed-attr": {
+      "id": "aria-allowed-attr",
+      "title": "`[aria-*]` attributes match their roles",
+      "description": "Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. [Learn how to match ARIA attributes to their roles](https://dequeuniversity.com/rules/axe/4.11/aria-allowed-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-allowed-role": {
+      "id": "aria-allowed-role",
+      "title": "Uses ARIA roles only on compatible elements",
+      "description": "Many HTML elements can only be assigned certain ARIA roles. Using ARIA roles where they are not allowed can interfere with the accessibility of the web page. [Learn more about ARIA roles](https://dequeuniversity.com/rules/axe/4.11/aria-allowed-role).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-command-name": {
+      "id": "aria-command-name",
+      "title": "`button`, `link`, and `menuitem` elements have accessible names",
+      "description": "When an element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to make command elements more accessible](https://dequeuniversity.com/rules/axe/4.11/aria-command-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-conditional-attr": {
+      "id": "aria-conditional-attr",
+      "title": "ARIA attributes are used as specified for the element's role",
+      "description": "Some ARIA attributes are only allowed on an element under certain conditions. [Learn more about conditional ARIA attributes](https://dequeuniversity.com/rules/axe/4.11/aria-conditional-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-deprecated-role": {
+      "id": "aria-deprecated-role",
+      "title": "Deprecated ARIA roles were not used",
+      "description": "Deprecated ARIA roles may not be processed correctly by assistive technology. [Learn more about deprecated ARIA roles](https://dequeuniversity.com/rules/axe/4.11/aria-deprecated-role).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-dialog-name": {
+      "id": "aria-dialog-name",
+      "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` have accessible names.",
+      "description": "ARIA dialog elements without accessible names may prevent screen readers users from discerning the purpose of these elements. [Learn how to make ARIA dialog elements more accessible](https://dequeuniversity.com/rules/axe/4.11/aria-dialog-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-hidden-body": {
+      "id": "aria-hidden-body",
+      "title": "`[aria-hidden=\"true\"]` is not present on the document `<body>`",
+      "description": "Assistive technologies, like screen readers, work inconsistently when `aria-hidden=\"true\"` is set on the document `<body>`. [Learn how `aria-hidden` affects the document body](https://dequeuniversity.com/rules/axe/4.11/aria-hidden-body).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "aria-hidden-focus": {
+      "id": "aria-hidden-focus",
+      "title": "`[aria-hidden=\"true\"]` elements do not contain focusable descendents",
+      "description": "Focusable descendents within an `[aria-hidden=\"true\"]` element prevent those interactive elements from being available to users of assistive technologies like screen readers. [Learn how `aria-hidden` affects focusable elements](https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-input-field-name": {
+      "id": "aria-input-field-name",
+      "title": "ARIA input fields have accessible names",
+      "description": "When an input field doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn more about input field labels](https://dequeuniversity.com/rules/axe/4.11/aria-input-field-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-meter-name": {
+      "id": "aria-meter-name",
+      "title": "ARIA `meter` elements have accessible names",
+      "description": "When a meter element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to name `meter` elements](https://dequeuniversity.com/rules/axe/4.11/aria-meter-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-progressbar-name": {
+      "id": "aria-progressbar-name",
+      "title": "ARIA `progressbar` elements have accessible names",
+      "description": "When a `progressbar` element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to label `progressbar` elements](https://dequeuniversity.com/rules/axe/4.11/aria-progressbar-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-prohibited-attr": {
+      "id": "aria-prohibited-attr",
+      "title": "Elements use only permitted ARIA attributes",
+      "description": "Using ARIA attributes in roles where they are prohibited can mean that important information is not communicated to users of assistive technologies. [Learn more about prohibited ARIA roles](https://dequeuniversity.com/rules/axe/4.11/aria-prohibited-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-required-attr": {
+      "id": "aria-required-attr",
+      "title": "`[role]`s have all required `[aria-*]` attributes",
+      "description": "Some ARIA roles have required attributes that describe the state of the element to screen readers. [Learn more about roles and required attributes](https://dequeuniversity.com/rules/axe/4.11/aria-required-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-required-children": {
+      "id": "aria-required-children",
+      "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` have all required children.",
+      "description": "Some ARIA parent roles must contain specific child roles to perform their intended accessibility functions. [Learn more about roles and required children elements](https://dequeuniversity.com/rules/axe/4.11/aria-required-children).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-required-parent": {
+      "id": "aria-required-parent",
+      "title": "`[role]`s are contained by their required parent element",
+      "description": "Some ARIA child roles must be contained by specific parent roles to properly perform their intended accessibility functions. [Learn more about ARIA roles and required parent element](https://dequeuniversity.com/rules/axe/4.11/aria-required-parent).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-roles": {
+      "id": "aria-roles",
+      "title": "`[role]` values are valid",
+      "description": "ARIA roles must have valid values in order to perform their intended accessibility functions. [Learn more about valid ARIA roles](https://dequeuniversity.com/rules/axe/4.11/aria-roles).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-text": {
+      "id": "aria-text",
+      "title": "Elements with the `role=text` attribute do not have focusable descendents.",
+      "description": "Adding `role=text` around a text node split by markup enables VoiceOver to treat it as one phrase, but the element's focusable descendents will not be announced. [Learn more about the `role=text` attribute](https://dequeuniversity.com/rules/axe/4.11/aria-text).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-toggle-field-name": {
+      "id": "aria-toggle-field-name",
+      "title": "ARIA toggle fields have accessible names",
+      "description": "When a toggle field doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn more about toggle fields](https://dequeuniversity.com/rules/axe/4.11/aria-toggle-field-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-tooltip-name": {
+      "id": "aria-tooltip-name",
+      "title": "ARIA `tooltip` elements have accessible names",
+      "description": "When a tooltip element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to name `tooltip` elements](https://dequeuniversity.com/rules/axe/4.11/aria-tooltip-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-treeitem-name": {
+      "id": "aria-treeitem-name",
+      "title": "ARIA `treeitem` elements have accessible names",
+      "description": "When a `treeitem` element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn more about labeling `treeitem` elements](https://dequeuniversity.com/rules/axe/4.11/aria-treeitem-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-valid-attr-value": {
+      "id": "aria-valid-attr-value",
+      "title": "`[aria-*]` attributes have valid values",
+      "description": "Assistive technologies, like screen readers, can't interpret ARIA attributes with invalid values. [Learn more about valid values for ARIA attributes](https://dequeuniversity.com/rules/axe/4.11/aria-valid-attr-value).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "aria-valid-attr": {
+      "id": "aria-valid-attr",
+      "title": "`[aria-*]` attributes are valid and not misspelled",
+      "description": "Assistive technologies, like screen readers, can't interpret ARIA attributes with invalid names. [Learn more about valid ARIA attributes](https://dequeuniversity.com/rules/axe/4.11/aria-valid-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "button-name": {
+      "id": "button-name",
+      "title": "Buttons have an accessible name",
+      "description": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.11/button-name).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "bypass": {
+      "id": "bypass",
+      "title": "The page contains a heading, skip link, or landmark region",
+      "description": "Adding ways to bypass repetitive content lets keyboard users navigate the page more efficiently. [Learn more about bypass blocks](https://dequeuniversity.com/rules/axe/4.11/bypass).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "color-contrast": {
+      "id": "color-contrast",
+      "title": "Background and foreground colors have a sufficient contrast ratio",
+      "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "definition-list": {
+      "id": "definition-list",
+      "title": "`<dl>`'s contain only properly-ordered `<dt>` and `<dd>` groups, `<script>`, `<template>` or `<div>` elements.",
+      "description": "When definition lists are not properly marked up, screen readers may produce confusing or inaccurate output. [Learn how to structure definition lists correctly](https://dequeuniversity.com/rules/axe/4.11/definition-list).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "dlitem": {
+      "id": "dlitem",
+      "title": "Definition list items are wrapped in `<dl>` elements",
+      "description": "Definition list items (`<dt>` and `<dd>`) must be wrapped in a parent `<dl>` element to ensure that screen readers can properly announce them. [Learn how to structure definition lists correctly](https://dequeuniversity.com/rules/axe/4.11/dlitem).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "document-title": {
+      "id": "document-title",
+      "title": "Document has a `<title>` element",
+      "description": "The title gives screen reader users an overview of the page, and search engine users rely on it heavily to determine if a page is relevant to their search. [Learn more about document titles](https://dequeuniversity.com/rules/axe/4.11/document-title).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "duplicate-id-aria": {
+      "id": "duplicate-id-aria",
+      "title": "ARIA IDs are unique",
+      "description": "The value of an ARIA ID must be unique to prevent other instances from being overlooked by assistive technologies. [Learn how to fix duplicate ARIA IDs](https://dequeuniversity.com/rules/axe/4.11/duplicate-id-aria).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "empty-heading": {
+      "id": "empty-heading",
+      "title": "All heading elements contain content.",
+      "description": "A heading with no content or inaccessible text prevent screen reader users from accessing information on the page's structure. [Learn more about headings](https://dequeuniversity.com/rules/axe/4.11/empty-heading).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "form-field-multiple-labels": {
+      "id": "form-field-multiple-labels",
+      "title": "No form fields have multiple labels",
+      "description": "Form fields with multiple labels can be confusingly announced by assistive technologies like screen readers which use either the first, the last, or all of the labels. [Learn how to use form labels](https://dequeuniversity.com/rules/axe/4.11/form-field-multiple-labels).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "frame-title": {
+      "id": "frame-title",
+      "title": "`<frame>` or `<iframe>` elements have a title",
+      "description": "Screen reader users rely on frame titles to describe the contents of frames. [Learn more about frame titles](https://dequeuniversity.com/rules/axe/4.11/frame-title).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "heading-order": {
+      "id": "heading-order",
+      "title": "Heading elements appear in a sequentially-descending order",
+      "description": "Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading order](https://dequeuniversity.com/rules/axe/4.11/heading-order).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "html-has-lang": {
+      "id": "html-has-lang",
+      "title": "`<html>` element has a `[lang]` attribute",
+      "description": "If a page doesn't specify a `lang` attribute, a screen reader assumes that the page is in the default language that the user chose when setting up the screen reader. If the page isn't actually in the default language, then the screen reader might not announce the page's text correctly. [Learn more about the `lang` attribute](https://dequeuniversity.com/rules/axe/4.11/html-has-lang).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "html-lang-valid": {
+      "id": "html-lang-valid",
+      "title": "`<html>` element has a valid value for its `[lang]` attribute",
+      "description": "Specifying a valid [BCP 47 language](https://www.w3.org/International/questions/qa-choosing-language-tags#question) helps screen readers announce text properly. [Learn how to use the `lang` attribute](https://dequeuniversity.com/rules/axe/4.11/html-lang-valid).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "html-xml-lang-mismatch": {
+      "id": "html-xml-lang-mismatch",
+      "title": "`<html>` element has an `[xml:lang]` attribute with the same base language as the `[lang]` attribute.",
+      "description": "If the webpage does not specify a consistent language, then the screen reader might not announce the page's text correctly. [Learn more about the `lang` attribute](https://dequeuniversity.com/rules/axe/4.11/html-xml-lang-mismatch).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "identical-links-same-purpose": {
+      "id": "identical-links-same-purpose",
+      "title": "Identical links have the same purpose.",
+      "description": "Links with the same destination should have the same description, to help users understand the link's purpose and decide whether to follow it. [Learn more about identical links](https://dequeuniversity.com/rules/axe/4.11/identical-links-same-purpose).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "image-alt": {
+      "id": "image-alt",
+      "title": "Image elements have `[alt]` attributes",
+      "description": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.11/image-alt).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "image-redundant-alt": {
+      "id": "image-redundant-alt",
+      "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+      "description": "Informative elements should aim for short, descriptive alternative text. Alternative text that is exactly the same as the text adjacent to the link or image is potentially confusing for screen reader users, because the text will be read twice. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.11/image-redundant-alt).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "input-button-name": {
+      "id": "input-button-name",
+      "title": "Input buttons have discernible text.",
+      "description": "Adding discernable and accessible text to input buttons may help screen reader users understand the purpose of the input button. [Learn more about input buttons](https://dequeuniversity.com/rules/axe/4.11/input-button-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "input-image-alt": {
+      "id": "input-image-alt",
+      "title": "`<input type=\"image\">` elements have `[alt]` text",
+      "description": "When an image is being used as an `<input>` button, providing alternative text can help screen reader users understand the purpose of the button. [Learn about input image alt text](https://dequeuniversity.com/rules/axe/4.11/input-image-alt).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "label-content-name-mismatch": {
+      "id": "label-content-name-mismatch",
+      "title": "Elements with visible text labels have matching accessible names.",
+      "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.11/label-content-name-mismatch).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "label": {
+      "id": "label",
+      "title": "Form elements have associated labels",
+      "description": "Labels ensure that form controls are announced properly by assistive technologies, like screen readers. [Learn more about form element labels](https://dequeuniversity.com/rules/axe/4.11/label).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "landmark-one-main": {
+      "id": "landmark-one-main",
+      "title": "Document has a main landmark.",
+      "description": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "link-name": {
+      "id": "link-name",
+      "title": "Links have a discernible name",
+      "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.11/link-name).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "link-in-text-block": {
+      "id": "link-in-text-block",
+      "title": "Links are distinguishable without relying on color.",
+      "description": "Low-contrast text is difficult or impossible for many users to read. Link text that is discernible improves the experience for users with low vision. [Learn how to make links distinguishable](https://dequeuniversity.com/rules/axe/4.11/link-in-text-block).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "list": {
+      "id": "list",
+      "title": "Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+      "description": "Screen readers have a specific way of announcing lists. Ensuring proper list structure aids screen reader output. [Learn more about proper list structure](https://dequeuniversity.com/rules/axe/4.11/list).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "listitem": {
+      "id": "listitem",
+      "title": "List items (`<li>`) are contained within `<ul>`, `<ol>` or `<menu>` parent elements",
+      "description": "Screen readers require list items (`<li>`) to be contained within a parent `<ul>`, `<ol>` or `<menu>` to be announced properly. [Learn more about proper list structure](https://dequeuniversity.com/rules/axe/4.11/listitem).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "meta-refresh": {
+      "id": "meta-refresh",
+      "title": "The document does not use `<meta http-equiv=\"refresh\">`",
+      "description": "Users do not expect a page to refresh automatically, and doing so will move focus back to the top of the page. This may create a frustrating or confusing experience. [Learn more about the refresh meta tag](https://dequeuniversity.com/rules/axe/4.11/meta-refresh).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "meta-viewport": {
+      "id": "meta-viewport",
+      "title": "`[user-scalable=\"no\"]` is not used in the `<meta name=\"viewport\">` element and the `[maximum-scale]` attribute is not less than 5.",
+      "description": "Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page. [Learn more about the viewport meta tag](https://dequeuniversity.com/rules/axe/4.11/meta-viewport).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "object-alt": {
+      "id": "object-alt",
+      "title": "`<object>` elements have alternate text",
+      "description": "Screen readers cannot translate non-text content. Adding alternate text to `<object>` elements helps screen readers convey meaning to users. [Learn more about alt text for `object` elements](https://dequeuniversity.com/rules/axe/4.11/object-alt).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "select-name": {
+      "id": "select-name",
+      "title": "Select elements have associated label elements.",
+      "description": "Form elements without effective labels can create frustrating experiences for screen reader users. [Learn more about the `select` element](https://dequeuniversity.com/rules/axe/4.11/select-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "skip-link": {
+      "id": "skip-link",
+      "title": "Skip links are focusable.",
+      "description": "Including a skip link can help users skip to the main content to save time. [Learn more about skip links](https://dequeuniversity.com/rules/axe/4.11/skip-link).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "tabindex": {
+      "id": "tabindex",
+      "title": "No element has a `[tabindex]` value greater than 0",
+      "description": "A value greater than 0 implies an explicit navigation ordering. Although technically valid, this often creates frustrating experiences for users who rely on assistive technologies. [Learn more about the `tabindex` attribute](https://dequeuniversity.com/rules/axe/4.11/tabindex).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "table-duplicate-name": {
+      "id": "table-duplicate-name",
+      "title": "Tables have different content in the summary attribute and `<caption>`.",
+      "description": "The summary attribute should describe the table structure, while `<caption>` should have the onscreen title. Accurate table mark-up helps users of screen readers. [Learn more about summary and caption](https://dequeuniversity.com/rules/axe/4.11/table-duplicate-name).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "table-fake-caption": {
+      "id": "table-fake-caption",
+      "title": "Tables use `<caption>` instead of cells with the `[colspan]` attribute to indicate a caption.",
+      "description": "Screen readers have features to make navigating tables easier. Ensuring that tables use the actual caption element instead of cells with the `[colspan]` attribute may improve the experience for screen reader users. [Learn more about captions](https://dequeuniversity.com/rules/axe/4.11/table-fake-caption).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "target-size": {
+      "id": "target-size",
+      "title": "Touch targets have sufficient size and spacing.",
+      "description": "Touch targets with sufficient size and spacing help users who may have difficulty targeting small controls to activate the targets. [Learn more about touch targets](https://dequeuniversity.com/rules/axe/4.11/target-size).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "td-has-header": {
+      "id": "td-has-header",
+      "title": "`<td>` elements in a large `<table>` have one or more table headers.",
+      "description": "Screen readers have features to make navigating tables easier. Ensuring that `<td>` elements in a large table (3 or more cells in width and height) have an associated table header may improve the experience for screen reader users. [Learn more about table headers](https://dequeuniversity.com/rules/axe/4.11/td-has-header).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "td-headers-attr": {
+      "id": "td-headers-attr",
+      "title": "Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.",
+      "description": "Screen readers have features to make navigating tables easier. Ensuring `<td>` cells using the `[headers]` attribute only refer to other cells in the same table may improve the experience for screen reader users. [Learn more about the `headers` attribute](https://dequeuniversity.com/rules/axe/4.11/td-headers-attr).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "th-has-data-cells": {
+      "id": "th-has-data-cells",
+      "title": "`<th>` elements and elements with `[role=\"columnheader\"/\"rowheader\"]` have data cells they describe.",
+      "description": "Screen readers have features to make navigating tables easier. Ensuring table headers always refer to some set of cells may improve the experience for screen reader users. [Learn more about table headers](https://dequeuniversity.com/rules/axe/4.11/th-has-data-cells).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "valid-lang": {
+      "id": "valid-lang",
+      "title": "`[lang]` attributes have a valid value",
+      "description": "Specifying a valid [BCP 47 language](https://www.w3.org/International/questions/qa-choosing-language-tags#question) on elements helps ensure that text is pronounced correctly by a screen reader. [Learn how to use the `lang` attribute](https://dequeuniversity.com/rules/axe/4.11/valid-lang).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "video-caption": {
+      "id": "video-caption",
+      "title": "`<video>` elements contain a `<track>` element with `[kind=\"captions\"]`",
+      "description": "When a video provides a caption it is easier for deaf and hearing impaired users to access its information. [Learn more about video captions](https://dequeuniversity.com/rules/axe/4.11/video-caption).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "custom-controls-labels": {
+      "id": "custom-controls-labels",
+      "title": "Custom controls have associated labels",
+      "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "custom-controls-roles": {
+      "id": "custom-controls-roles",
+      "title": "Custom controls have ARIA roles",
+      "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "focus-traps": {
+      "id": "focus-traps",
+      "title": "User focus is not accidentally trapped in a region",
+      "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "focusable-controls": {
+      "id": "focusable-controls",
+      "title": "Interactive controls are keyboard focusable",
+      "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "interactive-element-affordance": {
+      "id": "interactive-element-affordance",
+      "title": "Interactive elements indicate their purpose and state",
+      "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "logical-tab-order": {
+      "id": "logical-tab-order",
+      "title": "The page has a logical tab order",
+      "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "managed-focus": {
+      "id": "managed-focus",
+      "title": "The user's focus is directed to new content added to the page",
+      "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "offscreen-content-hidden": {
+      "id": "offscreen-content-hidden",
+      "title": "Offscreen content is hidden from assistive technology",
+      "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "use-landmarks": {
+      "id": "use-landmarks",
+      "title": "HTML5 landmark elements are used to improve navigation",
+      "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "visual-order-follows-dom": {
+      "id": "visual-order-follows-dom",
+      "title": "Visual order on the page follows DOM order",
+      "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    },
+    "doctype": {
+      "id": "doctype",
+      "title": "Page has the HTML doctype",
+      "description": "Specifying a doctype prevents the browser from switching to quirks-mode. [Learn more about the doctype declaration](https://developer.chrome.com/docs/lighthouse/best-practices/doctype/).",
+      "score": 1,
+      "scoreDisplayMode": "binary"
+    },
+    "charset": {
+      "id": "charset",
+      "title": "Properly defines charset",
+      "description": "A character encoding declaration is required. It can be done with a `<meta>` tag in the first 1024 bytes of the HTML or in the Content-Type HTTP response header. [Learn more about declaring the character encoding](https://developer.chrome.com/docs/lighthouse/best-practices/charset/).",
+      "score": 1,
+      "scoreDisplayMode": "binary"
+    },
+    "geolocation-on-start": {
+      "id": "geolocation-on-start",
+      "title": "Avoids requesting the geolocation permission on page load",
+      "description": "Users are mistrustful of or confused by sites that request their location without context. Consider tying the request to a user action instead. [Learn more about the geolocation permission](https://developer.chrome.com/docs/lighthouse/best-practices/geolocation-on-start/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "source",
+            "valueType": "source-location",
+            "label": "Source"
+          }
+        ],
+        "items": []
+      }
+    },
+    "inspector-issues": {
+      "id": "inspector-issues",
+      "title": "No issues in the `Issues` panel in Chrome Devtools",
+      "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue.",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "issueType",
+            "valueType": "text",
+            "subItemsHeading": {
+              "key": "url",
+              "valueType": "url"
+            },
+            "label": "Issue type"
+          }
+        ],
+        "items": []
+      }
+    },
+    "js-libraries": {
+      "id": "js-libraries",
+      "title": "Detected JavaScript libraries",
+      "description": "All front-end JavaScript libraries detected on the page. [Learn more about this JavaScript library detection diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/js-libraries/).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "notification-on-start": {
+      "id": "notification-on-start",
+      "title": "Avoids requesting the notification permission on page load",
+      "description": "Users are mistrustful of or confused by sites that request to send notifications without context. Consider tying the request to user gestures instead. [Learn more about responsibly getting permission for notifications](https://developer.chrome.com/docs/lighthouse/best-practices/notification-on-start/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "source",
+            "valueType": "source-location",
+            "label": "Source"
+          }
+        ],
+        "items": []
+      }
+    },
+    "paste-preventing-inputs": {
+      "id": "paste-preventing-inputs",
+      "title": "Allows users to paste into input fields",
+      "description": "Preventing input pasting is a bad practice for the UX, and weakens security by blocking password managers.[Learn more about user-friendly input fields](https://developer.chrome.com/docs/lighthouse/best-practices/paste-preventing-inputs/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Failing Elements"
+          }
+        ],
+        "items": []
+      }
+    },
+    "meta-description": {
+      "id": "meta-description",
+      "title": "Document has a meta description",
+      "description": "Meta descriptions may be included in search results to concisely summarize page content. [Learn more about the meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description/).",
+      "score": 1,
+      "scoreDisplayMode": "binary"
+    },
+    "http-status-code": {
+      "id": "http-status-code",
+      "title": "Page has successful HTTP status code",
+      "description": "Pages with unsuccessful HTTP status codes may not be indexed properly. [Learn more about HTTP status codes](https://developer.chrome.com/docs/lighthouse/seo/http-status-code/).",
+      "score": 1,
+      "scoreDisplayMode": "binary"
+    },
+    "link-text": {
+      "id": "link-text",
+      "title": "Links have descriptive text",
+      "description": "Descriptive link text helps search engines understand your content. [Learn how to make links more accessible](https://developer.chrome.com/docs/lighthouse/seo/link-text/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "href",
+            "valueType": "url",
+            "label": "Link destination"
+          },
+          {
+            "key": "text",
+            "valueType": "text",
+            "label": "Link Text"
+          }
+        ],
+        "items": []
+      }
+    },
+    "crawlable-anchors": {
+      "id": "crawlable-anchors",
+      "title": "Links are crawlable",
+      "description": "Search engines may use `href` attributes on links to crawl websites. Ensure that the `href` attribute of anchor elements links to an appropriate destination, so more pages of the site can be discovered. [Learn how to make links crawlable](https://support.google.com/webmasters/answer/9112205)",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node",
+            "label": "Uncrawlable Link"
+          }
+        ],
+        "items": []
+      }
+    },
+    "is-crawlable": {
+      "id": "is-crawlable",
+      "title": "Page isn’t blocked from indexing",
+      "description": "Search engines are unable to include your pages in search results if they don't have permission to crawl them. [Learn more about crawler directives](https://developer.chrome.com/docs/lighthouse/seo/is-crawlable/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "warnings": [],
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "source",
+            "valueType": "code",
+            "label": "Blocking Directive Source"
+          }
+        ],
+        "items": []
+      }
+    },
+    "robots-txt": {
+      "id": "robots-txt",
+      "title": "robots.txt is not valid",
+      "description": "If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. [Learn more about robots.txt](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt/).",
+      "score": 0,
+      "scoreDisplayMode": "binary",
+      "displayValue": "21 errors found",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "index",
+            "valueType": "text",
+            "label": "Line #"
+          },
+          {
+            "key": "line",
+            "valueType": "code",
+            "label": "Content"
+          },
+          {
+            "key": "message",
+            "valueType": "code",
+            "label": "Error"
+          }
+        ],
+        "items": [
+          {
+            "index": "1",
+            "line": "<!doctype html>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "2",
+            "line": "<html lang=\"es\">",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "3",
+            "line": "  <head>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "4",
+            "line": "    <script type=\"module\">import { injectIntoGlobalHook } from \"/@react-refresh\";",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "5",
+            "line": "injectIntoGlobalHook(window);",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "6",
+            "line": "window.$RefreshReg$ = () => {};",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "7",
+            "line": "window.$RefreshSig$ = () => (type) => type;</script>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "9",
+            "line": "    <script type=\"module\" src=\"/@vite/client\"></script>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "11",
+            "line": "    <meta charset=\"UTF-8\" />",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "12",
+            "line": "    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "13",
+            "line": "    <meta",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "14",
+            "line": "      name=\"description\"",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "15",
+            "line": "      content=\"Catálogo y circulación de la biblioteca: busca libros, pide préstamos y gestiona reservas.\"",
+            "message": "Unknown directive"
+          },
+          {
+            "index": "16",
+            "line": "    />",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "17",
+            "line": "    <title>Biblioteca · Library Manager</title>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "18",
+            "line": "  </head>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "19",
+            "line": "  <body>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "20",
+            "line": "    <div id=\"root\"></div>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "21",
+            "line": "    <script type=\"module\" src=\"/src/main.tsx\"></script>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "22",
+            "line": "  </body>",
+            "message": "Syntax not understood"
+          },
+          {
+            "index": "23",
+            "line": "</html>",
+            "message": "Syntax not understood"
+          }
+        ]
+      }
+    },
+    "hreflang": {
+      "id": "hreflang",
+      "title": "Document has a valid `hreflang`",
+      "description": "hreflang links tell search engines what version of a page they should list in search results for a given language or region. [Learn more about `hreflang`](https://developer.chrome.com/docs/lighthouse/seo/hreflang/).",
+      "score": 1,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "source",
+            "valueType": "code",
+            "subItemsHeading": {
+              "key": "reason",
+              "valueType": "text"
+            },
+            "label": ""
+          }
+        ],
+        "items": []
+      }
+    },
+    "canonical": {
+      "id": "canonical",
+      "title": "Document has a valid `rel=canonical`",
+      "description": "Canonical links suggest which URL to show in search results. [Learn more about canonical links](https://developer.chrome.com/docs/lighthouse/seo/canonical/).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "structured-data": {
+      "id": "structured-data",
+      "title": "Structured data is valid",
+      "description": "Run the [Structured Data Testing Tool](https://developers.google.com/search/docs/appearance/structured-data/) to validate structured data. [Learn more about Structured Data](https://developer.chrome.com/docs/lighthouse/seo/structured-data/).",
+      "score": null,
+      "scoreDisplayMode": "manual"
+    }
+  },
+  "configSettings": {
+    "output": "json",
+    "maxWaitForFcp": 30000,
+    "maxWaitForLoad": 20000,
+    "pauseAfterFcpMs": 1000,
+    "pauseAfterLoadMs": 1000,
+    "networkQuietThresholdMs": 1000,
+    "cpuQuietThresholdMs": 1000,
+    "formFactor": "mobile",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "throttlingMethod": "simulate",
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+    "auditMode": false,
+    "gatherMode": false,
+    "clearStorageTypes": [
+      "file_systems",
+      "shader_cache",
+      "service_workers",
+      "cache_storage"
+    ],
+    "disableStorageReset": true,
+    "debugNavigation": false,
+    "channel": "node",
+    "usePassiveGathering": false,
+    "disableFullPageScreenshot": false,
+    "skipAboutBlank": false,
+    "blankPage": "about:blank",
+    "ignoreStatusCode": false,
+    "locale": "en-US",
+    "blockedUrlPatterns": null,
+    "additionalTraceCategories": null,
+    "extraHeaders": null,
+    "precomputedLanternData": null,
+    "onlyAudits": null,
+    "onlyCategories": [
+      "accessibility",
+      "best-practices",
+      "seo"
+    ],
+    "skipAudits": null
+  },
+  "categories": {
+    "accessibility": {
+      "title": "Accessibility",
+      "description": "These checks highlight opportunities to [improve the accessibility of your web app](https://developer.chrome.com/docs/lighthouse/accessibility/). Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so [manual testing](https://web.dev/articles/how-to-review) is also encouraged.",
+      "manualDescription": "These items address areas which an automated testing tool cannot cover. Learn more in our guide on [conducting an accessibility review](https://web.dev/articles/how-to-review).",
+      "supportedModes": [
+        "navigation",
+        "snapshot"
+      ],
+      "auditRefs": [
+        {
+          "id": "accesskeys",
+          "weight": 0,
+          "group": "a11y-navigation"
+        },
+        {
+          "id": "aria-allowed-attr",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-command-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-conditional-attr",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-deprecated-role",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-dialog-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-hidden-body",
+          "weight": 10,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-hidden-focus",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-input-field-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-meter-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-progressbar-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-required-attr",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-required-children",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-required-parent",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-roles",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-text",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-toggle-field-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-tooltip-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-treeitem-name",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "aria-valid-attr",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "button-name",
+          "weight": 10,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "bypass",
+          "weight": 0,
+          "group": "a11y-navigation"
+        },
+        {
+          "id": "color-contrast",
+          "weight": 7,
+          "group": "a11y-color-contrast"
+        },
+        {
+          "id": "definition-list",
+          "weight": 7,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "dlitem",
+          "weight": 7,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "document-title",
+          "weight": 7,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "duplicate-id-aria",
+          "weight": 0,
+          "group": "a11y-aria"
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "frame-title",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "heading-order",
+          "weight": 3,
+          "group": "a11y-navigation"
+        },
+        {
+          "id": "html-has-lang",
+          "weight": 7,
+          "group": "a11y-language"
+        },
+        {
+          "id": "html-lang-valid",
+          "weight": 7,
+          "group": "a11y-language"
+        },
+        {
+          "id": "html-xml-lang-mismatch",
+          "weight": 0,
+          "group": "a11y-language"
+        },
+        {
+          "id": "image-alt",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "input-button-name",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "input-image-alt",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "label",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "link-in-text-block",
+          "weight": 0,
+          "group": "a11y-color-contrast"
+        },
+        {
+          "id": "link-name",
+          "weight": 7,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "list",
+          "weight": 7,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "listitem",
+          "weight": 7,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "meta-refresh",
+          "weight": 0,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "meta-viewport",
+          "weight": 10,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "object-alt",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "select-name",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "skip-link",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "tabindex",
+          "weight": 0,
+          "group": "a11y-navigation"
+        },
+        {
+          "id": "target-size",
+          "weight": 7,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "td-headers-attr",
+          "weight": 0,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "th-has-data-cells",
+          "weight": 0,
+          "group": "a11y-tables-lists"
+        },
+        {
+          "id": "valid-lang",
+          "weight": 0,
+          "group": "a11y-language"
+        },
+        {
+          "id": "video-caption",
+          "weight": 0,
+          "group": "a11y-audio-video"
+        },
+        {
+          "id": "landmark-one-main",
+          "weight": 3,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "focusable-controls",
+          "weight": 0
+        },
+        {
+          "id": "interactive-element-affordance",
+          "weight": 0
+        },
+        {
+          "id": "logical-tab-order",
+          "weight": 0
+        },
+        {
+          "id": "visual-order-follows-dom",
+          "weight": 0
+        },
+        {
+          "id": "focus-traps",
+          "weight": 0
+        },
+        {
+          "id": "managed-focus",
+          "weight": 0
+        },
+        {
+          "id": "use-landmarks",
+          "weight": 0
+        },
+        {
+          "id": "offscreen-content-hidden",
+          "weight": 0
+        },
+        {
+          "id": "custom-controls-labels",
+          "weight": 0
+        },
+        {
+          "id": "custom-controls-roles",
+          "weight": 0
+        },
+        {
+          "id": "table-duplicate-name",
+          "weight": 0,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "empty-heading",
+          "weight": 0,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "aria-allowed-role",
+          "weight": 0,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "image-redundant-alt",
+          "weight": 0,
+          "group": "a11y-names-labels"
+        },
+        {
+          "id": "identical-links-same-purpose",
+          "weight": 0,
+          "group": "a11y-best-practices"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "table-fake-caption",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "td-has-header",
+          "weight": 0,
+          "group": "hidden"
+        }
+      ],
+      "id": "accessibility",
+      "score": 1
+    },
+    "best-practices": {
+      "title": "Best Practices",
+      "supportedModes": [
+        "navigation",
+        "timespan",
+        "snapshot"
+      ],
+      "auditRefs": [
+        {
+          "id": "is-on-https",
+          "weight": 5,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "redirects-http",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "geolocation-on-start",
+          "weight": 1,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "notification-on-start",
+          "weight": 1,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "csp-xss",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "has-hsts",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "origin-isolation",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "clickjacking-mitigation",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "trusted-types-xss",
+          "weight": 0,
+          "group": "best-practices-trust-safety"
+        },
+        {
+          "id": "paste-preventing-inputs",
+          "weight": 3,
+          "group": "best-practices-ux"
+        },
+        {
+          "id": "image-aspect-ratio",
+          "weight": 1,
+          "group": "best-practices-ux"
+        },
+        {
+          "id": "image-size-responsive",
+          "weight": 1,
+          "group": "best-practices-ux"
+        },
+        {
+          "id": "doctype",
+          "weight": 1,
+          "group": "best-practices-browser-compat"
+        },
+        {
+          "id": "charset",
+          "weight": 1,
+          "group": "best-practices-browser-compat"
+        },
+        {
+          "id": "js-libraries",
+          "weight": 0,
+          "group": "best-practices-general"
+        },
+        {
+          "id": "deprecations",
+          "weight": 5,
+          "group": "best-practices-general"
+        },
+        {
+          "id": "third-party-cookies",
+          "weight": 5,
+          "group": "best-practices-general"
+        },
+        {
+          "id": "errors-in-console",
+          "weight": 1,
+          "group": "best-practices-general"
+        },
+        {
+          "id": "valid-source-maps",
+          "weight": 0,
+          "group": "best-practices-general"
+        },
+        {
+          "id": "inspector-issues",
+          "weight": 1,
+          "group": "best-practices-general"
+        }
+      ],
+      "id": "best-practices",
+      "score": 1
+    },
+    "seo": {
+      "title": "SEO",
+      "description": "These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on [Core Web Vitals](https://web.dev/explore/vitals). [Learn more about Google Search Essentials](https://support.google.com/webmasters/answer/35769).",
+      "manualDescription": "Run these additional validators on your site to check additional SEO best practices.",
+      "supportedModes": [
+        "navigation",
+        "snapshot"
+      ],
+      "auditRefs": [
+        {
+          "id": "is-crawlable",
+          "weight": 4.043478260869565,
+          "group": "seo-crawl"
+        },
+        {
+          "id": "document-title",
+          "weight": 1,
+          "group": "seo-content"
+        },
+        {
+          "id": "meta-description",
+          "weight": 1,
+          "group": "seo-content"
+        },
+        {
+          "id": "http-status-code",
+          "weight": 1,
+          "group": "seo-crawl"
+        },
+        {
+          "id": "link-text",
+          "weight": 1,
+          "group": "seo-content"
+        },
+        {
+          "id": "crawlable-anchors",
+          "weight": 1,
+          "group": "seo-crawl"
+        },
+        {
+          "id": "robots-txt",
+          "weight": 1,
+          "group": "seo-crawl"
+        },
+        {
+          "id": "image-alt",
+          "weight": 0,
+          "group": "seo-content"
+        },
+        {
+          "id": "hreflang",
+          "weight": 1,
+          "group": "seo-content"
+        },
+        {
+          "id": "canonical",
+          "weight": 0,
+          "group": "seo-content"
+        },
+        {
+          "id": "structured-data",
+          "weight": 0
+        }
+      ],
+      "id": "seo",
+      "score": 0.91
+    }
+  },
+  "categoryGroups": {
+    "metrics": {
+      "title": "Metrics"
+    },
+    "insights": {
+      "title": "Insights",
+      "description": "These insights are also available in the Chrome DevTools Performance Panel - [record a trace](https://developer.chrome.com/docs/devtools/performance/reference) to view more detailed information."
+    },
+    "diagnostics": {
+      "title": "Diagnostics",
+      "description": "More information about the performance of your application. These numbers don't [directly affect](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring/) the Performance score."
+    },
+    "a11y-best-practices": {
+      "title": "Best practices",
+      "description": "These items highlight common accessibility best practices."
+    },
+    "a11y-color-contrast": {
+      "title": "Contrast",
+      "description": "These are opportunities to improve the legibility of your content."
+    },
+    "a11y-names-labels": {
+      "title": "Names and labels",
+      "description": "These are opportunities to improve the semantics of the controls in your application. This may enhance the experience for users of assistive technology, like a screen reader."
+    },
+    "a11y-navigation": {
+      "title": "Navigation",
+      "description": "These are opportunities to improve keyboard navigation in your application."
+    },
+    "a11y-aria": {
+      "title": "ARIA",
+      "description": "These are opportunities to improve the usage of ARIA in your application which may enhance the experience for users of assistive technology, like a screen reader."
+    },
+    "a11y-language": {
+      "title": "Internationalization and localization",
+      "description": "These are opportunities to improve the interpretation of your content by users in different locales."
+    },
+    "a11y-audio-video": {
+      "title": "Audio and video",
+      "description": "These are opportunities to provide alternative content for audio and video. This may improve the experience for users with hearing or vision impairments."
+    },
+    "a11y-tables-lists": {
+      "title": "Tables and lists",
+      "description": "These are opportunities to improve the experience of reading tabular or list data using assistive technology, like a screen reader."
+    },
+    "seo-mobile": {
+      "title": "Mobile Friendly",
+      "description": "Make sure your pages are mobile friendly so users don’t have to pinch or zoom in order to read the content pages. [Learn how to make pages mobile-friendly](https://developers.google.com/search/mobile-sites/)."
+    },
+    "seo-content": {
+      "title": "Content Best Practices",
+      "description": "Format your HTML in a way that enables crawlers to better understand your app’s content."
+    },
+    "seo-crawl": {
+      "title": "Crawling and Indexing",
+      "description": "To appear in search results, crawlers need access to your app."
+    },
+    "best-practices-trust-safety": {
+      "title": "Trust and Safety"
+    },
+    "best-practices-ux": {
+      "title": "User Experience"
+    },
+    "best-practices-browser-compat": {
+      "title": "Browser Compatibility"
+    },
+    "best-practices-general": {
+      "title": "General"
+    },
+    "hidden": {
+      "title": ""
+    }
+  },
+  "stackPacks": [],
+  "entities": [
+    {
+      "name": "127.0.0.1",
+      "origins": [
+        "http://127.0.0.1:15147"
+      ],
+      "isFirstParty": true,
+      "isUnrecognized": true
+    }
+  ],
+  "fullPageScreenshot": {
+    "screenshot": {
+      "data": "data:image/webp;base64,UklGRnIvAABXRUJQVlA4WAoAAAAgAAAAmwEA+AMASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgghC0AADAQAZ0BKpwB+QM/EYi9WCwpLaUikzlhsCIJZ278FXltcsa4AbDZy3TH0TfDD7zfuemD/49PX0n88xunfrHfynp0PS0yZbzD/v/733X/8Hwx8wf13QVyJ+p/3/mf9psZHI75L6hd0PsV9k/2n7M+wL7hfhu/W+nvU7xAfMLvffYfYX/q/+69XP/h8nn7H6i/5/f9wTj2VPQS3Rrq/40qeglujXV/wXN/DMSl4mU3o92t2VeW9H9BLdGur/jSp6CAt3B0Q/VyqbaDgTfVemVujXV/xpU9BLdIMMcOWaUMKL40g//X9zWQ2BSC/xj/W2ztifUAsHiXTEVobL5iA/rPHo+54lpZN0+IHdT7jCNLAahP9WDiMBP01IoqtMjoPoN9aEtEwpkP6MDQ4+wz4BebSXDLiT1YuwHcKD/yOOOIcdmde5w1F7rbMrBfafcnomVoI6Fz6LSoAig5TWQ8d9V9P7vHx3W0i/dmHYH88j34E+3KKE/IcOxWuJ08bRU+g6f/dSh2b+rKT5t9aY2tGMbSzFWFdgo2u9faaeY/JQEN+0ENZZ9agJ9N+Pr7ghr3GubkIpCk7CuujXV/3ModufjSqR+6NdX/GlMxiDEpcMVA+8t3o+Sesz50ujJVknC4mTHHacDE9BLdGur/jSp+6YJGK+QeBUJxgmF9lfmOYEwnJH43qq/McvTLKnq/44yXyDxCLPZU0bMq/RdoWq2OeiF/6ppQzOkHgVpmnbaN0xKfUUjVsUnbRRMoEvV/IoJa0KehVcxSsA9AFHvbSsPDMcwJhOP+IxP0bjsTMQAkz2VPQS3Rv2JPYL34qNRxa3jF0EanPepHbG1MXXVprlW8MViEVyU4e0ooh9Pb1W118g0P9/4u5YsxPGhqC9cBPVOUTtniy/6jx4tDkjrF8iU/i8NGnfZREEETKUccR5Ak0L+tWEZi2aKNCDM9leZx1xqZoolVYRYRM3QAqL/GT+gDc+GgAlehj0GD5zqBjw/33fyoARUKz+RQCPF0wm6qYhWSmc/QHXcq/NyDgE3Bz2DJc1nZk4JDNieFWOS2OVhcTHCdQ1Tv2Fx5IBmBqFen8BtSeBHguIMH2jmBvl3JC0n2jAJ1hDVbDNQnGhJhRGtvE7LDjMciO3V8xDvcZY0/1xw1gjg4ZbX03yC2Ck/ieIktFoaKYRmS8XQiQfPCblorlr6YR5C5u3LwI9fLewUeErKQ/M7jQZR7oILrCmdeoJXoUZFPld118yD5iRb4QqLtm1cPp5g7o9nxvzXJjwBYLiCnqzY4cObyZ4q8/O+vJXZcSatNqw7Q2Bn5OfmvF9QZvzQUnsqekC2Z0YwCXDuJY/lbo11ij3ULFjXV/xpU9BLdG9OL2fKGGlGQS3Rrq/48JqdTvMtzLjqMMRXmh63OvA8oYUXyDwKi/0+bCBBLFeu4eGQ2YB8cJuIO6cjEp0EsK4Kqpz4Bo3mxKHGXi9BLdGusBBWjROVrg/CIJ+QcEt0a6v+PCanOnkkZagZrER2kmxA3d0a6v+NKnoNVZ3AylVjlWu7BDeJwq4QwovkHgVKmFPDNyjSGaoBrrZQeBUX+NKqWz5QVHpMglujXV/xpZv7QZjgRh2wPteBOigdhAEKQtD2VPQS3RrsJhTq7n+BCzczWM0iNdX/GlT0gWzPXz8aVPQS3Rrq/6fNg8fKZ1F73U2pwdGV10a6v+NKnpAtlR00BZAJPgVFB50tjSpAKnwovkHgVKmFPH9Uz/iyHTj6L8akBPtZ6nSUNZu+Me9580EbAlyYQ1mt9Ci+QeBYZ8amLINPzzzyt0a6v8eUySWTV9UoFqq/McwO7eQOYEwnJH0fivmS3kDuWv6LkTbZV+y5MNT3DDl1lzYTkj8b1WxEtL2iPuLAq0YY1q1Lij4MSiWagX+OMl8g8bxD3tW/3lceUpydI9EDzXnoDTRqegLW/Z5NlUkt3vkBBCy/pYnNahY/XGAnbowPfGROtC0nfrT1Si3dqn/yyXOATNCkyThGrpdvt7FIzgGiGpEx1zgJ6JQsxqYbTzBvCVi0RTikcN3psHip3CVuawHYh3UZ/rKGnlsZGWVhyKD4D3gPL9+4Q09ofL/+xHEbZ6my0gNTERCd3rhl5RJWKCMvImvV0Fr4t0pQLLx7RHA5oOGM/3PPBNoVs9VXEP1q9nJC/MC/vvBb0tjkDt+u6njLnv7XVKxlYyCZU9YWQPAsM+Kf0T4cX9Zy/GQfw1jZcDbyBbZVcyfTYytnjPVdmMGaSPH2xzKXRFTCms+K8yV1zRgwGdVm1DKIAXnO0Z1YcIQX7rn4BjRlPSOwF4UsVStsHbEVf+SIPmPgyuK4DZGJTlL8ZGZ2S31InFwS1I027O4lOLYtKNMfVQ91TzoxPL5B+W+3R7wKlTCoIB9HjV52LniIJC9BZl2ZsAVxjefsfNrCHJacE5K+VcIjQe/6FHEa6v+PCan9D3XZE772NZ/PmCx5RodQwJ08+9tN71xZY5VND2VUtn01xFZMO89oVV99iN0aI93jfuJBl68IgnJZgpY18xwWHfzzUnYKtlyHX611gIK0JhmrvzZlVIrWpQRjnaJVsDCvFAMYLGnmZ+NEbx8NaU6xQnftQdgEsAqTwld5+39NsFiRxG9OL2p5b7r2ndGkS/sv+NTJnKpQb/XEsu4TCckfjeqr8xzAmE25W8IBuvQS3X8iyDOYh4q3yGcuATNaqOYEwnJH43qq/McwJhN3C/0igTBaqkEoCQCgNIsDANdLg0Y38mQnDRi1Slc0FhgnKjJhXpiqrfVrSfAqbQYzyCC0kiDkXfcMYq4DZ8oNTR2Cb+Zde3/p7PtKmImzzoaSwLeHx624anj/0J3nAxmNNrg4Rrje6MigBFa+JFfmWlMVp3AxEICyOfVNoaSliYJcQVkOeGRTnqsVA4vG54xoQkS7kAP7+VJAAAYSSdBAeT55pOAAHYpoxg1OH0oQm+Bxm+6G1Mqz0zL7PvtlRXMwLTOtPUq3p/2rw7tzpbiRQhFyE/b8kziCiu2/YuzD3FTqvdi7keRqEAm38qyyBeJh8htJJ0tKlc+IdKeP6YELSa1ekA91yw09NT5raKdX42g5xjIElf9Bpv47ceLAIugHZ/Z2JH/RfAYEYK+3Z4io0iQBa9tsvCVjxD+dVlefGuKBnp7fx1TDVfjRAPNJHrzuhjIZCfw7qtsrdG5Miphr50tFlQidP4qI/yX9AFhBME9xa8I2Ng0VaqNVGQan//9Lr84/F/6EYYxDRz9dxcQoMl/hxm9MBI76icGKEZjSL1LvN8Fa0sB8Clx0vuPU+3f+APj6Hi9ImOChCWgukqVcyepOswok7fPDluPNSijnq2MofCu5kbIBsyNA0wdfHNmwpj161Mw4aUUQa1uIEf9oWknnYIqXWg+R61sqwbSCzwxlVsm6m3haZ6wHx1qZthntTcLp4ebj58Wb5hs/LAaVgeMP36b5PIjdHDhHzsaEupX4TEtyF2hsDBccbsLuVdtr+VnKBrN9HZCjhwKXD/LqedyGcye/ckW6uyiGbv5Q+uMrnVL2K/6tNngFIGiF2wnhCWURfs50bwx72wCkBSbdSimJULHP8tpA/+qPhzG2ghH2dm/QVpmt7eMCvXkrzWYhjjQhednkw8COC76UOhgHRWMqg3jxAP6U8xLpMfgMkJtwALC25W206lk1c4hMH9dKZlomKGAY+vXJTlXPSuKzfbbYF4mTwrARwwUCjiCYueBDtBRA0Fk+XiApeGxVBNxnRetp7GQPkTGS3FyRTKA/DqvBHv04aOwPCe01sVp0p04lzJAunIvT9Oe1GsDr8pWPAJEC/D+OXUUsuDIvphBPds34p7rkW/COx+K+YCmKdRQZ3opGtt2uGPmQDTvMWJQr1S6gT/qEzxYvA3SKI/g9P1BeeSktNelsnLVbey/pkjYj8kHB0Hnu4oC2Mwx47ZXhbZSyFbQM3Nt/w1BiFquQI6/kMQdxTPFkdu4mR4G6WYPL5zr65NdoCEAZr3aNnAP9MsVkn4YQKIHaXaHEi08YDKqLKD+IP+Gg7H2+wJmge9euRaZrUd5qbhGA+UibSbePjq01GeJxJRDVoO8ExfR26q2CUgKiHM8du9pDSj/95n4jWSGYZAxwxhPGrR10yCjCA8r8hYZXr7YB7xZ75gkc3TR7WxqiR7U9BS52SetZPZ4Xby6seDHg+ei6td6e0BuZZwb/fvmj4q4rLKkdIb5adz8xUITdLqrvy+7kxwlB1HCoSieXCO1HsXlrmReWpy/sNR193DEA/Edn0czQOYS/PLttojNX/Tx/Iz4PTEY7FG1drBonRzoX+qxKuiwoOExqvf9mXMQjB50/ceC4pzQBbmPTctdYvRPAwt+XGFgS+Wu+5Y1HvT1KDbFG/ypaY7I0JcJUMXh8t+SBhw+oYH3Trchp7gMM9OLA1txUznqAH5YSsWqJViUCQ8pXY9DIV0FuzDob54gkn4AsWvoPTF8zbmbe8nzyWxS2CGwMwx/TLiZCteF21T6zydSYktX19SollljSUY9we0miAWDtgNOt6xyx+L3op0m0PhenO2a1asUDddRVfJEGHcLI23VY7mfEKGIiAhB/Hc/LdPZio8hrLJWsx3J2cvXgORYxTPBUlVy+fbztvv2LJE/WvIo52kqTAvzLF8ejnJKvCWbmRQeXKrUKS3CN+0ZVDRGVjwz4Hpab4RAApyxfTnwUQlyLm7Gqg7GA8IPkbA+RuXWTwfBG1XevGDJ2F6XwY3yoinuBkAEerHLVSyqZVkORywvCONUScFsCuz2M55qUzumDgLDabb8eLKBYr9HaHQglFjBG7NW4KvwoTNfh3wb+AAAIiz+TJpSHHPlqxVHmbH4e73Jt88QST8AWEinavV76j9GItoV2ATIjD4v78y5IIFZbmbZwD1Ydz5EnGziWFQqHRphPxnQKEefDR1lxlR1iQDGy70S4tTtzpwVHcOg5An2+47Ee4yfjo8yL+pqS3gEKYkzGCPRF/RjKInfg44vSdkihkpeQmb1adP8yARMOmJnX6oJ3kokJv7jUV4CL1nWm7M2JOucqU8ilzTV4MwnH+12eOAMXL0AAQYFUWt6aJVQNNVX/oqoGmqsTlZDoAAExUAfmuXDy9NxysgabZvnyIo8q7mhSPZH3F+xRo57dHo23O2miRKc7AK6E0enV2zx3dtGs4EdboMBZ7bneKB7ELqRO4jgN1bg/TSl4tsrE1AB1StYg/w1mieKORz8CFlWxo2Z1n8CXku7RauADqj2cETLOACjio7RMLapAwIb4AhUcmbHfud2rJIdJiaaZrQyHmHbYZLVDy85M1GsHglHDPSw1QGkcov3k5lcLZT5+QBGamNFN3Zd6UA9Gu6L3NKVQqG/1YEAjbKEdBw2vdR0ksQo3KtKmiS4CrhzlxldbfuV1J+AOQrwwIyM/zQse1lWJxYT0qT3HMvtmlSbGoyTWGeCpiR/XgKHWP1UhGBRq6C1gZXEZ5nk5k2haysqXfWSvSHC1g5eaDCIWb8vIArHTAVvSR7wL0HYV1LKBVQU4n0jwlPtognPuE/hQNQj0QEuH6Bz0J6a+iPx0UrL2n43ppg3rdDfA06J8jOlhE5jYiwjlug0HUYF/G5aMD+GyYu7KozK4Ll2EHPKs3TS48zvNzqArCLyWvnyvO/OyLpr4kPKvEDkyv1nD+CGzfFL0NapQvmTuGolP9Ew20/qSjHY1V/KACV36JvibPimGdA+P9QFPabeKHqsEZIT/wH9T007xwALlfdGqgh8DNwasiE+4gnJhGuGHCLS541Mdw715ci0QGAmp46W32048aPpgs86Y3aw0PCYhddbupcNW3wzIJdM163atoTbrt7zB6JxsIav0gI1JZzKoImWVfcgS5gJvReKjTL5UigxzhS/AWbLt9y084hneDwoDiumGdzBY7/toe/Lt/uBit2hTfXXy0scxyy4X8G1p8d+RlDO7924xuCzA5N8sAGmiwgUglaziAXzjHsDb7Y45TzF/1hAJ2XPAA+qm6ZPxqXSDFoF8884ckZGwnBnP7FUwTvFhNgruM45eXG4GOjqLgR8npcW6sFaGM1FSTZ4rogANue181ONEcfN1OGBAykmozCQLGv8jIYwXWpBTehGVmBOp5UKYQR2Pv1yypjpHVcxXvle+aLK5k9r6kTFhd0vWfKnhQoPMc4kxZWzr02PUcIAC09sRORFqQWeA+E9TP2C5iGXIAdNlKvIAdNh7TBQeTXEx42vY6pxSE5MleFYvesBOXBR7srAnZ64fZNYkADN9LCO2P+Piztg7KqXt+4E6jGWLHHolmHhbTk9H3g2c9prDehiN++MMbs8KF4Kg7jiU2BjCEM5g6+DEOxGDfNgoytEJ9l54is8L6jEab2MeujCXxpMxht6Bv9tC3EPArOy4x6BF7pNnYVZuckRFGJScYj+CidNBFvmJzvZOG6DAsh1hdCvZAYi3jf/B7Htbv/1/ttaakS+e/HLnylXH+UUgLetPkVQi5RkdV+MlN515C1P7Zg75meGuwityjC2ixusZn8WHn/jbuFwPXfl2EoTs6fCDbV2wYumG+OFHU1lS24UnT9Yi2LoyobfviVzy08H7cDBSau/jmiAMnykmQ4Srg/vo4BgDwAEUVjciZYAXD/FvxfflB+9fdGRkaDF9im/1EUZccMkJ6tXC0HFSEjrkhhXZgm9YpIdcv9tJEHFvTt4AeHMj8SSskm55E0nLOs0X4B2OvQrDnYr9Qz3R9/2Y+JZDUorMQ8Y69vS5LU/Brms4LkXK/ZkN+mGyrcB+YNB+92dunOFiDJIXL8g0BNwNRkzrGgqWXjvd5AMfYskgSabcKUhfhVen1tDl9r24FjJZICBFGXWXPICAznvlH/cOR4ZvZi+bsj0mUFW+ncyY35Gbzu7KxW+mYHy4THwrfO3vkTVXhJnbCwK6sBAx9sBqbvHipcCcYUJwMVuaEtPCI/b0vYbUgF6yzYF21YuUQPs7bmIj60Yqt6/70dcZuN51cfVm1rKbW37pE0Xd/lMhATTLuBz6Ab9KWATGjIZxyBu/iExfuNSitXr1BJ/ULmbqsp4UO5yz2gpnTHpH+bljatSLECLHFkBTmvnS6zetIUtARwvEH15zuKFgnX8iWy6GTc2apISnWebGdiKqeN1Uq7j4qTBLc2ScwUMVJQsILmR1WqClKUdhHZ1I57VBmwQ0PL03DaoqvBTS1uC2TzW0PEjUkKXRRxaZGYiQVeFuq85LL6/n/Fsqk2xHfAY0XsPM41EZDagSnyZGq0ZiIAEwQ3TgZE2QsUdfdRs+65G3Jm58yb51rHcrN+NA3M3ycXTMWL+8aUxixM9tiAMiPJ8yzOX8iez/y8nSiDAS3orGLxR/DrM615ibds+qxqSh2QApCthpeL4fBO2FSCfwBJIRZiqa/VoehRwNxy9f6Zjgl+49+vAN9S1Do0lKGIf47SSEmi8sRAlrLa6pLF8DDqHzDfdXnPT4wZIa+VCgX4WvF3U8PcTaPni2Q7hC9U7/oTH3RHNAXiHMBuvp99CCaSmqp9Wn1WevuBi/S5RqtdAAYOJbTz6PqTQ7fDB2sQlBxObAMXAVk9zriTdUpP8CkQEbyRDguAyzn1/kc1x1OwyDHvKmmw7l2BxaHSpIbtxcPR872e4WNQXbQWar2RCa76abmnTo1ttAjerWCbrNM57Qn4OdtzwTf0YCMtx6Jmm+jFyU5P6SitpW6MR6Ek8HZlsU6giR2vmiilhc+SX6v/eHl29haWrYQhAHmRXlQksTGTkYgtvjHRe7j3uJjWVEmVvwHGMHe9WVZ716m7Kl6oPVRNSzwiftMos1+s7mUdFo5p7AyRGAHe5f7RW0RrFxJsxKLRyvUFsSzSimRIXHg1Gbpxc/WJo0yPbM5VlgJL5rxKESUamF/jk2BNy13C929YY7eW0QMz7RQg6sIwa2raWKSFddPlPXTychsYMeAQLFU8fWN8RQHqI1HbfgrOULhJbXRjasybRxCr93fzekvBOW8f3cm1ogU9vV1BnZCMR/0JoaFLT7+cCu02zjlzq1IJzXDUCLCCff2XAiMR+bNN7kgaM23DEUPF+MGIP0AYMUnn0K+QA0aT8o8tdyCEtR/+GJmiU7W+Ebd3gb4qCvz0fgebD4wI5e2g1QVZYFIxGR3d97q7FgNY9EO3qNM5CieL1Ouu093ZXwRegTpqe5w6vwuxFWeaMRpPyMck4JfE7T65Vw1XoDNyOGAUQyqY/1oZn2Cct4YMb/OecTov02hXfoLiWHzSuo/T7qwzz/7Dv4SeZo9Y1Y6Qz69UeN6hy7jeni43WN5KfNeSJPfpF17T13aBXpcK3p808963w5TbjiDZyV8ME3pHoqHrGCjYWN8gDTihoKO9+ExT6aO6ncOwkxckUAVfXdYrVsbg6zFDgKcQIZ3i36SLHOiTaGpZNRodgqWaP3U3MRyXg4BIFtuD5ZWnyks9jSdRIznezwYjPE0sbdPFV9Fs6IA3slE2F/jP+K1k3FVW+zsetO4BbPMowc9vxDmsDPFnjq+ec0RwhG9PjglEs5zzrTZyNDPrSwQ63hqMJgwqOh7tNOtJHonkZGDiwcx8wT4OLbrtDjk7npDH5iHwcLfu88Sw39FbRYQJNvazZ0J31Em9V8hysRFYMQf1K4q2M4L0HlpLEwibxPyFEIQjXG7r/D9nVtqJaHpiFo2OZy3zi/LO2gNYTQmfdiYieIUOGIItYXlpb5siEwG+b63Ousw7m5ZhczjFAVXNOhBKlHUzKzUpR4iSX90YfEYw+nIHvwjzaMlgmoSRVJswSQaYrcU5pAeFR+PYYfHywwPnq4psZJtgat+zTVDJ9hBaUkdexShS1Qr/qjwjEsyYfslK7mX4BNkgILRhbUjbUn0B4Hp7s8tt9xPagohAR4dvgvfGCtOjJgj3zZEKIZCxzuGwGMjzufuP3vFHp78Gbx2MlO0tIGDYDxktimHXJgfOKJF6oJvQgzuEAtrehrJ1Q7TaacrQ42neMnsLiN/NaoDFUAWVBafwmCpszliBsH5EZULE4CboYpB301Q+Cg2mrMh2QhTBTANNmzq6WGebto9Yy+yw0+QgAgZFdtkrbMzG3v9NqZJ7BxKmT4SAYxVjxfEu9mocS4tQSG/rFlvnuS0wC8mXdifRwTCjap26lYtNZ9bEcDJf1yQrn0AsjISxwMvJlQ5HawDswARd6qjiKB4gld11bMnFDD27V0opkkXLgHb9YO1VIKbkLTF3VBxe92hxjoHF7wTpZyi0fNlNnFrquKlLT4hBsma6O46Dvj1V0m1nMQACazTO+iwL/Hx/QagjhxylSgUIdQbZBot+xH2RiODTKv7SuogCBPvNHNbWjMN8DDIcQ/7jw2tFXab4f/+fvJq0Ue1S5LjG4FFHnJujd0q/6h7c3DvAkOOup7eyuPnz/uVBf2/BGcPbJAxTBChvd1zA3ZQnbP7Ay1jPyP55f/bGhIzTNkOunN+AWcyA4ZfLQGGvHrhPjrZazKssKiFRsUsHO0WgQReAVc6PX4/6AUDxjDRWsxJ83xZkxzf9jLUnB8t1hN0B0oVgJnMulGGiuhM5JsyF8QhwfKbV/fFqm6BmwSRN/WMbUP/mFmjb5/eKRRcZPcDSWAyE1eRRioXlmfPIrVWc0nlpiPutN0CEmfxyK1z0LqSQj+b1REPcQSCvEcEI+qRehSoq2UM160xV6N5JEi1TFTZYYwfkNxxL5I6xw4bjnLSvNZTtaIWtlbW2+T1jWeIEuYUb9YQ0RPtyaQER3R247Cugh6AVpfC9EmEJzK0sr2CSMz1pe04wjUmAzsxABRGq2sppd99Y1wz0FEGPuojoS85oYz5f0xDvbkE7OhHZMWyASMMK85CT6yFvHMqV0CeYLdR4OC5K2Dx3NjsyPIMUwSAYu3wAE01SWv9KMmljra1/6KqBq6PHFVEYQkuKWuMAAgxgehnPUmqLLowjp/vEksCVUbhNwOKJV+c5V/KAGTFIYkXrtLa/ZsK97fj2UR7HYWQz9OFRMRfuRkcOu1i3DT2KWWOI9eHuix76jGIoO4FpFcKh8n3/r7kd0qKZ8RzxKwzcv3xKrfg0kN3R14aXgf0iiO/KXpEef/6YsOujBmz6+BPtK2+B4As0PP6v2pMwPSJlgFL16go79S13hnVO7F2U5G9xgq/5AwK6tomayDKDXtNyRldBhcLGnv1HinprOlq0uUk9M4olb8PmHj1aO/+6XPnkXIyfKck/062pAAZYBopwnBi4wR0XbNy3LzUgg4eK8ZBEqIzL9fQmED3dAFd+OfDP5jCQS1Ojd84IyH6njrNoEEn+tjPjhgGgJ9gAe/UT4XsPpiKalRLoPIPMXrpyPAEMMbEPO2QLQMFlu9L+v0Qf0JOA8KTuSo/V7Baaumd3YKTPoXl1JRG6Wb0iWWeaKUQGSeSBi01Fv5kJxiLlt04ytFskRKg5x89jNd1UH2C+jgfJLADTbkQq+BQe1h7UaRnUkNmY3wCVWMGZ18zMcblXwPX7PWhUe+0YtY1DUZ/GfCp3yL0r+M6Sly4J13iJBVtWyGtCGylgG1S+xdgIcxLWnUvXHqUU+/iAxzgfRhu6T+rdBRTUBo5aPeuTZK1z/fngDjiYryikvqEes3vPyiziJdaC166+2kxm3ZbWn6vCqjz04AkL22eHjeHNvW7tQc644hcs1pxsZaifaTFHeZzdxB7ce+5q1xsqgyKII5H2p45NVmJbwn1ZEiU8DLE3pbS2vwU++e5PAsM01EuCOp/1Pt9sbQN+a2mff410JmKa5h1wO6qRMIJRlydi8Zinbu5/qW4m156w8s9aDmzffJeJnHX1Gb+27ho7088l0fxxEGCCTfiGSXjh5XyyKXwGuxwuuZO2kpRFrkHXxMDYmGiV1n64yeUWmKQXFVdcqGY5qeNxjIBf9WhvJqszx6P2KLwnbZ2B3bxxu+JQnvtbZb4xvjjNKNyMQ4nmi2cQTQnOF484pV9MIeU/9aopz1s5C9msSh+GmXrwZHppat//k9URgcmkNcOFmibAFDZFmELxboNPzUh1Kt+ojfnWN1ANQ/1dNFIX8vA5k2kZzy9HbR1yeTBC2FUXZGckejEB1+KTb31hhyJmFAwpVav/7fGU9UQ41GxjHxloXv89sPqYUvj3bnMHGtmn8gjBbmcJ23ks8iMvF032K4h7Z3LILKTiQ5g/yc5iKI+0z46gSFExRqDN/hqhwnGiHpql9+UVjqXw8bdqsmiF78Hwt32Vw1yj+COWyY4DZce6xNfoe2bZAxAx0TBcWlZuLeGxh89f1ea9cBEhL9bdtS6d1/WX7ocjEe2BojpKiGCJnIjA9EROVMRiw5M1HW27BNTjlpIa06hzirULCCqKY7yTHIiEO5hFshqj5T+f+DfY3YTx7Ylzux6N360Bpz6RyCv9ekqJfEnQ9TEjuETlTHvYmvhrGJmpXG+Qlnmur1Lenhz8wtfl5Gt4nRF2WfaGJMbOTZJwVcVQao4lpr1+K0++H2n5pe+MNEVyf1upuZdSmIOe4RCG3otOiNXTnLrNWcs9oa3z6uvR9RvItw69x/XK1zhofbuYaK9yjpKZJ92SMT9lhKqmwwmTxhoUCCkjiffx1VuDBOSyJh3YRPTQlewsbS56VF3j3dbkA5NQ93D6mWYtEQ71KId0rYvrJwF3i1nTtjwMcEOQY89hWIzyUXzh+bSStIfpvZRWcq9DEHyOztdhhUJ5V90CiHw65WpqQqBuFzH5ouvkzBrmTK9jdPrBTLOAG2/QvLfV1/mHx1TMrzTGHVuMzn79N7Uc+uVXc2GtcQ26vUSV/Ye/SN+LUTWRb01e21RW5sguNBewAKMXmngwAD1e4DgIBw/X/OXJEyVL/BV3KFGmAobD1/uDXGFBc+h2LYE8JT8dsHPaaRSEyzorPf4I7MvOVZ7LhlboI4IT0bbZiQDX/4BgwQQRdfC55N50la63uYzbgopuxrFc+jHyiQaB9ypH4otN9rvSGIvFjbKmZv83Ec7CCp7sBLSXpysSaCPeBBkf6PK0zKFk8wvJN6hZRbjUc3fIpnUitkqfF39FkQDQkyskNVYv5dvYuA23Fzn0mmbEZdU5y/6ORebkDRGERNMgtgxLIKfcvWXfRpThiYWpG4pUg+4PIYvbkZZ6hEoY8F286WJozseGewl3QuMuoU31639VMzKUIK4M+SMLH1MhtYdfB7giG/3meLspDOj5lVWtb1/UMZEqfW4kxgMtELoh9usPj1NrZwKFlMai6/DwvrBt9TiPS5leqXiXsv+jet3UXHoD18vd5fdDUhF2jbiWYLuMdLSRoWYvLjpVjUL26tp+coplYtRNSeLPecJpaGWAKFS9R7rnE3ax9ja4Gp8KLN70b2Zp0fxVMppq9ChqTs6XKk6+4On28+0z26b/VO/BO4wSEiXDj6ZqTEzBQelYZ9LxaDfFUKEbCuuDqwOV7bLRJbq9qfNLsR/r7iasa/HgxKBLmAdlgeb5+gDMtMPkP+z0ru3ssLU1+BZFN8fH3b4utE6u0EmaCSDYDPJOKF/qsnh9SiOEt4jtgbjZ87OzsGAE7jLD7B06FjnYdHfUnxV3eQnP3n8tkfzK3MpA15frneRFDSDSu7HttEBqoHUII6tZvDb/d9txNkOeGQrQcGKFq18PQ4nU+o8qXVVQfkItCFFynyOPO+6L0KPXXt6U6tHdPU5fNxfxKEh6x7z5sdv8/mH7j7vF0akBi1cOYv5zNJgLcZIwbo9D+mDYI6zsdFeEIS2UvrYMIEoA3fklqCAGSGSYUl9eO9Spp4wOHsJ5t2T0JdzwBbiiiaMk4x9alKqEbasnrNBM4Y/QqdTzOKz3ZgAIXyzj+XBtz5w/5h4/w+/0kbnTXUHoskP7CcZQcqrHl9lXqjhEgOVqakbOuTHsrBXgg9F2ObTQu/OLaln8NFIqWGvcpyYp+ooRO38AsZfpClsa72TW1F7E1lS4M+Na6JZRrrxpcGJZXmeeaiLSaFMWDGBvhCYUG136hyq+xzHqYIGPQfaqlSSzJoZQsc78eziZ1UfHB4PHecp4cLLUTcxTirrkkELoNNxAFgdHMRRWVFD2+R8T2SH0loIc0eYqDrmtjBu6ZjrlDZEJfiTlYyWOIZjykTq14RXqClZ/9LugZxafE/iwLlQqY57n75lwpnASesHSZnSyJ/fAIJHzQBaUeI13P6df051n66TEV7jmmFNjQ2u4KNy7asmN5cgF3C10icIEdRn16Hy2Ax0eSiGcR9ooI82hHIjzgbmwJJbEk94rw4all5KbrFyYKYvoTxbwJ8vKkqVWf8o00nukP/3nmL/P6ywi9to4Nmyl7HEJ/BmFElUKkK0lLuY+rVixS1E6taUdkdSvk8fFs69P3iXWJXBTos1Oni4HH+HPYhfG5bEgPBSrd4RRxst9/ntB86dDQzb2xoHRQ0B+71qhVUoqHGRADPBxdbe/akpuw1POmexgC21YSLQbOfdKV4lZXQQ07tJ9mDk6I7QMEMnE7Qa5HAdK1zStmmU/IZXbmFKHiEA9mnvaHNkRaBYu6xNTkrYfrgn40QbQ2Ch01nyInBLm+ql/WzurDjYgJwPwLPVVTLan5nFyqGY3760Rqj/CkXrkLWom9/Ow64cVYPxECks0YbM8Q9VB9Xvo0w/tvTFHx8wjxafCbebS1wjB02cj2ka2CQFK6ixt3lcO379vPILpBDdmlkkht9bsvinNXdsQDeV23SAxDlkhQVrduREeWX0lGF4wNDcnSk3StutIKAkBhs0tFMy3Tw7f3FYWjvqxEzs8mql9IOP1Xhlp3lwpZN5vDLvkaRQipVHUbltYOq3vL5yYLd8flI7mFo/VOFrLLoRZEVSl2UO/M7tHeEk9FjXVMEBaB7721SHHnoEmlXUG/uAQ5wxHi8jALAKezhOXi6kiS4sz7kBY0hXIme8bdbKAyqd+STn8nqSLXapUAjmNS1H8E6/ZF0aSQTDd9unE4/KfmiG3XEqUc+vMIh22zOB4pmtxdoTUV004SmnJAtssq44wcpuWdcRDjalugLpVZqR0SB4LLTRHAq7gZbqBH77mqgAmMIu5u/lCKB8Tj5/E1ufgcp/QmX/IGq7OjUoZZhsfKbat1adLKG67zuaEjHc1iSGckHoTNvd1QwNonOHqXiJkICvoVz/Kljl3cAWidey0709fIUskvjIA3hxTMsfCjwzU2rdVzsMpHEDeVaFn4APfCNeQsxAEzcJWCPf4UtqTy3oRn95DDlwd5+4ngPyap58/wcs5QNUFiatSkdiqRRrh3JdNqpXiXGuzel2irUyvfjWVRTS4pXtYdyhgG0O8vj8zXoVJ/OmInVVWSKwhGMXpvPky6WGH40sLb8kvD8N35gsMbkJ/7rs0FateuTlTpFKdOf1Jq8x78wBGiJAA6+yZhC3MKR+zCR5QmD4tqnTtJ9NQQOc6SgvDZTRP8QNzaxjkrJu6zWR4y2MPzNqnOyLF+fGbKrAAUAVI+SStn4AqQlS6MCdGBRkL57hGoJUS1AtvN6Z+TqOjjZChukGuv2AAyU/U2RpzoAZ4MRLRTI/APR5+u/MJjrLrQIZKz+NXM+U7e68iIU2jmQZHyQAc9TaI/Yl/lYgCam4zGEe4tbNjCzp9YICx7/7bDA0UfANgk+Si1YlYfDk4WD1y5+NbmMxIWK/cTtGp95WOuQocLxpeWHUHKfw7KTFf9PUo9UMn+DKdGiocxwXdi4O96D1PQQ0CiVuIRU74Bzx2EDVWxgsM4P1H9l7iR2ErjMuZasAAy403ritB0v0f18eIyneuQxj64Z18/KOUoLBUONsrjXzjouIyBcUhGWuqPxrxhl6krtOJq/c+SkGdmN0ZtITArHB9tO0ewP6UcT/NCKPPBAOB40xgxAsvXzdr+bQ1Pdw4Kkc0vvrG7oBj0sWkiy3Tvy3gHyx5lfzMW0FpBKc560QQMA9D9w2cu0HqvT0djaK+wMPTc5ugGtOU9TkJ7Oljq+kw4cCWI1p/hPG/zDI2jOqAZELwFoUtK2lQEtDY9so483tQ6CDKee4Temq3/lq2ZUZg2+VQ0Fwbvb6OYHwXEPQrgNnOQLFwEjY9/IMWF0t9R689GuSxXDFcXsvC5j5IxBOSBt4E/Q4n4OUczq0ETivmB1uObUsmUSqWzW+db6l+L4jrFfmZ6Qj2/pHJUgYTpellGYyARmXCd4EOiR7F/ABvrZLTtNRDvos873I9j9I+XSK7GLilL49dWRNa+t7IHpxHyxZuK+HKQP2idJK+oapowIU5XDCOtfB94BG17HPORlTxAzibtITlwUA4mWeqfGlOuK79b0KwuU9Yo4QWt59AOt9+JTGI4uh4r7y9g/kFE4+am03/wcar6VwQCFC7fe2Kh5agdrzAVRFJIZguAEO/wdAFCthf5O80D4hkXS9oqChOqfzTtDuuBRrJboOpAvM57AO1QG7qCAbkreMePpmQ77o1ipRNXms3THd8IqEqpFIOTaHCmOLQx2+ccJQrLe7g/ZEHu96rxIgZCn75oojZ/TJ+JkqewnzxvT+8JF5wFG+jJspvI8DZeqrLpurwSHuaYTqnoAAAA==",
+      "width": 412,
+      "height": 1017
+    },
+    "nodes": {
+      "1-0-A": {
+        "id": "",
+        "top": 72,
+        "bottom": 108,
+        "left": 16,
+        "right": 150,
+        "width": 134,
+        "height": 36
+      },
+      "1-1-A": {
+        "id": "",
+        "top": 12,
+        "bottom": 48,
+        "left": 166,
+        "right": 248,
+        "width": 83,
+        "height": 36
+      },
+      "1-2-A": {
+        "id": "",
+        "top": 52,
+        "bottom": 88,
+        "left": 166,
+        "right": 286,
+        "width": 121,
+        "height": 36
+      },
+      "1-3-A": {
+        "id": "",
+        "top": 92,
+        "bottom": 128,
+        "left": 166,
+        "right": 272,
+        "width": 106,
+        "height": 36
+      },
+      "1-4-A": {
+        "id": "",
+        "top": 132,
+        "bottom": 168,
+        "left": 166,
+        "right": 254,
+        "width": 89,
+        "height": 36
+      },
+      "1-5-A": {
+        "id": "",
+        "top": 217,
+        "bottom": 236,
+        "left": 16,
+        "right": 150,
+        "width": 134,
+        "height": 19
+      },
+      "1-6-A": {
+        "id": "",
+        "top": 985,
+        "bottom": 1001,
+        "left": 316,
+        "right": 396,
+        "width": 80,
+        "height": 16
+      },
+      "1-7-META": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "1-8-META": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "1-9-META": {
+        "id": "",
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "timing": {
+    "entries": [
+      {
+        "startTime": 17259.35,
+        "name": "lh:config",
+        "duration": 3545.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 17289.3,
+        "name": "lh:config:resolveArtifactsToDefns",
+        "duration": 285.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 20806.93,
+        "name": "lh:runner:gather",
+        "duration": 8286.45,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 21217.18,
+        "name": "lh:driver:connect",
+        "duration": 74.99,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 21293.48,
+        "name": "lh:driver:navigate",
+        "duration": 68.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 21363.26,
+        "name": "lh:gather:getBenchmarkIndex",
+        "duration": 1028.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22395.71,
+        "name": "lh:gather:getVersion",
+        "duration": 10.71,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22407.11,
+        "name": "lh:gather:getDevicePixelRatio",
+        "duration": 7.5,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22425.08,
+        "name": "lh:prepare:navigationMode",
+        "duration": 128.99,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22432.34,
+        "name": "lh:gather:getVersion",
+        "duration": 5.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22544.08,
+        "name": "lh:gather:prepareThrottlingAndNetwork",
+        "duration": 9.35,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 22600.88,
+        "name": "lh:driver:navigate",
+        "duration": 3732.15,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 26865.42,
+        "name": "lh:computed:NetworkRecords",
+        "duration": 10.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 26880.35,
+        "name": "lh:gather:getArtifact:DevtoolsLog",
+        "duration": 0.16,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 26880.56,
+        "name": "lh:gather:getArtifact:Accessibility",
+        "duration": 564.23,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27445.14,
+        "name": "lh:gather:getArtifact:AnchorElements",
+        "duration": 89.43,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27534.62,
+        "name": "lh:gather:getArtifact:ConsoleMessages",
+        "duration": 0.21,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27534.85,
+        "name": "lh:gather:getArtifact:Doctype",
+        "duration": 3.65,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27538.55,
+        "name": "lh:gather:getArtifact:Inputs",
+        "duration": 10.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27549.33,
+        "name": "lh:gather:getArtifact:ImageElements",
+        "duration": 58.52,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27608.49,
+        "name": "lh:gather:getArtifact:InspectorIssues",
+        "duration": 3.17,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27613.65,
+        "name": "lh:gather:getArtifact:LinkElements",
+        "duration": 15.56,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27625.91,
+        "name": "lh:computed:MainResource",
+        "duration": 3.24,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27629.3,
+        "name": "lh:gather:getArtifact:MainDocumentContent",
+        "duration": 13.92,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27643.26,
+        "name": "lh:gather:getArtifact:MetaElements",
+        "duration": 10.8,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27654.16,
+        "name": "lh:gather:getArtifact:NetworkUserAgent",
+        "duration": 0.38,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27654.57,
+        "name": "lh:gather:getArtifact:RobotsTxt",
+        "duration": 38.53,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27693.16,
+        "name": "lh:gather:getArtifact:Scripts",
+        "duration": 0.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27693.94,
+        "name": "lh:gather:getArtifact:SourceMaps",
+        "duration": 43.6,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27737.62,
+        "name": "lh:gather:getArtifact:Stacks",
+        "duration": 48.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27738.38,
+        "name": "lh:gather:collectStacks",
+        "duration": 47.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27785.71,
+        "name": "lh:gather:getArtifact:ViewportDimensions",
+        "duration": 5.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 27791.13,
+        "name": "lh:gather:getArtifact:FullPageScreenshot",
+        "duration": 1167.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 28931.25,
+        "name": "lh:gather:getVersion",
+        "duration": 8.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29101.94,
+        "name": "lh:runner:audit",
+        "duration": 2343.85,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29106.7,
+        "name": "lh:runner:auditing",
+        "duration": 2333.24,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29122.03,
+        "name": "lh:audit:is-on-https",
+        "duration": 27.05,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29160.18,
+        "name": "lh:audit:redirects-http",
+        "duration": 6.87,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29168.19,
+        "name": "lh:audit:errors-in-console",
+        "duration": 609.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29170.2,
+        "name": "lh:computed:JSBundles",
+        "duration": 602.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29778.66,
+        "name": "lh:audit:image-aspect-ratio",
+        "duration": 4.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29785.7,
+        "name": "lh:audit:image-size-responsive",
+        "duration": 7.7,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29789.31,
+        "name": "lh:computed:ImageRecords",
+        "duration": 2.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29800.56,
+        "name": "lh:audit:deprecations",
+        "duration": 6.19,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29810.32,
+        "name": "lh:audit:third-party-cookies",
+        "duration": 2.87,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29817.9,
+        "name": "lh:audit:valid-source-maps",
+        "duration": 32.45,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29819.25,
+        "name": "lh:computed:EntityClassification",
+        "duration": 21.65,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29850.91,
+        "name": "lh:audit:csp-xss",
+        "duration": 5.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29857.32,
+        "name": "lh:audit:has-hsts",
+        "duration": 6.8,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29864.65,
+        "name": "lh:audit:origin-isolation",
+        "duration": 15.12,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29880.21,
+        "name": "lh:audit:clickjacking-mitigation",
+        "duration": 6.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29886.91,
+        "name": "lh:audit:trusted-types-xss",
+        "duration": 3.44,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29892.97,
+        "name": "lh:audit:accesskeys",
+        "duration": 3.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29896.93,
+        "name": "lh:audit:aria-allowed-attr",
+        "duration": 1.78,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29899.3,
+        "name": "lh:audit:aria-allowed-role",
+        "duration": 2.43,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29902.57,
+        "name": "lh:audit:aria-command-name",
+        "duration": 2.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29943.46,
+        "name": "lh:audit:aria-conditional-attr",
+        "duration": 5.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29949.75,
+        "name": "lh:audit:aria-deprecated-role",
+        "duration": 5.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29957.84,
+        "name": "lh:audit:aria-dialog-name",
+        "duration": 2.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29962.48,
+        "name": "lh:audit:aria-hidden-body",
+        "duration": 30.85,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 29993.97,
+        "name": "lh:audit:aria-hidden-focus",
+        "duration": 15.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30009.88,
+        "name": "lh:audit:aria-input-field-name",
+        "duration": 10.18,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30022.36,
+        "name": "lh:audit:aria-meter-name",
+        "duration": 14.57,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30037.55,
+        "name": "lh:audit:aria-progressbar-name",
+        "duration": 17.26,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30069.33,
+        "name": "lh:audit:aria-prohibited-attr",
+        "duration": 8.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30078.3,
+        "name": "lh:audit:aria-required-attr",
+        "duration": 3.16,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30082.44,
+        "name": "lh:audit:aria-required-children",
+        "duration": 12.57,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30095.51,
+        "name": "lh:audit:aria-required-parent",
+        "duration": 24.12,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30125,
+        "name": "lh:audit:aria-roles",
+        "duration": 12.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30145.86,
+        "name": "lh:audit:aria-text",
+        "duration": 24.55,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30171.96,
+        "name": "lh:audit:aria-toggle-field-name",
+        "duration": 15.17,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30193.93,
+        "name": "lh:audit:aria-tooltip-name",
+        "duration": 49.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30249.25,
+        "name": "lh:audit:aria-treeitem-name",
+        "duration": 11.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30262.25,
+        "name": "lh:audit:aria-valid-attr-value",
+        "duration": 8.18,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30271.51,
+        "name": "lh:audit:aria-valid-attr",
+        "duration": 12,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30284.56,
+        "name": "lh:audit:button-name",
+        "duration": 36.52,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30326.4,
+        "name": "lh:audit:bypass",
+        "duration": 22.1,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30349.84,
+        "name": "lh:audit:color-contrast",
+        "duration": 26.97,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30377.59,
+        "name": "lh:audit:definition-list",
+        "duration": 16.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30394.55,
+        "name": "lh:audit:dlitem",
+        "duration": 16.77,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30413.19,
+        "name": "lh:audit:document-title",
+        "duration": 14.53,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30428.51,
+        "name": "lh:audit:duplicate-id-aria",
+        "duration": 68.23,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30506.34,
+        "name": "lh:audit:empty-heading",
+        "duration": 156.42,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30663.31,
+        "name": "lh:audit:form-field-multiple-labels",
+        "duration": 41.83,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30706.99,
+        "name": "lh:audit:frame-title",
+        "duration": 60.14,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30770.01,
+        "name": "lh:audit:heading-order",
+        "duration": 14.44,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30790.02,
+        "name": "lh:audit:html-has-lang",
+        "duration": 17.85,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30808.46,
+        "name": "lh:audit:html-lang-valid",
+        "duration": 17.34,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30826.79,
+        "name": "lh:audit:html-xml-lang-mismatch",
+        "duration": 4.72,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30832.02,
+        "name": "lh:audit:identical-links-same-purpose",
+        "duration": 7.91,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30840.52,
+        "name": "lh:audit:image-alt",
+        "duration": 7.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30848.41,
+        "name": "lh:audit:image-redundant-alt",
+        "duration": 5.23,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30854.14,
+        "name": "lh:audit:input-button-name",
+        "duration": 5.71,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30860.58,
+        "name": "lh:audit:input-image-alt",
+        "duration": 4.52,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30865.73,
+        "name": "lh:audit:label-content-name-mismatch",
+        "duration": 5.59,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30872.2,
+        "name": "lh:audit:label",
+        "duration": 4.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30876.93,
+        "name": "lh:audit:landmark-one-main",
+        "duration": 48.07,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30929.41,
+        "name": "lh:audit:link-name",
+        "duration": 19.85,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30949.75,
+        "name": "lh:audit:link-in-text-block",
+        "duration": 11.87,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30962.1,
+        "name": "lh:audit:list",
+        "duration": 18.39,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30981.08,
+        "name": "lh:audit:listitem",
+        "duration": 13.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 30998.89,
+        "name": "lh:audit:meta-refresh",
+        "duration": 19.21,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31018.62,
+        "name": "lh:audit:meta-viewport",
+        "duration": 118.48,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31141.78,
+        "name": "lh:audit:object-alt",
+        "duration": 15.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31158.42,
+        "name": "lh:audit:select-name",
+        "duration": 9.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31168.09,
+        "name": "lh:audit:skip-link",
+        "duration": 21.86,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31190.52,
+        "name": "lh:audit:tabindex",
+        "duration": 21.43,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31212.51,
+        "name": "lh:audit:table-duplicate-name",
+        "duration": 13.61,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31230.19,
+        "name": "lh:audit:table-fake-caption",
+        "duration": 11.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31242.32,
+        "name": "lh:audit:target-size",
+        "duration": 18.59,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31261.39,
+        "name": "lh:audit:td-has-header",
+        "duration": 10.82,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31272.76,
+        "name": "lh:audit:td-headers-attr",
+        "duration": 37.97,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31311.24,
+        "name": "lh:audit:th-has-data-cells",
+        "duration": 6.35,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31318.12,
+        "name": "lh:audit:valid-lang",
+        "duration": 6.62,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31325.21,
+        "name": "lh:audit:video-caption",
+        "duration": 6.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31332.04,
+        "name": "lh:audit:custom-controls-labels",
+        "duration": 2.17,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.33,
+        "name": "lh:audit:custom-controls-roles",
+        "duration": 0.12,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.47,
+        "name": "lh:audit:focus-traps",
+        "duration": 0.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.51,
+        "name": "lh:audit:focusable-controls",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.55,
+        "name": "lh:audit:interactive-element-affordance",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.58,
+        "name": "lh:audit:logical-tab-order",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.61,
+        "name": "lh:audit:managed-focus",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.65,
+        "name": "lh:audit:offscreen-content-hidden",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.69,
+        "name": "lh:audit:use-landmarks",
+        "duration": 0.04,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31334.74,
+        "name": "lh:audit:visual-order-follows-dom",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31335.35,
+        "name": "lh:audit:doctype",
+        "duration": 1.97,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31337.88,
+        "name": "lh:audit:charset",
+        "duration": 2.79,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31341.34,
+        "name": "lh:audit:geolocation-on-start",
+        "duration": 2.17,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31344,
+        "name": "lh:audit:inspector-issues",
+        "duration": 2.18,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31346.64,
+        "name": "lh:audit:js-libraries",
+        "duration": 1.66,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31348.79,
+        "name": "lh:audit:notification-on-start",
+        "duration": 2.13,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31351.57,
+        "name": "lh:audit:paste-preventing-inputs",
+        "duration": 2.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31354.41,
+        "name": "lh:audit:meta-description",
+        "duration": 1.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31356.24,
+        "name": "lh:audit:http-status-code",
+        "duration": 1.98,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31358.64,
+        "name": "lh:audit:link-text",
+        "duration": 2.56,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31361.8,
+        "name": "lh:audit:crawlable-anchors",
+        "duration": 2.61,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31365.21,
+        "name": "lh:audit:is-crawlable",
+        "duration": 5.94,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31371.65,
+        "name": "lh:audit:robots-txt",
+        "duration": 15.04,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31417.35,
+        "name": "lh:audit:hreflang",
+        "duration": 11.4,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31429.78,
+        "name": "lh:audit:canonical",
+        "duration": 8.49,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31438.81,
+        "name": "lh:audit:structured-data",
+        "duration": 0.95,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 31439.99,
+        "name": "lh:runner:generate",
+        "duration": 5.75,
+        "entryType": "measure"
+      }
+    ],
+    "total": 10630.300000000001
+  },
+  "i18n": {
+    "rendererFormattedStrings": {
+      "calculatorLink": "See calculator.",
+      "collapseView": "Collapse view",
+      "crcInitialNavigation": "Initial Navigation",
+      "crcLongestDurationLabel": "Maximum critical path latency:",
+      "dropdownCopyJSON": "Copy JSON",
+      "dropdownDarkTheme": "Toggle Dark Theme",
+      "dropdownPrintExpanded": "Print Expanded",
+      "dropdownPrintSummary": "Print Summary",
+      "dropdownSaveGist": "Save as Gist",
+      "dropdownSaveHTML": "Save as HTML",
+      "dropdownSaveJSON": "Save as JSON",
+      "dropdownViewUnthrottledTrace": "View Unthrottled Trace",
+      "dropdownViewer": "Open in Viewer",
+      "errorLabel": "Error!",
+      "errorMissingAuditInfo": "Report error: no audit information",
+      "expandView": "Expand view",
+      "firstPartyChipLabel": "1st party",
+      "footerIssue": "File an issue",
+      "hide": "Hide",
+      "labDataTitle": "Lab Data",
+      "lsPerformanceCategoryDescription": "[Lighthouse](https://developers.google.com/web/tools/lighthouse/) analysis of the current page on an emulated mobile network. Values are estimated and may vary.",
+      "manualAuditsGroupTitle": "Additional items to manually check",
+      "notApplicableAuditsGroupTitle": "Not applicable",
+      "openInANewTabTooltip": "Open in a new tab",
+      "opportunityResourceColumnLabel": "Opportunity",
+      "opportunitySavingsColumnLabel": "Estimated Savings",
+      "passedAuditsGroupTitle": "Passed audits",
+      "runtimeAnalysisWindow": "Initial page load",
+      "runtimeAnalysisWindowSnapshot": "Point-in-time snapshot",
+      "runtimeAnalysisWindowTimespan": "User interactions timespan",
+      "runtimeCustom": "Custom throttling",
+      "runtimeDesktopEmulation": "Emulated Desktop",
+      "runtimeMobileEmulation": "Emulated Moto G Power",
+      "runtimeNoEmulation": "No emulation",
+      "runtimeSettingsAxeVersion": "Axe version",
+      "runtimeSettingsBenchmark": "Unthrottled CPU/Memory Power",
+      "runtimeSettingsCPUThrottling": "CPU throttling",
+      "runtimeSettingsDevice": "Device",
+      "runtimeSettingsNetworkThrottling": "Network throttling",
+      "runtimeSettingsScreenEmulation": "Screen emulation",
+      "runtimeSettingsUANetwork": "User agent (network)",
+      "runtimeSingleLoad": "Single page session",
+      "runtimeSingleLoadTooltip": "This data is taken from a single page session, as opposed to field data summarizing many sessions.",
+      "runtimeSlow4g": "Slow 4G throttling",
+      "runtimeUnknown": "Unknown",
+      "show": "Show",
+      "showRelevantAudits": "Show audits relevant to:",
+      "snippetCollapseButtonLabel": "Collapse snippet",
+      "snippetExpandButtonLabel": "Expand snippet",
+      "thirdPartyResourcesLabel": "Show 3rd-party resources",
+      "throttlingProvided": "Provided by environment",
+      "toplevelWarningsMessage": "There were issues affecting this run of Lighthouse:",
+      "unattributable": "Unattributable",
+      "unscoredLabel": "Unscored",
+      "unscoredTitle": "This audit does not contribute to the overall category score.",
+      "varianceDisclaimer": "Values are estimated and may vary. The [performance score is calculated](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring/) directly from these metrics.",
+      "viewTraceLabel": "View Trace",
+      "viewTreemapLabel": "View Treemap",
+      "warningAuditsGroupTitle": "Passed audits but with warnings",
+      "warningHeader": "Warnings: "
+    },
+    "icuMessagePaths": {
+      "core/audits/is-on-https.js | title": [
+        "audits[is-on-https].title"
+      ],
+      "core/audits/is-on-https.js | description": [
+        "audits[is-on-https].description"
+      ],
+      "core/audits/is-on-https.js | columnInsecureURL": [
+        "audits[is-on-https].details.headings[0].label"
+      ],
+      "core/audits/is-on-https.js | columnResolution": [
+        "audits[is-on-https].details.headings[1].label"
+      ],
+      "core/audits/redirects-http.js | title": [
+        "audits[redirects-http].title"
+      ],
+      "core/audits/redirects-http.js | description": [
+        "audits[redirects-http].description"
+      ],
+      "core/audits/errors-in-console.js | title": [
+        "audits[errors-in-console].title"
+      ],
+      "core/audits/errors-in-console.js | description": [
+        "audits[errors-in-console].description"
+      ],
+      "core/lib/i18n/i18n.js | columnSource": [
+        "audits[errors-in-console].details.headings[0].label",
+        "audits.deprecations.details.headings[1].label",
+        "audits[geolocation-on-start].details.headings[0].label",
+        "audits[notification-on-start].details.headings[0].label"
+      ],
+      "core/lib/i18n/i18n.js | columnDescription": [
+        "audits[errors-in-console].details.headings[1].label",
+        "audits[csp-xss].details.headings[0].label",
+        "audits[has-hsts].details.headings[0].label",
+        "audits[origin-isolation].details.headings[0].label",
+        "audits[clickjacking-mitigation].details.headings[0].label",
+        "audits[trusted-types-xss].details.headings[0].label"
+      ],
+      "core/audits/image-aspect-ratio.js | title": [
+        "audits[image-aspect-ratio].title"
+      ],
+      "core/audits/image-aspect-ratio.js | description": [
+        "audits[image-aspect-ratio].description"
+      ],
+      "core/lib/i18n/i18n.js | columnURL": [
+        "audits[image-aspect-ratio].details.headings[1].label",
+        "audits[image-size-responsive].details.headings[1].label",
+        "audits[third-party-cookies].details.headings[1].label",
+        "audits[valid-source-maps].details.headings[0].label"
+      ],
+      "core/audits/image-aspect-ratio.js | columnDisplayed": [
+        "audits[image-aspect-ratio].details.headings[2].label"
+      ],
+      "core/audits/image-aspect-ratio.js | columnActual": [
+        "audits[image-aspect-ratio].details.headings[3].label"
+      ],
+      "core/audits/image-size-responsive.js | title": [
+        "audits[image-size-responsive].title"
+      ],
+      "core/audits/image-size-responsive.js | description": [
+        "audits[image-size-responsive].description"
+      ],
+      "core/audits/image-size-responsive.js | columnDisplayed": [
+        "audits[image-size-responsive].details.headings[2].label"
+      ],
+      "core/audits/image-size-responsive.js | columnActual": [
+        "audits[image-size-responsive].details.headings[3].label"
+      ],
+      "core/audits/image-size-responsive.js | columnExpected": [
+        "audits[image-size-responsive].details.headings[4].label"
+      ],
+      "core/audits/deprecations.js | title": [
+        "audits.deprecations.title"
+      ],
+      "core/audits/deprecations.js | description": [
+        "audits.deprecations.description"
+      ],
+      "core/audits/deprecations.js | columnDeprecate": [
+        "audits.deprecations.details.headings[0].label"
+      ],
+      "core/audits/third-party-cookies.js | title": [
+        "audits[third-party-cookies].title"
+      ],
+      "core/audits/third-party-cookies.js | description": [
+        "audits[third-party-cookies].description"
+      ],
+      "core/lib/i18n/i18n.js | columnName": [
+        "audits[third-party-cookies].details.headings[0].label"
+      ],
+      "core/audits/valid-source-maps.js | title": [
+        "audits[valid-source-maps].title"
+      ],
+      "core/audits/valid-source-maps.js | description": [
+        "audits[valid-source-maps].description"
+      ],
+      "core/audits/valid-source-maps.js | columnMapURL": [
+        "audits[valid-source-maps].details.headings[1].label"
+      ],
+      "core/audits/csp-xss.js | title": [
+        "audits[csp-xss].title"
+      ],
+      "core/audits/csp-xss.js | description": [
+        "audits[csp-xss].description"
+      ],
+      "core/audits/csp-xss.js | columnDirective": [
+        "audits[csp-xss].details.headings[1].label"
+      ],
+      "core/audits/csp-xss.js | columnSeverity": [
+        "audits[csp-xss].details.headings[2].label"
+      ],
+      "core/lib/i18n/i18n.js | itemSeverityHigh": [
+        "audits[csp-xss].details.items[0].severity",
+        "audits[has-hsts].details.items[0].severity",
+        "audits[origin-isolation].details.items[0].severity",
+        "audits[clickjacking-mitigation].details.items[0].severity",
+        "audits[trusted-types-xss].details.items[0].severity"
+      ],
+      "core/audits/csp-xss.js | noCsp": [
+        "audits[csp-xss].details.items[0].description"
+      ],
+      "core/audits/has-hsts.js | title": [
+        "audits[has-hsts].title"
+      ],
+      "core/audits/has-hsts.js | description": [
+        "audits[has-hsts].description"
+      ],
+      "core/audits/has-hsts.js | columnDirective": [
+        "audits[has-hsts].details.headings[1].label"
+      ],
+      "core/audits/has-hsts.js | columnSeverity": [
+        "audits[has-hsts].details.headings[2].label"
+      ],
+      "core/audits/has-hsts.js | noHsts": [
+        "audits[has-hsts].details.items[0].description"
+      ],
+      "core/audits/origin-isolation.js | title": [
+        "audits[origin-isolation].title"
+      ],
+      "core/audits/origin-isolation.js | description": [
+        "audits[origin-isolation].description"
+      ],
+      "core/audits/origin-isolation.js | columnDirective": [
+        "audits[origin-isolation].details.headings[1].label"
+      ],
+      "core/audits/origin-isolation.js | columnSeverity": [
+        "audits[origin-isolation].details.headings[2].label"
+      ],
+      "core/audits/origin-isolation.js | noCoop": [
+        "audits[origin-isolation].details.items[0].description"
+      ],
+      "core/audits/clickjacking-mitigation.js | title": [
+        "audits[clickjacking-mitigation].title"
+      ],
+      "core/audits/clickjacking-mitigation.js | description": [
+        "audits[clickjacking-mitigation].description"
+      ],
+      "core/audits/clickjacking-mitigation.js | columnSeverity": [
+        "audits[clickjacking-mitigation].details.headings[1].label"
+      ],
+      "core/audits/clickjacking-mitigation.js | noClickjackingMitigation": [
+        "audits[clickjacking-mitigation].details.items[0].description"
+      ],
+      "core/audits/trusted-types-xss.js | title": [
+        "audits[trusted-types-xss].title"
+      ],
+      "core/audits/trusted-types-xss.js | description": [
+        "audits[trusted-types-xss].description"
+      ],
+      "core/audits/trusted-types-xss.js | columnSeverity": [
+        "audits[trusted-types-xss].details.headings[1].label"
+      ],
+      "core/audits/trusted-types-xss.js | noTrustedTypesToMitigateXss": [
+        "audits[trusted-types-xss].details.items[0].description"
+      ],
+      "core/audits/accessibility/accesskeys.js | title": [
+        "audits.accesskeys.title"
+      ],
+      "core/audits/accessibility/accesskeys.js | description": [
+        "audits.accesskeys.description"
+      ],
+      "core/audits/accessibility/aria-allowed-attr.js | title": [
+        "audits[aria-allowed-attr].title"
+      ],
+      "core/audits/accessibility/aria-allowed-attr.js | description": [
+        "audits[aria-allowed-attr].description"
+      ],
+      "core/audits/accessibility/aria-allowed-role.js | title": [
+        "audits[aria-allowed-role].title"
+      ],
+      "core/audits/accessibility/aria-allowed-role.js | description": [
+        "audits[aria-allowed-role].description"
+      ],
+      "core/audits/accessibility/aria-command-name.js | title": [
+        "audits[aria-command-name].title"
+      ],
+      "core/audits/accessibility/aria-command-name.js | description": [
+        "audits[aria-command-name].description"
+      ],
+      "core/audits/accessibility/aria-conditional-attr.js | title": [
+        "audits[aria-conditional-attr].title"
+      ],
+      "core/audits/accessibility/aria-conditional-attr.js | description": [
+        "audits[aria-conditional-attr].description"
+      ],
+      "core/audits/accessibility/aria-deprecated-role.js | title": [
+        "audits[aria-deprecated-role].title"
+      ],
+      "core/audits/accessibility/aria-deprecated-role.js | description": [
+        "audits[aria-deprecated-role].description"
+      ],
+      "core/audits/accessibility/aria-dialog-name.js | title": [
+        "audits[aria-dialog-name].title"
+      ],
+      "core/audits/accessibility/aria-dialog-name.js | description": [
+        "audits[aria-dialog-name].description"
+      ],
+      "core/audits/accessibility/aria-hidden-body.js | title": [
+        "audits[aria-hidden-body].title"
+      ],
+      "core/audits/accessibility/aria-hidden-body.js | description": [
+        "audits[aria-hidden-body].description"
+      ],
+      "core/lib/i18n/i18n.js | columnFailingElem": [
+        "audits[aria-hidden-body].details.headings[0].label",
+        "audits[button-name].details.headings[0].label",
+        "audits[color-contrast].details.headings[0].label",
+        "audits[definition-list].details.headings[0].label",
+        "audits.dlitem.details.headings[0].label",
+        "audits[document-title].details.headings[0].label",
+        "audits[heading-order].details.headings[0].label",
+        "audits[html-has-lang].details.headings[0].label",
+        "audits[html-lang-valid].details.headings[0].label",
+        "audits[landmark-one-main].details.headings[0].label",
+        "audits[link-name].details.headings[0].label",
+        "audits.list.details.headings[0].label",
+        "audits.listitem.details.headings[0].label",
+        "audits[meta-viewport].details.headings[0].label",
+        "audits[target-size].details.headings[0].label",
+        "audits[paste-preventing-inputs].details.headings[0].label"
+      ],
+      "core/audits/accessibility/aria-hidden-focus.js | title": [
+        "audits[aria-hidden-focus].title"
+      ],
+      "core/audits/accessibility/aria-hidden-focus.js | description": [
+        "audits[aria-hidden-focus].description"
+      ],
+      "core/audits/accessibility/aria-input-field-name.js | title": [
+        "audits[aria-input-field-name].title"
+      ],
+      "core/audits/accessibility/aria-input-field-name.js | description": [
+        "audits[aria-input-field-name].description"
+      ],
+      "core/audits/accessibility/aria-meter-name.js | title": [
+        "audits[aria-meter-name].title"
+      ],
+      "core/audits/accessibility/aria-meter-name.js | description": [
+        "audits[aria-meter-name].description"
+      ],
+      "core/audits/accessibility/aria-progressbar-name.js | title": [
+        "audits[aria-progressbar-name].title"
+      ],
+      "core/audits/accessibility/aria-progressbar-name.js | description": [
+        "audits[aria-progressbar-name].description"
+      ],
+      "core/audits/accessibility/aria-prohibited-attr.js | title": [
+        "audits[aria-prohibited-attr].title"
+      ],
+      "core/audits/accessibility/aria-prohibited-attr.js | description": [
+        "audits[aria-prohibited-attr].description"
+      ],
+      "core/audits/accessibility/aria-required-attr.js | title": [
+        "audits[aria-required-attr].title"
+      ],
+      "core/audits/accessibility/aria-required-attr.js | description": [
+        "audits[aria-required-attr].description"
+      ],
+      "core/audits/accessibility/aria-required-children.js | title": [
+        "audits[aria-required-children].title"
+      ],
+      "core/audits/accessibility/aria-required-children.js | description": [
+        "audits[aria-required-children].description"
+      ],
+      "core/audits/accessibility/aria-required-parent.js | title": [
+        "audits[aria-required-parent].title"
+      ],
+      "core/audits/accessibility/aria-required-parent.js | description": [
+        "audits[aria-required-parent].description"
+      ],
+      "core/audits/accessibility/aria-roles.js | title": [
+        "audits[aria-roles].title"
+      ],
+      "core/audits/accessibility/aria-roles.js | description": [
+        "audits[aria-roles].description"
+      ],
+      "core/audits/accessibility/aria-text.js | title": [
+        "audits[aria-text].title"
+      ],
+      "core/audits/accessibility/aria-text.js | description": [
+        "audits[aria-text].description"
+      ],
+      "core/audits/accessibility/aria-toggle-field-name.js | title": [
+        "audits[aria-toggle-field-name].title"
+      ],
+      "core/audits/accessibility/aria-toggle-field-name.js | description": [
+        "audits[aria-toggle-field-name].description"
+      ],
+      "core/audits/accessibility/aria-tooltip-name.js | title": [
+        "audits[aria-tooltip-name].title"
+      ],
+      "core/audits/accessibility/aria-tooltip-name.js | description": [
+        "audits[aria-tooltip-name].description"
+      ],
+      "core/audits/accessibility/aria-treeitem-name.js | title": [
+        "audits[aria-treeitem-name].title"
+      ],
+      "core/audits/accessibility/aria-treeitem-name.js | description": [
+        "audits[aria-treeitem-name].description"
+      ],
+      "core/audits/accessibility/aria-valid-attr-value.js | title": [
+        "audits[aria-valid-attr-value].title"
+      ],
+      "core/audits/accessibility/aria-valid-attr-value.js | description": [
+        "audits[aria-valid-attr-value].description"
+      ],
+      "core/audits/accessibility/aria-valid-attr.js | title": [
+        "audits[aria-valid-attr].title"
+      ],
+      "core/audits/accessibility/aria-valid-attr.js | description": [
+        "audits[aria-valid-attr].description"
+      ],
+      "core/audits/accessibility/button-name.js | title": [
+        "audits[button-name].title"
+      ],
+      "core/audits/accessibility/button-name.js | description": [
+        "audits[button-name].description"
+      ],
+      "core/audits/accessibility/bypass.js | title": [
+        "audits.bypass.title"
+      ],
+      "core/audits/accessibility/bypass.js | description": [
+        "audits.bypass.description"
+      ],
+      "core/audits/accessibility/color-contrast.js | title": [
+        "audits[color-contrast].title"
+      ],
+      "core/audits/accessibility/color-contrast.js | description": [
+        "audits[color-contrast].description"
+      ],
+      "core/audits/accessibility/definition-list.js | title": [
+        "audits[definition-list].title"
+      ],
+      "core/audits/accessibility/definition-list.js | description": [
+        "audits[definition-list].description"
+      ],
+      "core/audits/accessibility/dlitem.js | title": [
+        "audits.dlitem.title"
+      ],
+      "core/audits/accessibility/dlitem.js | description": [
+        "audits.dlitem.description"
+      ],
+      "core/audits/accessibility/document-title.js | title": [
+        "audits[document-title].title"
+      ],
+      "core/audits/accessibility/document-title.js | description": [
+        "audits[document-title].description"
+      ],
+      "core/audits/accessibility/duplicate-id-aria.js | title": [
+        "audits[duplicate-id-aria].title"
+      ],
+      "core/audits/accessibility/duplicate-id-aria.js | description": [
+        "audits[duplicate-id-aria].description"
+      ],
+      "core/audits/accessibility/empty-heading.js | title": [
+        "audits[empty-heading].title"
+      ],
+      "core/audits/accessibility/empty-heading.js | description": [
+        "audits[empty-heading].description"
+      ],
+      "core/audits/accessibility/form-field-multiple-labels.js | title": [
+        "audits[form-field-multiple-labels].title"
+      ],
+      "core/audits/accessibility/form-field-multiple-labels.js | description": [
+        "audits[form-field-multiple-labels].description"
+      ],
+      "core/audits/accessibility/frame-title.js | title": [
+        "audits[frame-title].title"
+      ],
+      "core/audits/accessibility/frame-title.js | description": [
+        "audits[frame-title].description"
+      ],
+      "core/audits/accessibility/heading-order.js | title": [
+        "audits[heading-order].title"
+      ],
+      "core/audits/accessibility/heading-order.js | description": [
+        "audits[heading-order].description"
+      ],
+      "core/audits/accessibility/html-has-lang.js | title": [
+        "audits[html-has-lang].title"
+      ],
+      "core/audits/accessibility/html-has-lang.js | description": [
+        "audits[html-has-lang].description"
+      ],
+      "core/audits/accessibility/html-lang-valid.js | title": [
+        "audits[html-lang-valid].title"
+      ],
+      "core/audits/accessibility/html-lang-valid.js | description": [
+        "audits[html-lang-valid].description"
+      ],
+      "core/audits/accessibility/html-xml-lang-mismatch.js | title": [
+        "audits[html-xml-lang-mismatch].title"
+      ],
+      "core/audits/accessibility/html-xml-lang-mismatch.js | description": [
+        "audits[html-xml-lang-mismatch].description"
+      ],
+      "core/audits/accessibility/identical-links-same-purpose.js | title": [
+        "audits[identical-links-same-purpose].title"
+      ],
+      "core/audits/accessibility/identical-links-same-purpose.js | description": [
+        "audits[identical-links-same-purpose].description"
+      ],
+      "core/audits/accessibility/image-alt.js | title": [
+        "audits[image-alt].title"
+      ],
+      "core/audits/accessibility/image-alt.js | description": [
+        "audits[image-alt].description"
+      ],
+      "core/audits/accessibility/image-redundant-alt.js | title": [
+        "audits[image-redundant-alt].title"
+      ],
+      "core/audits/accessibility/image-redundant-alt.js | description": [
+        "audits[image-redundant-alt].description"
+      ],
+      "core/audits/accessibility/input-button-name.js | title": [
+        "audits[input-button-name].title"
+      ],
+      "core/audits/accessibility/input-button-name.js | description": [
+        "audits[input-button-name].description"
+      ],
+      "core/audits/accessibility/input-image-alt.js | title": [
+        "audits[input-image-alt].title"
+      ],
+      "core/audits/accessibility/input-image-alt.js | description": [
+        "audits[input-image-alt].description"
+      ],
+      "core/audits/accessibility/label-content-name-mismatch.js | title": [
+        "audits[label-content-name-mismatch].title"
+      ],
+      "core/audits/accessibility/label-content-name-mismatch.js | description": [
+        "audits[label-content-name-mismatch].description"
+      ],
+      "core/audits/accessibility/label.js | title": [
+        "audits.label.title"
+      ],
+      "core/audits/accessibility/label.js | description": [
+        "audits.label.description"
+      ],
+      "core/audits/accessibility/landmark-one-main.js | title": [
+        "audits[landmark-one-main].title"
+      ],
+      "core/audits/accessibility/landmark-one-main.js | description": [
+        "audits[landmark-one-main].description"
+      ],
+      "core/audits/accessibility/link-name.js | title": [
+        "audits[link-name].title"
+      ],
+      "core/audits/accessibility/link-name.js | description": [
+        "audits[link-name].description"
+      ],
+      "core/audits/accessibility/link-in-text-block.js | title": [
+        "audits[link-in-text-block].title"
+      ],
+      "core/audits/accessibility/link-in-text-block.js | description": [
+        "audits[link-in-text-block].description"
+      ],
+      "core/audits/accessibility/list.js | title": [
+        "audits.list.title"
+      ],
+      "core/audits/accessibility/list.js | description": [
+        "audits.list.description"
+      ],
+      "core/audits/accessibility/listitem.js | title": [
+        "audits.listitem.title"
+      ],
+      "core/audits/accessibility/listitem.js | description": [
+        "audits.listitem.description"
+      ],
+      "core/audits/accessibility/meta-refresh.js | title": [
+        "audits[meta-refresh].title"
+      ],
+      "core/audits/accessibility/meta-refresh.js | description": [
+        "audits[meta-refresh].description"
+      ],
+      "core/audits/accessibility/meta-viewport.js | title": [
+        "audits[meta-viewport].title"
+      ],
+      "core/audits/accessibility/meta-viewport.js | description": [
+        "audits[meta-viewport].description"
+      ],
+      "core/audits/accessibility/object-alt.js | title": [
+        "audits[object-alt].title"
+      ],
+      "core/audits/accessibility/object-alt.js | description": [
+        "audits[object-alt].description"
+      ],
+      "core/audits/accessibility/select-name.js | title": [
+        "audits[select-name].title"
+      ],
+      "core/audits/accessibility/select-name.js | description": [
+        "audits[select-name].description"
+      ],
+      "core/audits/accessibility/skip-link.js | title": [
+        "audits[skip-link].title"
+      ],
+      "core/audits/accessibility/skip-link.js | description": [
+        "audits[skip-link].description"
+      ],
+      "core/audits/accessibility/tabindex.js | title": [
+        "audits.tabindex.title"
+      ],
+      "core/audits/accessibility/tabindex.js | description": [
+        "audits.tabindex.description"
+      ],
+      "core/audits/accessibility/table-duplicate-name.js | title": [
+        "audits[table-duplicate-name].title"
+      ],
+      "core/audits/accessibility/table-duplicate-name.js | description": [
+        "audits[table-duplicate-name].description"
+      ],
+      "core/audits/accessibility/table-fake-caption.js | title": [
+        "audits[table-fake-caption].title"
+      ],
+      "core/audits/accessibility/table-fake-caption.js | description": [
+        "audits[table-fake-caption].description"
+      ],
+      "core/audits/accessibility/target-size.js | title": [
+        "audits[target-size].title"
+      ],
+      "core/audits/accessibility/target-size.js | description": [
+        "audits[target-size].description"
+      ],
+      "core/audits/accessibility/td-has-header.js | title": [
+        "audits[td-has-header].title"
+      ],
+      "core/audits/accessibility/td-has-header.js | description": [
+        "audits[td-has-header].description"
+      ],
+      "core/audits/accessibility/td-headers-attr.js | title": [
+        "audits[td-headers-attr].title"
+      ],
+      "core/audits/accessibility/td-headers-attr.js | description": [
+        "audits[td-headers-attr].description"
+      ],
+      "core/audits/accessibility/th-has-data-cells.js | title": [
+        "audits[th-has-data-cells].title"
+      ],
+      "core/audits/accessibility/th-has-data-cells.js | description": [
+        "audits[th-has-data-cells].description"
+      ],
+      "core/audits/accessibility/valid-lang.js | title": [
+        "audits[valid-lang].title"
+      ],
+      "core/audits/accessibility/valid-lang.js | description": [
+        "audits[valid-lang].description"
+      ],
+      "core/audits/accessibility/video-caption.js | title": [
+        "audits[video-caption].title"
+      ],
+      "core/audits/accessibility/video-caption.js | description": [
+        "audits[video-caption].description"
+      ],
+      "core/audits/dobetterweb/doctype.js | title": [
+        "audits.doctype.title"
+      ],
+      "core/audits/dobetterweb/doctype.js | description": [
+        "audits.doctype.description"
+      ],
+      "core/audits/dobetterweb/charset.js | title": [
+        "audits.charset.title"
+      ],
+      "core/audits/dobetterweb/charset.js | description": [
+        "audits.charset.description"
+      ],
+      "core/audits/dobetterweb/geolocation-on-start.js | title": [
+        "audits[geolocation-on-start].title"
+      ],
+      "core/audits/dobetterweb/geolocation-on-start.js | description": [
+        "audits[geolocation-on-start].description"
+      ],
+      "core/audits/dobetterweb/inspector-issues.js | title": [
+        "audits[inspector-issues].title"
+      ],
+      "core/audits/dobetterweb/inspector-issues.js | description": [
+        "audits[inspector-issues].description"
+      ],
+      "core/audits/dobetterweb/inspector-issues.js | columnIssueType": [
+        "audits[inspector-issues].details.headings[0].label"
+      ],
+      "core/audits/dobetterweb/js-libraries.js | title": [
+        "audits[js-libraries].title"
+      ],
+      "core/audits/dobetterweb/js-libraries.js | description": [
+        "audits[js-libraries].description"
+      ],
+      "core/audits/dobetterweb/notification-on-start.js | title": [
+        "audits[notification-on-start].title"
+      ],
+      "core/audits/dobetterweb/notification-on-start.js | description": [
+        "audits[notification-on-start].description"
+      ],
+      "core/audits/dobetterweb/paste-preventing-inputs.js | title": [
+        "audits[paste-preventing-inputs].title"
+      ],
+      "core/audits/dobetterweb/paste-preventing-inputs.js | description": [
+        "audits[paste-preventing-inputs].description"
+      ],
+      "core/audits/seo/meta-description.js | title": [
+        "audits[meta-description].title"
+      ],
+      "core/audits/seo/meta-description.js | description": [
+        "audits[meta-description].description"
+      ],
+      "core/audits/seo/http-status-code.js | title": [
+        "audits[http-status-code].title"
+      ],
+      "core/audits/seo/http-status-code.js | description": [
+        "audits[http-status-code].description"
+      ],
+      "core/audits/seo/link-text.js | title": [
+        "audits[link-text].title"
+      ],
+      "core/audits/seo/link-text.js | description": [
+        "audits[link-text].description"
+      ],
+      "core/audits/seo/crawlable-anchors.js | title": [
+        "audits[crawlable-anchors].title"
+      ],
+      "core/audits/seo/crawlable-anchors.js | description": [
+        "audits[crawlable-anchors].description"
+      ],
+      "core/audits/seo/crawlable-anchors.js | columnFailingLink": [
+        "audits[crawlable-anchors].details.headings[0].label"
+      ],
+      "core/audits/seo/is-crawlable.js | title": [
+        "audits[is-crawlable].title"
+      ],
+      "core/audits/seo/is-crawlable.js | description": [
+        "audits[is-crawlable].description"
+      ],
+      "core/audits/seo/robots-txt.js | failureTitle": [
+        "audits[robots-txt].title"
+      ],
+      "core/audits/seo/robots-txt.js | description": [
+        "audits[robots-txt].description"
+      ],
+      "core/audits/seo/robots-txt.js | displayValueValidationError": [
+        {
+          "values": {
+            "itemCount": 21
+          },
+          "path": "audits[robots-txt].displayValue"
+        }
+      ],
+      "core/audits/seo/hreflang.js | title": [
+        "audits.hreflang.title"
+      ],
+      "core/audits/seo/hreflang.js | description": [
+        "audits.hreflang.description"
+      ],
+      "core/audits/seo/canonical.js | title": [
+        "audits.canonical.title"
+      ],
+      "core/audits/seo/canonical.js | description": [
+        "audits.canonical.description"
+      ],
+      "core/audits/seo/manual/structured-data.js | title": [
+        "audits[structured-data].title"
+      ],
+      "core/audits/seo/manual/structured-data.js | description": [
+        "audits[structured-data].description"
+      ],
+      "core/config/default-config.js | a11yCategoryTitle": [
+        "categories.accessibility.title"
+      ],
+      "core/config/default-config.js | a11yCategoryDescription": [
+        "categories.accessibility.description"
+      ],
+      "core/config/default-config.js | a11yCategoryManualDescription": [
+        "categories.accessibility.manualDescription"
+      ],
+      "core/config/default-config.js | bestPracticesCategoryTitle": [
+        "categories[best-practices].title"
+      ],
+      "core/config/default-config.js | seoCategoryTitle": [
+        "categories.seo.title"
+      ],
+      "core/config/default-config.js | seoCategoryDescription": [
+        "categories.seo.description"
+      ],
+      "core/config/default-config.js | seoCategoryManualDescription": [
+        "categories.seo.manualDescription"
+      ],
+      "core/config/default-config.js | metricGroupTitle": [
+        "categoryGroups.metrics.title"
+      ],
+      "core/config/default-config.js | insightsGroupTitle": [
+        "categoryGroups.insights.title"
+      ],
+      "core/config/default-config.js | insightsGroupDescription": [
+        "categoryGroups.insights.description"
+      ],
+      "core/config/default-config.js | diagnosticsGroupTitle": [
+        "categoryGroups.diagnostics.title"
+      ],
+      "core/config/default-config.js | diagnosticsGroupDescription": [
+        "categoryGroups.diagnostics.description"
+      ],
+      "core/config/default-config.js | a11yBestPracticesGroupTitle": [
+        "categoryGroups[a11y-best-practices].title"
+      ],
+      "core/config/default-config.js | a11yBestPracticesGroupDescription": [
+        "categoryGroups[a11y-best-practices].description"
+      ],
+      "core/config/default-config.js | a11yColorContrastGroupTitle": [
+        "categoryGroups[a11y-color-contrast].title"
+      ],
+      "core/config/default-config.js | a11yColorContrastGroupDescription": [
+        "categoryGroups[a11y-color-contrast].description"
+      ],
+      "core/config/default-config.js | a11yNamesLabelsGroupTitle": [
+        "categoryGroups[a11y-names-labels].title"
+      ],
+      "core/config/default-config.js | a11yNamesLabelsGroupDescription": [
+        "categoryGroups[a11y-names-labels].description"
+      ],
+      "core/config/default-config.js | a11yNavigationGroupTitle": [
+        "categoryGroups[a11y-navigation].title"
+      ],
+      "core/config/default-config.js | a11yNavigationGroupDescription": [
+        "categoryGroups[a11y-navigation].description"
+      ],
+      "core/config/default-config.js | a11yAriaGroupTitle": [
+        "categoryGroups[a11y-aria].title"
+      ],
+      "core/config/default-config.js | a11yAriaGroupDescription": [
+        "categoryGroups[a11y-aria].description"
+      ],
+      "core/config/default-config.js | a11yLanguageGroupTitle": [
+        "categoryGroups[a11y-language].title"
+      ],
+      "core/config/default-config.js | a11yLanguageGroupDescription": [
+        "categoryGroups[a11y-language].description"
+      ],
+      "core/config/default-config.js | a11yAudioVideoGroupTitle": [
+        "categoryGroups[a11y-audio-video].title"
+      ],
+      "core/config/default-config.js | a11yAudioVideoGroupDescription": [
+        "categoryGroups[a11y-audio-video].description"
+      ],
+      "core/config/default-config.js | a11yTablesListsVideoGroupTitle": [
+        "categoryGroups[a11y-tables-lists].title"
+      ],
+      "core/config/default-config.js | a11yTablesListsVideoGroupDescription": [
+        "categoryGroups[a11y-tables-lists].description"
+      ],
+      "core/config/default-config.js | seoMobileGroupTitle": [
+        "categoryGroups[seo-mobile].title"
+      ],
+      "core/config/default-config.js | seoMobileGroupDescription": [
+        "categoryGroups[seo-mobile].description"
+      ],
+      "core/config/default-config.js | seoContentGroupTitle": [
+        "categoryGroups[seo-content].title"
+      ],
+      "core/config/default-config.js | seoContentGroupDescription": [
+        "categoryGroups[seo-content].description"
+      ],
+      "core/config/default-config.js | seoCrawlingGroupTitle": [
+        "categoryGroups[seo-crawl].title"
+      ],
+      "core/config/default-config.js | seoCrawlingGroupDescription": [
+        "categoryGroups[seo-crawl].description"
+      ],
+      "core/config/default-config.js | bestPracticesTrustSafetyGroupTitle": [
+        "categoryGroups[best-practices-trust-safety].title"
+      ],
+      "core/config/default-config.js | bestPracticesUXGroupTitle": [
+        "categoryGroups[best-practices-ux].title"
+      ],
+      "core/config/default-config.js | bestPracticesBrowserCompatGroupTitle": [
+        "categoryGroups[best-practices-browser-compat].title"
+      ],
+      "core/config/default-config.js | bestPracticesGeneralGroupTitle": [
+        "categoryGroups[best-practices-general].title"
+      ]
+    }
+  }
+}

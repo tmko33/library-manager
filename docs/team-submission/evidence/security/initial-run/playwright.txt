@@ -1,0 +1,47 @@
+
+Running 13 tests using 1 worker
+
+(node:37386) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/team/submission_area3/security/workflows.spec.cjs:127:1 › [UC05 main / SEC-04] member cancels their pending reservation from My reservations (3.7s)
+  ✘   2 tests/team/submission_area3/security/workflows.spec.cjs:136:1 › [UC05 A1] cancelling the head allows the next member to collect after return (45.0s)
+(node:47242) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   3 tests/team/submission_area3/security/workflows.spec.cjs:150:1 › [UC05 A2] cancelling the second entry preserves the first member’s priority (3.6s)
+  ✓   4 tests/team/submission_area3/security/workflows.spec.cjs:160:1 › [UC05 E1 / SEC-05] cancelling another member’s pending reservation is denied (2.9s)
+  ✓   5 tests/team/submission_area3/security/workflows.spec.cjs:174:1 › [UC05 E2] repeated cancellation preserves the cancelled record (3.5s)
+  ✓   6 tests/team/submission_area3/security/workflows.spec.cjs:186:1 › [UC06 main] first member collects a title before the hold expires (3.9s)
+  ✓   7 tests/team/submission_area3/security/workflows.spec.cjs:198:1 › [UC06 A1 / SEC-06] librarian expires yesterday’s hold, then next member collects (4.3s)
+  ✓   8 tests/team/submission_area3/security/workflows.spec.cjs:216:1 › [UC06 A2] a hold expiring today still belongs to the first member (3.8s)
+  ✓   9 tests/team/submission_area3/security/workflows.spec.cjs:229:1 › [UC06 E1] a non-queued member cannot collect a title on hold (4.2s)
+  ✓  10 tests/team/submission_area3/security/workflows.spec.cjs:240:1 › [UC06 E2 / SEC-07] a member cannot run staff hold expiry (4.7s)
+  ✓  11 tests/team/submission_area3/security/workflows.spec.cjs:255:1 › [SEC-01] member borrows an available title for self through the browser (2.6s)
+  ✓  12 tests/team/submission_area3/security/workflows.spec.cjs:265:1 › [SEC-02] member cannot borrow a title for another member (2.6s)
+  ✓  13 tests/team/submission_area3/security/workflows.spec.cjs:285:1 › [SEC-03] unrelated member is denied return; librarian can return the same loan (3.7s)
+
+
+  1) tests/team/submission_area3/security/workflows.spec.cjs:136:1 › [UC05 A1] cancelling the head allows the next member to collect after return 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.fill: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Correo electrónico')
+
+
+      27 | async function login(page, account) {
+      28 |   await page.goto('/login');
+    > 29 |   await page.getByLabel('Correo electrónico').fill(account.email);
+         |                                               ^
+      30 |   await page.getByLabel('Contraseña').fill(account.password);
+      31 |   await page.getByRole('button', { name: 'Entrar', exact: true }).click();
+      32 |   await expect(page).not.toHaveURL(/login$/);
+        at login (/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:29:47)
+        at borrowUI (/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:76:3)
+        at /home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/submission_area3/security/workflows.spec.cjs:144:5
+
+    Error Context: docs/team-submission/evidence/security/test-results/workflows--UC05-A1-cancell-d11cb-ber-to-collect-after-return/error-context.md
+
+  1 failed
+    tests/team/submission_area3/security/workflows.spec.cjs:136:1 › [UC05 A1] cancelling the head allows the next member to collect after return 
+  12 passed (1.5m)

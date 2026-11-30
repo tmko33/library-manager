@@ -1,0 +1,13 @@
+{
+  "name": "library-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Team Playwright tests for the Library Manager use cases",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}

@@ -11,8 +11,9 @@ import { formatDate } from '../lib/format'
 export function AccountPage() {
   const { member } = useAuth()
   const { data, isLoading, isError, error } = useQuery({
-    queryKey: ['fines', { page: 1 }],
-    queryFn: () => finesApi.list({ page: 1, size: 20 }),
+    queryKey: ['fines', { page: 1, memberId: member?.id }],
+    enabled: member !== null,
+    queryFn: () => finesApi.list({ page: 1, size: 20, member_id: member?.id }),
   })
 
   if (!member) return null

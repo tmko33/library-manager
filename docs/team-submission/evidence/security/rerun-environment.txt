@@ -1,0 +1,3 @@
+2026-11-30. Local checkout on the b380e47 application candidate.
+The security API was started from the same working source before the candidate commit. The recorded startup references in environment.txt preserve that provenance.
+Chromium used the local Vite proxy with its normal role accounts. ZAP 2.17.1 observed loopback traffic, with passive scanning in the selected scope.

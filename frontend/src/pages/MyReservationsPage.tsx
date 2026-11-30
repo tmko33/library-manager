@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link } from 'react-router-dom'
 
 import { reservationsApi } from '../api/endpoints'
+import { useAuth } from '../auth/useAuth'
 import { Alert } from '../components/Alert'
 import { Button } from '../components/Controls'
 import { EmptyState, FullPageSpinner } from '../components/Feedback'
@@ -12,6 +13,7 @@ import { errorMessage } from '../lib/errors'
 import { formatDate } from '../lib/format'
 
 export function MyReservationsPage() {
+  const { member } = useAuth()
   const [page, setPage] = useState(1)
   const [feedback, setFeedback] = useState<{ kind: 'success' | 'error'; text: string } | null>(
     null,
@@ -19,8 +21,9 @@ export function MyReservationsPage() {
   const queryClient = useQueryClient()
 
   const { data, isLoading, isError, error } = useQuery({
-    queryKey: ['reservations', { page }],
-    queryFn: () => reservationsApi.list({ page, size: 10 }),
+    queryKey: ['reservations', { page, memberId: member?.id }],
+    enabled: member !== null,
+    queryFn: () => reservationsApi.list({ page, size: 10, member_id: member?.id }),
   })
 
   const cancel = useMutation({

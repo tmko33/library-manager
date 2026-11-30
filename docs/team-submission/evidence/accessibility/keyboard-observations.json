@@ -1,0 +1,15 @@
+{
+  "test": "U-A keyboard checkout and correction after the active loan limit rejection",
+  "focusOrder": [
+    "Correo electrónico",
+    "Contraseña",
+    "Entrar"
+  ],
+  "submissionKey": "Enter",
+  "loginStatus": 200,
+  "errorStatus": 422,
+  "errorDisplayed": "The member already has 5 active loans.",
+  "correction": "Return one active loan and resubmit the original book.",
+  "correctedStatus": 201,
+  "createdLoanId": 17
+}

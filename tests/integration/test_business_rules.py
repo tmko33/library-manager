@@ -89,10 +89,14 @@ async def test_loan_limit_is_enforced(
     member: Member,
     auth_headers: Callable[[Member], dict[str, str]],
     library_book: Book,
+    session_factory: async_sessionmaker[AsyncSession],
 ) -> None:
     headers = auth_headers(member)
-    for _ in range(5):
-        await borrow(client, headers, library_book.id)
+    for index in range(5):
+        book, _ = await make_book(
+            session_factory, isbn=f"978777777770{index}", title=f"Limit fixture {index}"
+        )
+        await borrow(client, headers, book.id)
 
     response = await client.post(
         "/api/v1/loans", json={"book_id": library_book.id}, headers=headers

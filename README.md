@@ -113,7 +113,7 @@ curl -H "Authorization: Bearer $TOKEN" http://localhost:8000/api/v1/loans
 
 ## Business rules
 
-- A member can hold at most `MAX_ACTIVE_LOANS` simultaneous loans.
+- A member can hold at most `MAX_ACTIVE_LOANS` simultaneous loans and at most one open loan per title. A subsequent checkout of the same title is allowed after return.
 - Members with overdue loans or unpaid fines cannot borrow.
 - Only `MAX_RENEWALS` renewals are allowed, and never while a reservation is queued.
 - Waiting lists are FIFO: the first reservation holder has priority.

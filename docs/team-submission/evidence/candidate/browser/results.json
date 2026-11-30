@@ -1,0 +1,734 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/bugs/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "tests/team/sultan/browser/playwright.config.cjs"
+    ],
+    "configFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser/playwright.config.cjs",
+    "rootDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/tests/team/sultan/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/playwright-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "circulation.spec.cjs",
+      "file": "circulation.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC03-M · Member borrows an available copy",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3039,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:43.610Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-main",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC03-M-·-Member-borrows-an-available-copy/attachments/borrow-main-87ac03ca288eba2372ede09c402abf22b640ee2f.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-23b5e38e47b47a3b35f3",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-A1 · Guest signs in from book detail and resumes borrowing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2058,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:47.279Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-login",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC03-A1-·-Gues-1000a-etail-and-resumes-borrowing/attachments/borrow-login-b5b3cb7c7596d8b369545252ded17126b076e807.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-964dea23ebd973211bd5",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-A2 · Borrow one of two copies",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2232,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:49.419Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-multi",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC03-A2-·-Borrow-one-of-two-copies/attachments/borrow-multi-49691ad6b1ba1d604d2b314a1958ef37e01d44bd.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-e2a3003234304257cffe",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-E1 · Existing overdue loan blocks borrowing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:51.697Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-overdue",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC03-E1-·-Existing-overdue-loan-blocks-borrowing/attachments/borrow-overdue-15485ac6e6aae0dd95c81a6741fa712da3490c52.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-20992800d9b91de6f74d",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC03-E2 · Five active loans block another borrow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2337,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:53.246Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "borrow-limit",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC03-E2-·-Five-active-loans-block-another-borrow/attachments/borrow-limit-9cf74815e32be1077d34f9c5055a59c7b033f20a.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-24e38b20a0bfa9c46dc6",
+          "file": "circulation.spec.cjs",
+          "line": 57,
+          "column": 3
+        },
+        {
+          "title": "UC04-M · Owner returns their active loan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1407,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:55.608Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-main",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC04-M-·-Owner-returns-their-active-loan/attachments/return-main-75029170317230ed0f0668b1ef238176210d97a9.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-07779f343582ffc3e6db",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-A1 · Late return creates one fine",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2078,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:57.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-late",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC04-A1-·-Late-return-creates-one-fine/attachments/return-late-d38c92a8c36c18cccc24a57a1650fc2beabb1de8.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-e1850a5b5ec7b84e170a",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-A2 · Librarian returns a member loan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1963,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:21:59.138Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-staff",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC04-A2-·-Librarian-returns-a-member-loan/attachments/return-staff-00f1593d02c70a64725d5307abd7092f21d6ed63.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-9a0ca8897b1c2dda8378",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-E1 · Stale page sees already returned rejection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2492,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:01.151Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-stale",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC04-E1-·-Stal-a57a6--already-returned-rejection/attachments/return-stale-af902c437a57a347d65b7fa2d8007f1cf03a8635.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-fff5e3db1f058c470d97",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "UC04-E2 · Network interruption during return leaves loan active",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1957,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:03.710Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "return-missing",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-UC04-E2-·-Netw-976fb-g-return-leaves-loan-active/attachments/return-missing-11c752a65965f761354042730ac8601eb1dc7413.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-b04fd123253fc9db17db",
+          "file": "circulation.spec.cjs",
+          "line": 106,
+          "column": 3
+        },
+        {
+          "title": "FR13 · personal-member sees only their own records on Mis préstamos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1503,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:05.707Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-member-loans",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-b82f5-wn-records-on-Mis-préstamos/attachments/fr13-personal-member-loans-6b708d557f9a9cda4be3be5dcb03c1191e0a6bd2.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-e9a995a856dc8bde568d",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        },
+        {
+          "title": "FR13 · personal-member sees only their own records on Mis reservas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2149,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:07.237Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-member-reservations",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-fcd2d-own-records-on-Mis-reservas/attachments/fr13-personal-member-reservations-57b41cbd1103c737764ddd8f8dfff3b17be1ff7a.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-fa4aff4ec18b71715cb8",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        },
+        {
+          "title": "FR13 · personal-member sees only their own records on Mi cuenta",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1301,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:09.418Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-member-account",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-0f5f1-ir-own-records-on-Mi-cuenta/attachments/fr13-personal-member-account-14542c23f65328a59c14fed567e27b21665bfd28.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-ba53165600e095ca18b0",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        },
+        {
+          "title": "FR13 · personal-staff sees only their own records on Mis préstamos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:10.753Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-staff-loans",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-5e001-wn-records-on-Mis-préstamos/attachments/fr13-personal-staff-loans-1aecff2f2a1e7aed2a2d102a0f4d0f5e324ee0f5.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-f943d4a9d383dde6f684",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        },
+        {
+          "title": "FR13 · personal-staff sees only their own records on Mis reservas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1257,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:13.072Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-staff-reservations",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-6c14f-own-records-on-Mis-reservas/attachments/fr13-personal-staff-reservations-6d4a32353d665d7cbb82acb0576c4c7266b81b75.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-a7aec4ce29523d3cf839",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        },
+        {
+          "title": "FR13 · personal-staff sees only their own records on Mi cuenta",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1118,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T17:22:14.348Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "fr13-personal-staff-account",
+                      "contentType": "image/png",
+                      "path": "/home/bugs/Documents/ChatGPT/HCI_Testing_Assignment/library-manager/docs/team-submission/evidence/candidate/browser/test-results/circulation-FR13-·-persona-561d9-ir-own-records-on-Mi-cuenta/attachments/fr13-personal-staff-account-69d5c1f0f5efc6f5bf9c76e73f4057578a58836c.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9ccbe3619d66d06b1a81-3a00ef9b409c3db55f75",
+          "file": "circulation.spec.cjs",
+          "line": 159,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T17:21:41.869Z",
+    "duration": 33844.501000000004,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

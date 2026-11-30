@@ -18,8 +18,10 @@ class BaseRepository(Generic[ModelT]):
     def __init__(self, session: AsyncSession) -> None:
         self.session = session
 
-    async def get(self, entity_id: int) -> ModelT | None:
-        return await self.session.get(self.model, entity_id)
+    async def get(self, entity_id: int, *, for_update: bool = False) -> ModelT | None:
+        return await self.session.get(
+            self.model, entity_id, with_for_update={"key_share": True} if for_update else None
+        )
 
     async def add(self, entity: ModelT) -> ModelT:
         self.session.add(entity)

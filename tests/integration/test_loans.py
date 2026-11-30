@@ -72,6 +72,7 @@ async def test_borrow_and_return(
 async def test_borrowing_without_copies_fails(
     client: AsyncClient,
     member: Member,
+    other_member: Member,
     auth_headers: Callable[[Member], dict[str, str]],
     book_with_copies: tuple[Book, Branch],
 ) -> None:
@@ -79,7 +80,7 @@ async def test_borrowing_without_copies_fails(
     headers = auth_headers(member)
 
     await _borrow(client, headers, book.id)
-    await _borrow(client, headers, book.id)
+    await _borrow(client, auth_headers(other_member), book.id)
 
     response = await client.post("/api/v1/loans", json={"book_id": book.id}, headers=headers)
     assert response.status_code == 409

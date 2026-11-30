@@ -21,8 +21,11 @@ export function LoginPage() {
   const [password, setPassword] = useState('library12345')
   const [error, setError] = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
+  // Where the visitor came from, for example the book they wanted to borrow.
+  const from = (location.state as { from?: string } | null)?.from ?? '/'
 
-  if (member) return <Navigate to="/" replace />
+  // This also runs right after a successful login, so it must use the same target.
+  if (member) return <Navigate to={from} replace />
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -30,8 +33,7 @@ export function LoginPage() {
     setError(null)
     try {
       await login(email, password)
-      const from = (location.state as { from?: string } | null)?.from
-      navigate(from ?? '/', { replace: true })
+      navigate(from, { replace: true })
     } catch (caught) {
       setError(errorMessage(caught))
     } finally {

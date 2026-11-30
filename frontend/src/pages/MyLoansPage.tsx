@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link } from 'react-router-dom'
 
 import { loansApi } from '../api/endpoints'
+import { useAuth } from '../auth/useAuth'
 import type { Loan } from '../api/types'
 import { Alert } from '../components/Alert'
 import { Button } from '../components/Controls'
@@ -18,13 +19,15 @@ interface Feedback {
 }
 
 export function MyLoansPage() {
+  const { member } = useAuth()
   const [page, setPage] = useState(1)
   const [feedback, setFeedback] = useState<Feedback | null>(null)
   const queryClient = useQueryClient()
 
   const { data, isLoading, isError, error } = useQuery({
-    queryKey: ['loans', { page }],
-    queryFn: () => loansApi.list({ page, size: 10 }),
+    queryKey: ['loans', { page, memberId: member?.id }],
+    enabled: member !== null,
+    queryFn: () => loansApi.list({ page, size: 10, member_id: member?.id }),
   })
 
   const invalidate = () => {
